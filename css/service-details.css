@@ -1,0 +1,781 @@
+/* ==========================================================================
+   TradeAxis - Reusable Service Details Stylesheet (css/service-details.css)
+   Layers cleanly onto css/style.css & css/responsive.css design tokens
+   ========================================================================== */
+
+/* 1. Service Not Found Fallback */
+.ta-sd-notfound {
+  min-height: 70vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--ta-grad-hero);
+  color: #FFFFFF;
+  padding-inline: var(--ta-gutter);
+  padding-block: 80px;
+}
+
+.ta-sd-nf-card {
+  max-width: 560px;
+  padding: 46px 34px;
+  border-radius: 26px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 172, 85, 0.3);
+  backdrop-filter: blur(12px);
+  text-align: center;
+}
+
+/* 2. Dynamic Service Details Hero */
+.ta-sd-hero {
+  position: relative;
+  width: 100%;
+  min-height: clamp(560px, 76vh, 780px);
+  display: flex;
+  align-items: center;
+  background: var(--ta-grad-hero);
+  color: #FFFFFF;
+  padding-inline: var(--ta-gutter);
+  padding-block: clamp(46px, 5vw, 82px);
+  overflow: hidden;
+}
+
+.ta-sd-hero-mesh {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 78% 30%, rgba(244, 123, 32, 0.24) 0%, transparent 46%),
+    radial-gradient(circle at 12% 84%, rgba(16, 59, 86, 0.56) 0%, transparent 50%);
+  z-index: 1;
+  pointer-events: none;
+}
+
+.ta-sd-breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: rgba(243, 245, 246, 0.72);
+  margin-bottom: 18px;
+}
+
+.ta-sd-breadcrumb a {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.ta-sd-breadcrumb a:hover {
+  color: var(--ta-orange-light);
+}
+
+.ta-sd-hero-frame {
+  position: relative;
+  border-radius: 28px 96px 28px 28px;
+  padding: 5px;
+  background: linear-gradient(135deg, rgba(244, 123, 32, 0.9), rgba(255, 172, 85, 0.25));
+  box-shadow: var(--ta-shadow-lg);
+}
+
+[dir="rtl"] .ta-sd-hero-frame {
+  border-radius: 96px 28px 28px 28px;
+}
+
+.ta-sd-hero-frame-inner {
+  border-radius: 24px 91px 24px 24px;
+  overflow: hidden;
+  aspect-ratio: 16 / 10;
+  background: var(--ta-navy);
+}
+
+[dir="rtl"] .ta-sd-hero-frame-inner {
+  border-radius: 91px 24px 24px 24px;
+}
+
+.ta-sd-hero-frame-inner img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.ta-sd-float-pill {
+  position: absolute;
+  bottom: -14px;
+  inset-inline-start: 22px;
+  z-index: 3;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 18px;
+  border-radius: 14px;
+  background: rgba(7, 28, 50, 0.92);
+  border: 1px solid rgba(255, 172, 85, 0.38);
+  backdrop-filter: blur(10px);
+  color: #FFFFFF;
+  font-size: 0.82rem;
+  font-weight: 700;
+  box-shadow: 0 14px 32px rgba(4, 19, 33, 0.45);
+}
+
+/* 3. Understanding Our Service (Editorial Section) */
+.ta-sd-editorial {
+  color: var(--ta-body-text);
+  background:
+    radial-gradient(circle at 86% 24%, rgba(244, 123, 32, 0.1), transparent 36%),
+    var(--ta-surface);
+}
+
+.ta-sd-prose {
+  position: relative;
+  padding-inline-start: 22px;
+}
+
+.ta-sd-prose-bar {
+  position: absolute;
+  top: 6px;
+  bottom: 6px;
+  inset-inline-start: 0;
+  width: 4px;
+  border-radius: 999px;
+  background: var(--ta-grad-orange);
+}
+
+.ta-sd-prose p {
+  font-size: 1.04rem;
+  line-height: 1.78;
+  color: var(--ta-muted-text);
+  margin-bottom: 16px;
+}
+
+.ta-sd-prose p:last-child {
+  margin-bottom: 0;
+}
+
+.ta-sd-ed-img {
+  border-radius: 26px;
+  overflow: hidden;
+  border: 5px solid var(--ta-surface-alt);
+  box-shadow: var(--ta-shadow-md);
+  aspect-ratio: 4 / 3;
+  background: var(--ta-navy);
+}
+
+.ta-sd-ed-img img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+/* 4. What This Service Includes (Dark Navy Features Grid) */
+.ta-sd-features {
+  background: linear-gradient(120deg, #041321 0%, #071C32 52%, #0D3559 100%);
+  color: #FFFFFF;
+}
+
+.ta-sd-feat-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 28px 24px;
+  border-radius: 22px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(10px);
+  transition: transform 0.28s var(--ta-ease), border-color 0.28s ease, box-shadow 0.28s ease;
+}
+
+.ta-sd-feat-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(244, 123, 32, 0.6);
+  box-shadow: 0 20px 44px rgba(2, 10, 18, 0.45);
+}
+
+.ta-sd-feat-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 16px;
+  background: var(--ta-grad-orange);
+  color: #FFFFFF;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 18px;
+  box-shadow: 0 12px 24px rgba(244, 123, 32, 0.34);
+}
+
+.ta-sd-feat-icon svg {
+  width: 26px;
+  height: 26px;
+}
+
+/* 5. How This Service Works (Dynamic Workflow Timeline) */
+.ta-sd-workflow-sec {
+  color: var(--ta-body-text);
+  background:
+    radial-gradient(circle at 16% 24%, rgba(244, 123, 32, 0.1), transparent 36%),
+    var(--ta-surface-soft);
+}
+
+.ta-sd-wf-wrap {
+  position: relative;
+  margin-top: 44px;
+}
+
+.ta-sd-wf-track {
+  position: absolute;
+  top: 40px;
+  left: 10%;
+  right: 10%;
+  height: 4px;
+  border-radius: 999px;
+  background: rgba(244, 123, 32, 0.18);
+  overflow: hidden;
+  z-index: 0;
+}
+
+.ta-sd-wf-fill {
+  width: 0%;
+  height: 100%;
+  background: var(--ta-grad-orange);
+  transition: width 1.4s var(--ta-ease);
+}
+
+.ta-sd-wf-wrap.is-active .ta-sd-wf-fill {
+  width: 100%;
+}
+
+.ta-sd-wf-step {
+  position: relative;
+  z-index: 1;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.ta-sd-wf-node {
+  width: 82px;
+  height: 82px;
+  border-radius: 24px;
+  background: var(--ta-navy);
+  border: 2px solid rgba(255, 172, 85, 0.45);
+  color: #FFFFFF;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  margin-bottom: 22px;
+  box-shadow: 0 0 0 8px rgba(244, 123, 32, 0.1);
+  transition: all 0.35s var(--ta-ease);
+}
+
+.ta-sd-wf-step.is-lit .ta-sd-wf-node {
+  background: var(--ta-grad-orange);
+  border-color: #FFFFFF;
+  transform: translateY(-4px);
+}
+
+.ta-sd-wf-node svg {
+  width: 22px;
+  height: 22px;
+}
+
+.ta-sd-wf-node span {
+  font-family: var(--ta-font-heading);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  line-height: 1;
+}
+
+.ta-sd-wf-card {
+  width: 100%;
+  flex-grow: 1;
+  padding: 24px 20px;
+  border-radius: 20px;
+  background: var(--ta-surface);
+  border: 1px solid var(--ta-card-border);
+  box-shadow: var(--ta-shadow-sm);
+}
+
+[data-theme="dark"] .ta-sd-wf-card {
+  background: rgba(11, 44, 72, 0.6);
+}
+
+/* 6. Flexible Options / Service Plans */
+.ta-sd-plans-sec {
+  color: var(--ta-body-text);
+  background: var(--ta-surface);
+}
+
+.ta-sd-plan {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 34px 28px;
+  border-radius: 24px;
+  background: var(--ta-surface-alt);
+  border: 1px solid var(--ta-card-border);
+  box-shadow: var(--ta-shadow-sm);
+  transition: transform 0.28s var(--ta-ease), box-shadow 0.28s ease;
+}
+
+[data-theme="dark"] .ta-sd-plan {
+  background: rgba(11, 44, 72, 0.65);
+}
+
+.ta-sd-plan--highlight {
+  background: linear-gradient(155deg, #071C32 0%, #0D3559 100%);
+  color: #FFFFFF;
+  border: 2px solid transparent;
+  box-shadow: var(--ta-shadow-lg);
+}
+
+.ta-sd-plan--highlight::before {
+  content: '';
+  position: absolute;
+  inset: -2px;
+  border-radius: 25px;
+  padding: 2px;
+  background: var(--ta-grad-orange);
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+
+.ta-sd-plan:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--ta-shadow-lg);
+}
+
+.ta-sd-plan-badge {
+  align-self: flex-start;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: rgba(244, 123, 32, 0.14);
+  color: var(--ta-orange);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+}
+
+.ta-sd-plan--highlight .ta-sd-plan-badge {
+  background: var(--ta-grad-orange);
+  color: #FFFFFF;
+}
+
+.ta-sd-plan-price {
+  padding: 10px 14px;
+  border-radius: 12px;
+  border: 1px dashed rgba(244, 123, 32, 0.45);
+  background: rgba(244, 123, 32, 0.08);
+  color: var(--ta-orange);
+  font-family: var(--ta-font-heading);
+  font-size: 0.96rem;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+.ta-sd-plan--highlight .ta-sd-plan-price {
+  color: #FFB46B;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.ta-sd-plan-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 26px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  flex-grow: 1;
+}
+
+.ta-sd-plan-list li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.94rem;
+}
+
+.ta-sd-plan-list i {
+  color: var(--ta-orange);
+  flex-shrink: 0;
+}
+
+/* 7. Custom Accessible FAQ Accordion */
+.ta-sd-faq-sec {
+  color: var(--ta-body-text);
+  background:
+    radial-gradient(circle at 82% 20%, rgba(244, 123, 32, 0.1), transparent 36%),
+    var(--ta-surface-alt);
+}
+
+.ta-sd-faq-item {
+  border-radius: 18px;
+  border: 1px solid var(--ta-card-border);
+  background: var(--ta-surface);
+  margin-bottom: 14px;
+  overflow: hidden;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+[data-theme="dark"] .ta-sd-faq-item {
+  background: rgba(11, 44, 72, 0.65);
+}
+
+.ta-sd-faq-item.is-open {
+  border-color: var(--ta-orange);
+  box-shadow: var(--ta-shadow-sm);
+}
+
+.ta-sd-faq-trigger {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 20px 24px;
+  border: none;
+  background: transparent;
+  color: var(--ta-body-text);
+  font-family: var(--ta-font-heading);
+  font-size: 1.04rem;
+  font-weight: 700;
+  text-align: start;
+  cursor: pointer;
+}
+
+.ta-sd-faq-plus {
+  position: relative;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: rgba(244, 123, 32, 0.12);
+  color: var(--ta-orange);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: background 0.25s ease, color 0.25s ease, transform 0.25s ease;
+}
+
+.ta-sd-faq-item.is-open .ta-sd-faq-plus {
+  background: var(--ta-grad-orange);
+  color: #FFFFFF;
+}
+
+.ta-sd-faq-plus svg {
+  width: 16px;
+  height: 16px;
+  transition: transform 0.25s ease;
+}
+
+.ta-sd-faq-item.is-open .ta-sd-faq-plus-v {
+  opacity: 0;
+}
+
+.ta-sd-faq-panel {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.34s var(--ta-ease);
+}
+
+.ta-sd-faq-answer {
+  padding: 0 24px 20px;
+  color: var(--ta-muted-text);
+  font-size: 0.96rem;
+  line-height: 1.7;
+}
+
+/* 8. Who Can Benefit From This Service (Use Cases) */
+.ta-sd-use-sec {
+  color: var(--ta-body-text);
+  background: var(--ta-surface);
+}
+
+.ta-sd-use-card {
+  position: relative;
+  min-height: 280px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 26px;
+  border-radius: 24px;
+  overflow: hidden;
+  color: #FFFFFF;
+  background: var(--ta-navy-deep);
+  border: 1.5px solid rgba(244, 123, 32, 0.25);
+  box-shadow: var(--ta-shadow-md);
+}
+
+.ta-sd-use-card img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.55s var(--ta-ease);
+  z-index: 0;
+}
+
+.ta-sd-use-card:hover img {
+  transform: scale(1.06);
+}
+
+.ta-sd-use-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(4, 19, 33, 0.14) 0%, rgba(4, 19, 33, 0.92) 86%);
+  z-index: 1;
+}
+
+.ta-sd-use-content {
+  position: relative;
+  z-index: 2;
+}
+
+/* 9. Dynamic Final CTA & Related Services */
+.ta-sd-final-cta {
+  position: relative;
+  width: 100%;
+  background: linear-gradient(120deg, #DF570E 0%, #F47B20 48%, #FFAC55 100%);
+  color: #FFFFFF;
+  padding-inline: var(--ta-gutter);
+  padding-block: clamp(64px, 6.5vw, 100px);
+  overflow: hidden;
+  text-align: center;
+}
+
+.ta-sd-final-cta .ta-btn-ghost {
+  background: rgba(7, 28, 50, 0.24);
+  border-color: rgba(255, 255, 255, 0.72);
+  color: #FFFFFF;
+}
+
+.ta-sd-final-cta .ta-btn-ghost:hover {
+  background: #071C32;
+  border-color: #071C32;
+}
+
+.ta-sd-related-sec {
+  color: var(--ta-body-text);
+  background: var(--ta-surface-soft);
+}
+
+.ta-sd-rel-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  border-radius: 22px;
+  background: var(--ta-surface);
+  border: 1px solid var(--ta-card-border);
+  box-shadow: var(--ta-shadow-sm);
+  overflow: hidden;
+  transition: transform 0.28s var(--ta-ease), border-color 0.28s ease;
+}
+
+[data-theme="dark"] .ta-sd-rel-card {
+  background: rgba(11, 44, 72, 0.65);
+}
+
+.ta-sd-rel-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--ta-orange);
+}
+
+.ta-sd-rel-img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: var(--ta-navy);
+}
+
+.ta-sd-rel-img img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  transition: transform 0.5s var(--ta-ease);
+}
+
+.ta-sd-rel-card:hover .ta-sd-rel-img img {
+  transform: scale(1.06);
+}
+
+.ta-sd-rel-body {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  padding: 22px;
+}
+
+/* ==========================================================================
+   Responsive Adjustments
+   ========================================================================== */
+@media (max-width: 991.98px) {
+  .ta-sd-hero {
+    min-height: auto;
+    padding-block: 44px 56px;
+  }
+
+  .ta-sd-wf-track {
+    top: 30px;
+    bottom: 30px;
+    left: 28px;
+    right: auto;
+    width: 4px;
+    height: auto;
+  }
+
+  [dir="rtl"] .ta-sd-wf-track {
+    left: auto;
+    right: 28px;
+  }
+
+  .ta-sd-wf-fill {
+    width: 100%;
+    height: 0%;
+    transition: height 1.2s var(--ta-ease);
+  }
+
+  .ta-sd-wf-wrap.is-active .ta-sd-wf-fill {
+    width: 100%;
+    height: 100%;
+  }
+
+  .ta-sd-wf-step {
+    flex-direction: row;
+    align-items: flex-start;
+    text-align: start;
+    gap: 16px;
+  }
+
+  .ta-sd-wf-node {
+    flex-shrink: 0;
+    width: 60px;
+    height: 60px;
+    border-radius: 18px;
+    margin-bottom: 0;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .ta-sd-hero-frame {
+    border-radius: 20px 56px 20px 20px;
+  }
+
+  .ta-sd-hero-frame-inner {
+    border-radius: 16px 52px 16px 16px;
+  }
+
+  .ta-sd-float-pill {
+    display: none;
+  }
+}
+
+/* =====================================================================
+   DARK MODE — ILLUMINATED NAVY & AMBER SYSTEM (SERVICE DETAILS)
+   ===================================================================== */
+html[data-theme="dark"] .ta-sd-hero {
+  background: linear-gradient(155deg, #041321 0%, #071C32 52%, #0D2236 100%);
+}
+
+html[data-theme="dark"] .ta-sd-hero-mesh {
+  background:
+    radial-gradient(ellipse 66% 52% at 50% 34%, rgba(255, 138, 50, 0.24) 0%, transparent 72%),
+    radial-gradient(circle at 18% 76%, rgba(255, 173, 98, 0.14) 0%, transparent 56%),
+    linear-gradient(180deg, rgba(6, 19, 33, 0.4) 0%, rgba(6, 19, 33, 0.66) 60%, rgba(6, 19, 33, 0.92) 100%);
+}
+
+html[data-theme="dark"] .ta-sd-float-pill {
+  background: rgba(19, 47, 71, 0.94);
+  border: 1px solid rgba(255, 173, 98, 0.4);
+  color: #F5F7FA;
+  box-shadow: 0 14px 30px rgba(4, 19, 33, 0.5), 0 0 18px rgba(255, 138, 50, 0.16);
+}
+
+html[data-theme="dark"] .ta-sd-editorial,
+html[data-theme="dark"] .ta-sd-features {
+  background:
+    radial-gradient(circle at 86% 20%, rgba(255, 138, 50, 0.14) 0%, transparent 50%),
+    linear-gradient(180deg, #061321 0%, #0A1B2C 100%);
+}
+
+html[data-theme="dark"] .ta-sd-feat-card,
+html[data-theme="dark"] .ta-sd-wf-card,
+html[data-theme="dark"] .ta-sd-rel-card {
+  background: linear-gradient(160deg, #132F47 0%, #0D2236 100%);
+  border: 1px solid rgba(255, 173, 98, 0.24);
+  box-shadow: 0 18px 38px rgba(4, 19, 33, 0.46);
+}
+
+html[data-theme="dark"] .ta-sd-feat-card:hover,
+html[data-theme="dark"] .ta-sd-wf-card:hover,
+html[data-theme="dark"] .ta-sd-rel-card:hover {
+  border-color: rgba(255, 138, 50, 0.52);
+  box-shadow: 0 22px 46px rgba(4, 19, 33, 0.56), 0 0 26px rgba(255, 138, 50, 0.16);
+}
+
+html[data-theme="dark"] .ta-sd-workflow-sec,
+html[data-theme="dark"] .ta-sd-use-sec {
+  background:
+    radial-gradient(circle at 18% 72%, rgba(255, 138, 50, 0.12) 0%, transparent 50%),
+    linear-gradient(180deg, #0A1B2C 0%, #0D2236 100%);
+}
+
+html[data-theme="dark"] .ta-sd-wf-track {
+  background: linear-gradient(90deg, rgba(255, 138, 50, 0.38), rgba(255, 173, 98, 0.65), rgba(255, 138, 50, 0.38));
+}
+
+html[data-theme="dark"] .ta-sd-plans-sec,
+html[data-theme="dark"] .ta-sd-faq-sec,
+html[data-theme="dark"] .ta-sd-related-sec {
+  background:
+    radial-gradient(circle at 82% 28%, rgba(255, 138, 50, 0.12) 0%, transparent 52%),
+    linear-gradient(180deg, #061321 0%, #0A1B2C 100%);
+}
+
+html[data-theme="dark"] .ta-sd-plan {
+  background: linear-gradient(160deg, #132F47 0%, #0D2236 100%);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: 0 20px 42px rgba(4, 19, 33, 0.48);
+}
+
+html[data-theme="dark"] .ta-sd-plan--highlight {
+  background: linear-gradient(150deg, #1A3A57 0%, #132F47 64%, rgba(255, 138, 50, 0.18) 100%);
+  border: 1px solid rgba(255, 138, 50, 0.56);
+  box-shadow: 0 24px 52px rgba(4, 19, 33, 0.56), 0 0 34px rgba(255, 138, 50, 0.2);
+}
+
+html[data-theme="dark"] .ta-sd-faq-item {
+  background: linear-gradient(160deg, #132F47 0%, #112B42 100%);
+  border: 1px solid rgba(255, 173, 98, 0.24);
+}
+
+html[data-theme="dark"] .ta-sd-final-cta {
+  background:
+    radial-gradient(ellipse 68% 54% at 50% 42%, rgba(255, 138, 50, 0.22) 0%, transparent 72%),
+    linear-gradient(180deg, #0A1B2C 0%, #041321 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ta-sd-float-pill {
+    animation: none !important;
+  }
+
+  .ta-sd-feat-card,
+  .ta-sd-wf-card,
+  .ta-sd-rel-card,
+  .ta-sd-plan {
+    transition: none !important;
+  }
+}

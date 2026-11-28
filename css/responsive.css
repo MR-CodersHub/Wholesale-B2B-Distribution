@@ -1,0 +1,403 @@
+/* ==========================================================================
+   TradeAxis - Responsive Breakpoints
+   Tested targets: 1920px, 1440px, 1366px, 1024px, 768px, 390px, 360px
+   ========================================================================== */
+
+@media (min-width: 1600px) {
+  :root {
+    --ta-gutter: clamp(64px, 6vw, 120px);
+  }
+}
+
+/* Laptop / Tablet Landscape (<= 1199.98px) */
+@media (max-width: 1199.98px) {
+  .ta-nav-link::after {
+    display: none;
+  }
+
+  .ta-nav-link.active {
+    background: rgba(244, 123, 32, 0.16);
+    border-radius: 10px;
+  }
+
+  .ta-nav-list {
+    padding-top: 12px;
+  }
+
+  .ta-cat-panel--xl {
+    grid-column: span 12;
+    grid-row: auto;
+    min-height: 360px;
+  }
+
+  .ta-cat-panel--md {
+    grid-column: span 6;
+  }
+
+  .ta-cat-panel--sm {
+    grid-column: span 4;
+  }
+
+  .ta-truck {
+    width: 122px;
+  }
+}
+
+/* Tablet & Below (<= 991.98px, includes 768px) */
+@media (max-width: 991.98px) {
+  .ta-hero {
+    min-height: auto;
+    padding-top: 48px;
+    padding-bottom: 230px;
+  }
+
+  .ta-hero-bg-img {
+    width: 100%;
+    opacity: 0.32;
+  }
+
+  .ta-hero-overlay {
+    background: linear-gradient(180deg, rgba(4, 19, 33, 0.94) 0%, rgba(7, 28, 50, 0.85) 60%, rgba(11, 44, 72, 0.72) 100%);
+  }
+
+  .ta-hero-corner-circle {
+    width: 170px;
+    height: 170px;
+    top: -32px;
+    inset-inline-start: -32px;
+    border-width: 6px;
+  }
+
+  .ta-hero-content {
+    margin-inline-start: 110px;
+  }
+
+  .ta-hero-truck-wrap {
+    width: clamp(300px, 60vw, 480px);
+  }
+
+  .ta-collage {
+    min-height: 410px;
+  }
+
+  .ta-cat-panel--sm {
+    grid-column: span 6;
+  }
+
+  /* Vertical Highway Road on Tablet/Mobile */
+  .ta-highway {
+    display: none;
+  }
+
+  .ta-process-wrap {
+    padding-inline-start: 68px;
+  }
+
+  .ta-vroad {
+    display: block;
+    position: absolute;
+    top: 8px;
+    bottom: 66px;
+    inset-inline-start: 8px;
+    width: 44px;
+    z-index: 1;
+  }
+
+  .ta-vroad-surface {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    border-radius: 999px;
+    background: linear-gradient(90deg, #0D1824 0%, #162638 50%, #09131E 100%);
+    border-left: 2px solid rgba(244, 123, 32, 0.55);
+    border-right: 2px solid rgba(244, 123, 32, 0.55);
+    overflow: hidden;
+    box-shadow: 0 12px 26px rgba(2, 10, 18, 0.45);
+  }
+
+  .ta-vroad-lanes {
+    position: absolute;
+    top: 18px;
+    bottom: 18px;
+    left: 50%;
+    width: 3px;
+    transform: translateX(-50%);
+    background: repeating-linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.65) 0px,
+      rgba(255, 255, 255, 0.65) 16px,
+      transparent 16px,
+      transparent 32px
+    );
+  }
+
+  .ta-vroad-trail {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 0%;
+    background: linear-gradient(180deg, rgba(244, 123, 32, 0.16) 0%, rgba(244, 123, 32, 0.45) 100%);
+    border-bottom: 2px solid rgba(255, 172, 85, 0.75);
+  }
+
+  .ta-vtruck {
+    position: absolute;
+    top: var(--truck-y, 10%);
+    left: 50%;
+    width: 78px;
+    transform: translate(-50%, -50%) rotate(90deg);
+    z-index: 3;
+    pointer-events: none;
+  }
+
+  .ta-vtruck-svg {
+    width: 100%;
+    height: auto;
+    display: block;
+    filter: drop-shadow(0 6px 12px rgba(4, 14, 24, 0.55));
+  }
+
+  .ta-step-item {
+    flex-direction: row;
+    align-items: flex-start;
+    text-align: start;
+    gap: 16px;
+  }
+
+  .ta-step-circle {
+    flex-shrink: 0;
+    width: 52px;
+    height: 52px;
+    font-size: 0.96rem;
+    margin-bottom: 0;
+  }
+
+  .ta-banner-collage {
+    min-height: 290px;
+    margin-top: 12px;
+  }
+
+  .ta-final-cta {
+    min-height: 480px;
+    padding-bottom: 185px;
+  }
+
+  .ta-cta-obj--left,
+  .ta-cta-obj--right {
+    width: clamp(200px, 28vw, 300px);
+  }
+}
+
+/* Mobile (<= 767.98px, includes 390px) */
+@media (max-width: 767.98px) {
+  :root {
+    --ta-gutter: 20px;
+    --ta-section-y: 56px;
+  }
+
+  .ta-hero {
+    padding-top: 96px;
+    padding-bottom: 175px;
+  }
+
+  .ta-hero-corner-circle {
+    width: 120px;
+    height: 120px;
+    top: -26px;
+    inset-inline-start: -26px;
+    border-width: 5px;
+  }
+
+  .ta-hero-content {
+    margin-inline-start: 0;
+  }
+
+  .ta-hero-truck-wrap {
+    width: min(86vw, 370px);
+  }
+
+  .ta-hero-title {
+    font-size: 2.15rem;
+  }
+
+  .ta-hero-ctas {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .ta-btn-grad,
+  .ta-btn-ghost,
+  .ta-btn-outline-dark,
+  .ta-btn-navy {
+    width: 100%;
+    min-height: 48px;
+    padding: 13px 20px;
+  }
+
+  .ta-collage {
+    min-height: 320px;
+    padding: 12px 10px 24px 10px;
+  }
+
+  .ta-collage-main {
+    width: 84%;
+  }
+
+  .ta-collage-sub {
+    width: 66%;
+    bottom: 24px;
+  }
+
+  .ta-collage-float-badge {
+    display: none;
+  }
+
+  .ta-universe-grid {
+    gap: 16px;
+  }
+
+  .ta-cat-panel--xl,
+  .ta-cat-panel--md,
+  .ta-cat-panel--sm {
+    grid-column: span 12;
+    min-height: 250px;
+    padding: 24px;
+  }
+
+  .ta-hero-fx-pill,
+  .ta-hero-fx-ring,
+  .ta-hero-fx-curve {
+    display: none;
+  }
+
+  .ta-service-row {
+    padding: 20px;
+  }
+
+  .ta-srv-float-label {
+    bottom: 14px;
+    inset-inline-start: 14px;
+    padding: 7px 12px;
+    font-size: 0.74rem;
+  }
+
+  .ta-fx-ring,
+  .ta-fx-square,
+  .ta-fx-dots,
+  .ta-about-float-icon {
+    display: none;
+  }
+
+  .ta-partner-banner {
+    padding: 28px 20px;
+    border-radius: 22px;
+  }
+
+  .ta-banner-collage {
+    min-height: 220px;
+  }
+
+  .ta-banner-img-1 {
+    width: 82%;
+  }
+
+  .ta-banner-img-2 {
+    width: 48%;
+  }
+
+  .ta-banner-img-3 {
+    width: 52%;
+  }
+
+  .ta-segment-panel {
+    min-height: 320px;
+    padding: 24px;
+  }
+
+  .ta-accordion .accordion-button {
+    padding: 16px 18px;
+    font-size: 0.96rem;
+  }
+
+  .ta-final-cta {
+    min-height: 460px;
+    padding-top: 52px;
+    padding-bottom: 165px;
+  }
+
+  .ta-final-title {
+    font-size: 2.05rem;
+  }
+
+  .ta-cta-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .ta-cta-btn-white,
+  .ta-cta-btn-navy {
+    width: 100%;
+    min-height: 48px;
+  }
+
+  .ta-cta-obj--left {
+    inset-inline-start: -22px;
+    bottom: -10px;
+    width: min(46vw, 200px);
+  }
+
+  .ta-cta-obj--right {
+    inset-inline-end: -24px;
+    bottom: -12px;
+    width: min(46vw, 200px);
+  }
+
+  .ta-footer-curves {
+    width: 220px;
+    height: 120px;
+  }
+}
+
+/* Small Mobile (<= 360px) */
+@media (max-width: 374.98px) {
+  :root {
+    --ta-gutter: 16px;
+  }
+
+  .ta-brand-tagline {
+    display: none;
+  }
+
+  .ta-hero {
+    padding-top: 84px;
+    padding-bottom: 155px;
+  }
+
+  .ta-hero-title {
+    font-size: 1.95rem;
+  }
+
+  .ta-process-wrap {
+    padding-inline-start: 54px;
+  }
+
+  .ta-vroad {
+    width: 36px;
+    inset-inline-start: 4px;
+  }
+
+  .ta-vtruck {
+    width: 64px;
+  }
+
+  .ta-step-item {
+    gap: 12px;
+  }
+
+  .ta-step-circle {
+    width: 42px;
+    height: 42px;
+    font-size: 0.85rem;
+  }
+}

@@ -1,0 +1,1272 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg+xml" href="assets/logo/tradeaxis-logo.svg">
+  <title>TradeAxis – Wholesale &amp; B2B Distribution</title>
+  <meta name="description"
+    content="Your dependable partner for wholesale sourcing, bulk product supply and business-focused distribution solutions.">
+
+  <!-- Apply saved theme & direction early -->
+  <script>
+    (function () {
+      var savedTheme = localStorage.getItem('ta_theme') || 'light';
+      var savedDir = localStorage.getItem('ta_dir') || 'ltr';
+      document.documentElement.setAttribute('data-theme', savedTheme);
+      document.documentElement.setAttribute('dir', savedDir);
+    })();
+  </script>
+
+  <!-- Google Fonts: Sora (Headings) & DM Sans (Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Sora:wght@600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- Bootstrap 5 CSS & Bootstrap Icons -->
+  <link id="bootstrapStylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- TradeAxis Stylesheets -->
+  <link href="css/style.css" rel="stylesheet">
+  <link href="css/responsive.css" rel="stylesheet">
+</head>
+
+<body>
+  <!-- 4. SHARED FIXED-TOP NAVBAR -->
+  <div id="navbar-placeholder"></div>
+
+  <main id="main-content">
+    <!-- 5. HERO SECTION – REFERENCE-INSPIRED CINEMATIC LAYOUT -->
+    <section class="ta-hero" aria-labelledby="hero-heading">
+      <!-- Right-dominant Warehouse Background & Left Navy Gradient Fade -->
+      <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1800&q=85"
+        alt="Massive modern wholesale distribution warehouse with industrial storage racks" class="ta-hero-bg-img"
+        loading="eager">
+      <div class="ta-hero-overlay" aria-hidden="true"></div>
+      <div class="ta-hero-glow-1" aria-hidden="true"></div>
+      <div class="ta-hero-glow-2" aria-hidden="true"></div>
+      <div class="ta-hero-dots ta-fx-dots-anim" aria-hidden="true"></div>
+      <div class="ta-fx-ring ta-hero-fx-ring" aria-hidden="true"></div>
+
+      <!-- Subtle Curved Orange SVG Accent -->
+      <svg class="ta-hero-fx-curve" viewBox="0 0 600 220" fill="none" aria-hidden="true">
+        <path d="M20 200C150 95 340 40 580 55" stroke="rgba(244, 123, 32, 0.34)" stroke-width="2"
+          stroke-dasharray="8 8" />
+        <path d="M80 210C210 120 390 72 590 88" stroke="rgba(255, 172, 85, 0.2)" stroke-width="1.5" />
+      </svg>
+
+      <!-- Top-Left Circular Warehouse Cutout with Orange Arc Border -->
+      <div class="ta-hero-corner-circle ta-hero-clip" aria-hidden="true">
+        <img src="https://images.unsplash.com/photo-1794230751709-bec47921710d?auto=format&fit=crop&w=700&q=85" alt=""
+          loading="eager">
+      </div>
+
+      <!-- Subtle Floating Info Pill in Upper Right -->
+      <div class="ta-hero-fx-pill ta-hero-anim ta-hero-anim--4" data-parallax="-10" aria-hidden="true">
+        <span class="ta-fx-pill-dot"></span>
+        <span>Wholesale Hub &bull; Coordinated Bulk Supply</span>
+      </div>
+
+      <!-- Hero Text Content (Preserved TradeAxis Content) -->
+      <div class="ta-container ta-layer-top">
+        <div class="ta-hero-content">
+          <span class="ta-hero-pill ta-hero-anim ta-hero-anim--1">WHOLESALE &amp; DISTRIBUTION SOLUTIONS</span>
+
+          <h1 id="hero-heading" class="ta-hero-title ta-hero-anim ta-hero-anim--2">
+            Powering Your Business With <span class="ta-grad-text">Smarter Supply.</span>
+          </h1>
+
+          <p class="ta-hero-desc ta-hero-anim ta-hero-anim--3">
+            Your dependable partner for wholesale sourcing, bulk product supply and business-focused distribution
+            solutions. We connect businesses with the products, supply coordination and support they need to move
+            forward.
+          </p>
+
+          <div class="ta-hero-ctas ta-hero-anim ta-hero-anim--4">
+            <a href="catalogue.html" class="ta-btn-grad">
+              <span>EXPLORE CATALOGUE</span>
+              <i class="bi bi-arrow-right ta-dir-arrow" aria-hidden="true"></i>
+            </a>
+            <a href="partners.html" class="ta-btn-ghost">
+              <span>BECOME A PARTNER</span>
+            </a>
+          </div>
+
+          <div class="ta-hero-trust ta-hero-anim ta-hero-anim--5">
+            <div class="ta-hero-trust-item">
+              <span class="ta-hero-trust-dot" aria-hidden="true"><i class="bi bi-check2"></i></span>
+              <span>Quality-Focused Sourcing</span>
+            </div>
+            <div class="ta-hero-trust-item">
+              <span class="ta-hero-trust-dot" aria-hidden="true"><i class="bi bi-check2"></i></span>
+              <span>Flexible Bulk Supply</span>
+            </div>
+            <div class="ta-hero-trust-item">
+              <span class="ta-hero-trust-dot" aria-hidden="true"><i class="bi bi-check2"></i></span>
+              <span>Dedicated Business Support</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom-Left Truck & Goods Cutout (assets/logo/home1.png) -->
+      <div class="ta-hero-truck-wrap ta-hero-anim ta-hero-anim--4">
+        <img src="assets/logo/home1.png" alt="TradeAxis freight truck and stacked wholesale goods on pallets"
+          class="ta-hero-truck-img" loading="eager">
+      </div>
+
+      <!-- Bottom Slanted Orange Ribbon + White Floor Wedge -->
+      <svg class="ta-hero-angle-svg" viewBox="0 0 1440 160" preserveAspectRatio="none" aria-hidden="true">
+        <polygon points="0,26 1050,126 1440,14 1440,160 0,160" fill="#F47B20" />
+        <polygon class="ta-hero-angle-surface" points="0,44 1050,144 1440,32 1440,160 0,160" />
+      </svg>
+    </section>
+
+    <!-- 6. PARTNER / BUSINESS TRUST STRIP -->
+    <section class="ta-trust-strip" aria-labelledby="trust-strip-heading">
+      <div class="ta-container">
+        <h2 id="trust-strip-heading" class="ta-trust-heading ta-reveal">Supporting Businesses Across the Supply Chain
+        </h2>
+        <div class="row g-2 align-items-center ta-reveal">
+          <div class="col-6 col-md-4 col-lg ta-industry-col">
+            <div class="ta-industry-item">
+              <i class="bi bi-shop" aria-hidden="true"></i>
+              <span>Retail Networks</span>
+            </div>
+          </div>
+          <div class="col-6 col-md-4 col-lg ta-industry-col">
+            <div class="ta-industry-item">
+              <i class="bi bi-box-seam" aria-hidden="true"></i>
+              <span>Wholesale Buyers</span>
+            </div>
+          </div>
+          <div class="col-6 col-md-4 col-lg ta-industry-col">
+            <div class="ta-industry-item">
+              <i class="bi bi-diagram-3" aria-hidden="true"></i>
+              <span>Distribution Partners</span>
+            </div>
+          </div>
+          <div class="col-6 col-md-6 col-lg ta-industry-col">
+            <div class="ta-industry-item">
+              <i class="bi bi-building" aria-hidden="true"></i>
+              <span>Commercial Suppliers</span>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg ta-industry-col">
+            <div class="ta-industry-item">
+              <i class="bi bi-briefcase" aria-hidden="true"></i>
+              <span>Business Resellers</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. ABOUT TRADEAXIS – OVERLAPPING IMAGE COMPOSITION -->
+    <section class="ta-section ta-section--about" aria-labelledby="about-heading">
+      <div class="ta-fx-orb ta-fx-orb--peach ta-about-orb" aria-hidden="true"></div>
+      <div class="ta-fx-ring ta-about-ring" aria-hidden="true"></div>
+      <div class="ta-fx-dots ta-about-dots" aria-hidden="true"></div>
+      <svg class="ta-fx-wave ta-about-wave" viewBox="0 0 1440 240" fill="none" preserveAspectRatio="none"
+        aria-hidden="true">
+        <path d="M-40 180C240 60 560 220 920 120C1160 55 1340 95 1480 65" stroke="rgba(244, 123, 32, 0.14)"
+          stroke-width="2.5" />
+      </svg>
+
+      <div class="ta-container ta-layer-top">
+        <div class="row align-items-center g-5">
+          <!-- Left -->
+          <div class="col-12 col-lg-6 ta-reveal-left">
+            <span class="ta-badge">WHY TRADEAXIS</span>
+            <h2 id="about-heading" class="ta-section-title">
+              Reliable Supply.<br>Stronger Business.
+            </h2>
+            <p class="ta-section-desc">
+              TradeAxis is focused on simplifying wholesale sourcing and distribution for retailers, dealers and growing
+              businesses. We bring together product-focused sourcing, organized bulk purchasing and dependable business
+              support.
+            </p>
+
+            <div class="row g-3 ta-about-benefits">
+              <div class="col-12 col-sm-6">
+                <div class="ta-about-benefit-item">
+                  <span class="ta-benefit-check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                  <span>Wholesale Product Sourcing</span>
+                </div>
+              </div>
+              <div class="col-12 col-sm-6">
+                <div class="ta-about-benefit-item">
+                  <span class="ta-benefit-check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                  <span>Bulk Order Coordination</span>
+                </div>
+              </div>
+              <div class="col-12 col-sm-6">
+                <div class="ta-about-benefit-item">
+                  <span class="ta-benefit-check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                  <span>Quality-Focused Supply</span>
+                </div>
+              </div>
+              <div class="col-12 col-sm-6">
+                <div class="ta-about-benefit-item">
+                  <span class="ta-benefit-check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                  <span>Dealer Support</span>
+                </div>
+              </div>
+              <div class="col-12 col-sm-6">
+                <div class="ta-about-benefit-item">
+                  <span class="ta-benefit-check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                  <span>Distribution Assistance</span>
+                </div>
+              </div>
+              <div class="col-12 col-sm-6">
+                <div class="ta-about-benefit-item">
+                  <span class="ta-benefit-check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                  <span>Business Enquiry Support</span>
+                </div>
+              </div>
+            </div>
+
+            <a href="about.html" class="ta-btn-grad">
+              <span>DISCOVER OUR BUSINESS</span>
+              <i class="bi bi-arrow-right ta-dir-arrow" aria-hidden="true"></i>
+            </a>
+          </div>
+
+          <!-- Right Overlapping Collage -->
+          <div class="col-12 col-lg-6 ta-reveal-right">
+            <div class="ta-collage">
+              <div class="ta-collage-orange-panel" aria-hidden="true"></div>
+
+              <svg class="ta-collage-chevrons" width="38" height="92" viewBox="0 0 38 92" fill="none"
+                aria-hidden="true">
+                <path d="M6 16L19 6L32 16" stroke="currentColor" stroke-width="3" stroke-linecap="round"
+                  stroke-linejoin="round" />
+                <path d="M6 34L19 24L32 34" stroke="currentColor" stroke-width="3" stroke-linecap="round"
+                  stroke-linejoin="round" />
+                <path d="M6 52L19 42L32 52" stroke="currentColor" stroke-width="3" stroke-linecap="round"
+                  stroke-linejoin="round" />
+                <path d="M6 70L19 60L32 70" stroke="currentColor" stroke-width="3" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+
+              <div class="ta-collage-main">
+                <img src="https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&w=1200&q=85"
+                  alt="Organized wholesale warehouse inventory aisle ready for B2B inspection" loading="lazy">
+              </div>
+
+              <div class="ta-collage-sub">
+                <img src="https://images.unsplash.com/photo-1513672494107-cd9d848a383e?auto=format&fit=crop&w=900&q=85"
+                  alt="Bulk shipping cartons staged for regional trade dispatch" loading="lazy">
+              </div>
+
+              <div class="ta-collage-float-badge">
+                <i class="bi bi-shield-check" aria-hidden="true"></i>
+                <span>Structured B2B Supply Coordination</span>
+              </div>
+
+              <div class="ta-fx-badge-icon ta-about-float-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path
+                    d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z" />
+                  <path d="m3.3 7 8.7 5 8.7-5" />
+                  <path d="M12 22V12" />
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. DARK BUSINESS CAPABILITIES SECTION -->
+    <section class="ta-section ta-section--navy ta-section--capabilities" aria-labelledby="capabilities-heading">
+      <img src="https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=1800&q=80" alt=""
+        class="ta-cap-bg-img" aria-hidden="true" loading="lazy">
+      <div class="ta-cap-bg-overlay" aria-hidden="true"></div>
+      <div class="ta-fx-sweep" aria-hidden="true"></div>
+      <div class="ta-fx-orb ta-fx-orb--glow ta-cap-orb" aria-hidden="true"></div>
+      <div class="ta-fx-ring ta-cap-ring" aria-hidden="true"></div>
+      <div class="ta-fx-square ta-cap-square" aria-hidden="true"></div>
+
+      <div class="ta-container ta-layer-top">
+        <div class="row align-items-end g-4 mb-5 ta-reveal">
+          <div class="col-12 col-lg-8">
+            <span class="ta-badge ta-badge--dark">CORE CAPABILITIES</span>
+            <h2 id="capabilities-heading" class="ta-section-title">Supply Capabilities That Support Business Growth</h2>
+            <p class="ta-section-desc">
+              Practical sourcing, bulk order handling, and trade coordination structured for dependable everyday
+              operations.
+            </p>
+          </div>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-12 col-md-6 col-xl-3 ta-reveal">
+            <div class="ta-cap-card">
+              <div class="ta-cap-head">
+                <span class="ta-cap-icon-box" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path
+                      d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z" />
+                    <path d="m3.3 7 8.7 5 8.7-5" />
+                    <path d="M12 22V12" />
+                  </svg>
+                </span>
+                <span class="ta-cap-num">01</span>
+              </div>
+              <h3 class="ta-cap-title">01 – Wholesale Sourcing</h3>
+              <p class="ta-cap-desc">Reliable access to packaging, industrial, electrical, commercial, hardware, and
+                retail supply categories.</p>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-xl-3 ta-reveal ta-delay-1">
+            <div class="ta-cap-card">
+              <div class="ta-cap-head">
+                <span class="ta-cap-icon-box" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <rect x="2" y="7" width="9" height="14" rx="1.5" />
+                    <rect x="13" y="3" width="9" height="18" rx="1.5" />
+                    <path d="M6.5 11v4" />
+                    <path d="M17.5 8v8" />
+                  </svg>
+                </span>
+                <span class="ta-cap-num">02</span>
+              </div>
+              <h3 class="ta-cap-title">02 – Bulk Order Management</h3>
+              <p class="ta-cap-desc">Organized volume quotations, consolidated SKU staging, and predictable
+                replenishment coordination.</p>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-xl-3 ta-reveal ta-delay-2">
+            <div class="ta-cap-card">
+              <div class="ta-cap-head">
+                <span class="ta-cap-icon-box" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2" />
+                    <path d="M15 18H9" />
+                    <path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14" />
+                    <circle cx="17" cy="18" r="2" />
+                    <circle cx="7" cy="18" r="2" />
+                  </svg>
+                </span>
+                <span class="ta-cap-num">03</span>
+              </div>
+              <h3 class="ta-cap-title">03 – Distribution Coordination</h3>
+              <p class="ta-cap-desc">Structured dispatch planning and freight readiness tailored to dealers and
+                multi-site buyers.</p>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-xl-3 ta-reveal ta-delay-3">
+            <div class="ta-cap-card">
+              <div class="ta-cap-head">
+                <span class="ta-cap-icon-box" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+                    <circle cx="9" cy="7" r="4" />
+                    <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+                    <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                  </svg>
+                </span>
+                <span class="ta-cap-num">04</span>
+              </div>
+              <h3 class="ta-cap-title">04 – Business Partnerships</h3>
+              <p class="ta-cap-desc">Dedicated account communication supporting long-term growth for retailers, dealers,
+                and resellers.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. PRODUCT CATEGORIES – IMMERSIVE ASYMMETRIC SHOWCASE -->
+    <section class="ta-section ta-section--universe" aria-labelledby="universe-heading">
+      <div class="ta-fx-orb ta-fx-orb--peach ta-univ-orb" aria-hidden="true"></div>
+      <div class="ta-fx-dots ta-univ-dots" aria-hidden="true"></div>
+      <div class="ta-fx-ring ta-univ-ring" aria-hidden="true"></div>
+
+      <div class="ta-container ta-layer-top">
+        <div class="row align-items-end g-4 mb-5 ta-reveal">
+          <div class="col-12 col-lg-8">
+            <span class="ta-badge">PRODUCT CATEGORIES</span>
+            <h2 id="universe-heading" class="ta-section-title">Explore Our Product Universe</h2>
+            <p class="ta-section-desc">
+              Discover product categories designed to support a wide range of wholesale and commercial requirements.
+            </p>
+          </div>
+          <div class="col-12 col-lg-4 text-lg-end">
+            <a href="catalogue.html" class="ta-link-arrow">
+              <span>EXPLORE FULL CATALOGUE</span>
+              <i class="bi bi-arrow-right ta-dir-arrow" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Asymmetric 1 Extra-Large + 2 Medium + 3 Smaller Panels -->
+        <div class="ta-universe-grid">
+          <a href="catalogue.html#packaging-supplies" class="ta-cat-panel ta-cat-panel--xl ta-reveal">
+            <img src="https://images.unsplash.com/photo-1656543802898-41c8c46683a7?auto=format&fit=crop&w=1300&q=85"
+              alt="Bulk cardboard cartons, stretch film and commercial packaging supplies" class="ta-cat-img"
+              loading="lazy">
+            <div class="ta-cat-grad" aria-hidden="true"></div>
+            <span class="ta-cat-float-arrow" aria-hidden="true"><i class="bi bi-arrow-up-right"></i></span>
+            <div class="ta-cat-body">
+              <span class="ta-cat-mini-tag">Featured Supply Line</span>
+              <h3 class="ta-cat-title">Packaging &amp; Supplies</h3>
+              <p class="ta-cat-desc">Corrugated shipping boxes, protective wraps, strapping, tapes, and palletizing
+                consumables for high-volume operations.</p>
+              <span class="ta-cat-link">
+                <span>Explore Category</span>
+                <i class="bi bi-arrow-right ta-dir-arrow" aria-hidden="true"></i>
+              </span>
+            </div>
+          </a>
+
+          <a href="catalogue.html#industrial-essentials" class="ta-cat-panel ta-cat-panel--md ta-reveal ta-delay-1">
+            <img src="https://images.unsplash.com/photo-1565793298595-6a879b1d9492?auto=format&fit=crop&w=1100&q=85"
+              alt="Industrial manufacturing essentials and operational safety supplies" class="ta-cat-img"
+              loading="lazy">
+            <div class="ta-cat-grad" aria-hidden="true"></div>
+            <span class="ta-cat-float-arrow" aria-hidden="true"><i class="bi bi-arrow-up-right"></i></span>
+            <div class="ta-cat-body">
+              <h3 class="ta-cat-title">Industrial Essentials</h3>
+              <p class="ta-cat-desc">Facility maintenance consumables, protective equipment, and industrial-grade
+                supplies.</p>
+              <span class="ta-cat-link">
+                <span>Explore Category</span>
+                <i class="bi bi-arrow-right ta-dir-arrow" aria-hidden="true"></i>
+              </span>
+            </div>
+          </a>
+
+          <a href="catalogue.html#electrical-supplies" class="ta-cat-panel ta-cat-panel--md ta-reveal ta-delay-2">
+            <img src="https://images.unsplash.com/photo-1780034766295-43db0f2a0fb7?auto=format&fit=crop&w=1100&q=85"
+              alt="Industrial electrical control panels, breakers and commercial wiring" class="ta-cat-img"
+              loading="lazy">
+            <div class="ta-cat-grad" aria-hidden="true"></div>
+            <span class="ta-cat-float-arrow" aria-hidden="true"><i class="bi bi-arrow-up-right"></i></span>
+            <div class="ta-cat-body">
+              <h3 class="ta-cat-title">Electrical Supplies</h3>
+              <p class="ta-cat-desc">Switchgear, distribution components, cabling, and commercial lighting fittings.</p>
+              <span class="ta-cat-link">
+                <span>Explore Category</span>
+                <i class="bi bi-arrow-right ta-dir-arrow" aria-hidden="true"></i>
+              </span>
+            </div>
+          </a>
+
+          <a href="catalogue.html#office-commercial" class="ta-cat-panel ta-cat-panel--sm ta-reveal">
+            <img src="https://images.unsplash.com/photo-1774878488255-5fc29c9edfcb?auto=format&fit=crop&w=900&q=85"
+              alt="Office and commercial stationery supplies arranged on shelves" class="ta-cat-img" loading="lazy">
+            <div class="ta-cat-grad" aria-hidden="true"></div>
+            <span class="ta-cat-float-arrow" aria-hidden="true"><i class="bi bi-arrow-up-right"></i></span>
+            <div class="ta-cat-body">
+              <h3 class="ta-cat-title">Office &amp; Commercial Supplies</h3>
+              <p class="ta-cat-desc">Bulk stationery, paper products, and workplace organization items.</p>
+              <span class="ta-cat-link">
+                <span>Explore Category</span>
+                <i class="bi bi-arrow-right ta-dir-arrow" aria-hidden="true"></i>
+              </span>
+            </div>
+          </a>
+
+          <a href="catalogue.html#hardware-tools" class="ta-cat-panel ta-cat-panel--sm ta-reveal ta-delay-1">
+            <img src="https://images.unsplash.com/photo-1530124566582-a618bc2615dc?auto=format&fit=crop&w=900&q=85"
+              alt="Workshop hand tools and commercial hardware supplies" class="ta-cat-img" loading="lazy">
+            <div class="ta-cat-grad" aria-hidden="true"></div>
+            <span class="ta-cat-float-arrow" aria-hidden="true"><i class="bi bi-arrow-up-right"></i></span>
+            <div class="ta-cat-body">
+              <h3 class="ta-cat-title">Hardware &amp; Tools</h3>
+              <p class="ta-cat-desc">Fasteners, trade hand tools, and durable workshop hardware packs.</p>
+              <span class="ta-cat-link">
+                <span>Explore Category</span>
+                <i class="bi bi-arrow-right ta-dir-arrow" aria-hidden="true"></i>
+              </span>
+            </div>
+          </a>
+
+          <a href="catalogue.html#retail-merchandise" class="ta-cat-panel ta-cat-panel--sm ta-reveal ta-delay-2">
+            <img src="https://images.unsplash.com/photo-1771033834141-023d630b3965?auto=format&fit=crop&w=900&q=85"
+              alt="Retail store shelves stocked with general merchandise" class="ta-cat-img" loading="lazy">
+            <div class="ta-cat-grad" aria-hidden="true"></div>
+            <span class="ta-cat-float-arrow" aria-hidden="true"><i class="bi bi-arrow-up-right"></i></span>
+            <div class="ta-cat-body">
+              <h3 class="ta-cat-title">Retail &amp; General Merchandise</h3>
+              <p class="ta-cat-desc">Store-ready everyday consumer goods and general trade lines.</p>
+              <span class="ta-cat-link">
+                <span>Explore Category</span>
+                <i class="bi bi-arrow-right ta-dir-arrow" aria-hidden="true"></i>
+              </span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. WHOLESALE SERVICES SECTION (Alternating Large Showcases) -->
+    <section class="ta-section ta-section--services" aria-labelledby="services-heading">
+      <div class="ta-fx-dots ta-srv-dots" aria-hidden="true"></div>
+      <div class="ta-fx-ring ta-srv-ring" aria-hidden="true"></div>
+
+      <div class="ta-container ta-layer-top">
+        <div class="text-center mx-auto mb-5 ta-reveal" style="max-width: 720px;">
+          <span class="ta-badge">OUR SERVICES</span>
+          <h2 id="services-heading" class="ta-section-title">Complete Wholesale Solutions Under One Roof</h2>
+          <p class="ta-section-desc mx-auto">
+            From product sourcing to business distribution support, explore services designed around your supply
+            requirements.
+          </p>
+        </div>
+
+        <div class="d-flex flex-column gap-5">
+          <!-- Service 01: Image Left, Content Right (Cream tint) -->
+          <article class="ta-service-row ta-service-row--cream ta-reveal">
+            <div class="ta-srv-orb" aria-hidden="true"></div>
+            <div class="row align-items-center g-4 g-lg-5 position-relative">
+              <div class="col-12 col-lg-6">
+                <div class="ta-service-stage">
+                  <div class="ta-service-circle-bg" aria-hidden="true"></div>
+                  <div class="ta-service-visual ta-clip-reveal">
+                    <img
+                      src="https://images.unsplash.com/photo-1721937127582-ed331de95a04?auto=format&fit=crop&w=1200&q=85"
+                      alt="Large wholesale warehouse inventory with organized pallets and cartons" loading="lazy">
+                  </div>
+                  <span class="ta-srv-float-label">
+                    <i class="bi bi-boxes" aria-hidden="true"></i>
+                    <span>Multi-Category Stock</span>
+                  </span>
+                </div>
+              </div>
+              <div class="col-12 col-lg-6">
+                <span class="ta-service-tag">SERVICE 01 – WHOLESALE PRODUCT SUPPLY</span>
+                <h3 class="ta-service-heading">Wholesale Product Supply</h3>
+                <p class="ta-service-text">
+                  Explore organized product sourcing and bulk supply solutions for your business.
+                </p>
+                <a href="services.html#wholesale-supply" class="ta-btn-grad">
+                  <span>EXPLORE WHOLESALE SUPPLY</span>
+                  <i class="bi bi-arrow-right ta-dir-arrow" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Service 02: Content Left, Image Right (White tint) -->
+          <article class="ta-service-row ta-service-row--white ta-reveal">
+            <div class="ta-srv-orb ta-srv-orb--right" aria-hidden="true"></div>
+            <div class="row align-items-center g-4 g-lg-5 position-relative">
+              <div class="col-12 col-lg-6 order-lg-2">
+                <div class="ta-service-stage">
+                  <div class="ta-service-circle-bg" aria-hidden="true"></div>
+                  <div class="ta-service-visual ta-clip-reveal">
+                    <img
+                      src="https://images.unsplash.com/photo-1769355104335-acef3aa4c9b6?auto=format&fit=crop&w=1200&q=85"
+                      alt="Wholesale packaging and palletized bulk cartons prepared for shipment" loading="lazy">
+                  </div>
+                  <span class="ta-srv-float-label">
+                    <i class="bi bi-box-seam" aria-hidden="true"></i>
+                    <span>Consolidated Orders</span>
+                  </span>
+                </div>
+              </div>
+              <div class="col-12 col-lg-6 order-lg-1">
+                <span class="ta-service-tag">SERVICE 02 – BULK ORDER MANAGEMENT</span>
+                <h3 class="ta-service-heading">Bulk Order Management</h3>
+                <p class="ta-service-text">
+                  Coordinate large-volume purchasing requirements through a structured enquiry process.
+                </p>
+                <a href="services.html#bulk-order-management" class="ta-btn-grad">
+                  <span>EXPLORE ORDER MANAGEMENT</span>
+                  <i class="bi bi-arrow-right ta-dir-arrow" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Service 03: Image Left, Content Right (Light Peach tint) -->
+          <article class="ta-service-row ta-service-row--peach ta-reveal">
+            <div class="ta-srv-orb" aria-hidden="true"></div>
+            <div class="row align-items-center g-4 g-lg-5 position-relative">
+              <div class="col-12 col-lg-6">
+                <div class="ta-service-stage">
+                  <div class="ta-service-circle-bg" aria-hidden="true"></div>
+                  <div class="ta-service-visual ta-clip-reveal">
+                    <img
+                      src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=1200&q=85"
+                      alt="Commercial distribution vehicle and logistics loading operations" loading="lazy">
+                  </div>
+                  <span class="ta-srv-float-label">
+                    <i class="bi bi-truck" aria-hidden="true"></i>
+                    <span>Dealer Dispatch Support</span>
+                  </span>
+                </div>
+              </div>
+              <div class="col-12 col-lg-6">
+                <span class="ta-service-tag">SERVICE 03 – DEALER &amp; DISTRIBUTION SUPPORT</span>
+                <h3 class="ta-service-heading">Dealer &amp; Distribution Support</h3>
+                <p class="ta-service-text">
+                  Explore supply network opportunities and distribution assistance for business partners.
+                </p>
+                <a href="services.html#dealer-distribution" class="ta-btn-grad">
+                  <span>EXPLORE DEALER SUPPORT</span>
+                  <i class="bi bi-arrow-right ta-dir-arrow" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. HOW IT WORKS – ANIMATED PROCESS -->
+    <section class="ta-section ta-process-section" aria-labelledby="process-heading">
+      <div class="ta-fx-orb ta-fx-orb--glow ta-proc-orb" aria-hidden="true"></div>
+      <div class="ta-fx-ring ta-proc-ring" aria-hidden="true"></div>
+
+      <div class="ta-container ta-layer-top">
+        <div class="text-center mx-auto ta-reveal" style="max-width: 700px;">
+          <span class="ta-badge ta-badge--dark">HOW IT WORKS</span>
+          <h2 id="process-heading" class="ta-section-title">A Simpler Way to Source and Supply</h2>
+          <p class="ta-section-desc mx-auto" style="color: rgba(243,245,246,0.78);">
+            Four straightforward steps from your initial bulk enquiry to ongoing wholesale supply coordination.
+          </p>
+        </div>
+
+        <div class="ta-process-wrap" id="taProcessWrap">
+          <!-- Desktop Horizontal Highway & Animated TradeAxis Truck -->
+          <div class="ta-highway" id="taHighway" aria-hidden="true">
+            <div class="ta-highway-road">
+              <div class="ta-highway-lanes"></div>
+              <div class="ta-highway-trail" id="taHighwayTrail"></div>
+            </div>
+
+            <!-- Destination Markers aligned to Columns 1..4 (12.5%, 37.5%, 62.5%, 87.5%) -->
+            <div class="ta-road-pin is-active" data-step-pin="0" style="--pin-pos: 12.5%;">
+              <span class="ta-road-pin-dot"></span>
+              <span class="ta-road-pin-stem"></span>
+            </div>
+            <div class="ta-road-pin" data-step-pin="1" style="--pin-pos: 37.5%;">
+              <span class="ta-road-pin-dot"></span>
+              <span class="ta-road-pin-stem"></span>
+            </div>
+            <div class="ta-road-pin" data-step-pin="2" style="--pin-pos: 62.5%;">
+              <span class="ta-road-pin-dot"></span>
+              <span class="ta-road-pin-stem"></span>
+            </div>
+            <div class="ta-road-pin" data-step-pin="3" style="--pin-pos: 87.5%;">
+              <span class="ta-road-pin-dot"></span>
+              <span class="ta-road-pin-stem"></span>
+            </div>
+
+            <!-- Realistic Side-View TradeAxis Delivery Truck (SVG Cutout) -->
+            <div class="ta-truck" id="taDesktopTruck">
+              <div class="ta-truck-underglow"></div>
+              <div class="ta-truck-chassis">
+                <svg class="ta-truck-svg" viewBox="0 0 180 76" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <!-- Soft Road Shadow -->
+                  <ellipse cx="90" cy="69" rx="76" ry="5" fill="rgba(4, 14, 24, 0.55)" />
+                  <!-- Under-frame & Rear Bumper -->
+                  <rect x="14" y="49" width="148" height="8" rx="2" fill="#0D1F33" />
+                  <rect x="10" y="45" width="7" height="10" rx="1.5" fill="#182C42" />
+                  <!-- Cargo Box Body -->
+                  <rect x="12" y="10" width="106" height="40" rx="4" fill="#FFFFFF" stroke="#DCE3EA"
+                    stroke-width="1.5" />
+                  <rect x="12" y="42" width="106" height="8" rx="1" fill="#F47B20" />
+                  <line x1="34" y1="12" x2="34" y2="41" stroke="#EEF2F6" stroke-width="1.2" />
+                  <line x1="60" y1="12" x2="60" y2="41" stroke="#EEF2F6" stroke-width="1.2" />
+                  <line x1="86" y1="12" x2="86" y2="41" stroke="#EEF2F6" stroke-width="1.2" />
+                  <!-- TradeAxis Mini Cube Mark + Wordmark on Cargo Box -->
+                  <rect x="22" y="18" width="16" height="16" rx="4" fill="#F47B20" />
+                  <path d="M30 20.5L35 23.3V28.7L30 31.5L25 28.7V23.3L30 20.5Z" stroke="#FFFFFF" stroke-width="1.2"
+                    stroke-linejoin="round" />
+                  <text x="43" y="29.5" fill="#071C32" font-family="Sora, sans-serif" font-size="10.5" font-weight="800"
+                    letter-spacing="-0.3">TradeAxis</text>
+                  <!-- Cab Connector -->
+                  <rect x="118" y="22" width="5" height="27" fill="#10253B" />
+                  <!-- Commercial Cab -->
+                  <path d="M122 18H146C153 18 159 22 163 31L168 41V52C168 54 166.5 55 164.5 55H122V18Z" fill="#F7F9FB"
+                    stroke="#D5DEE7" stroke-width="1.4" />
+                  <!-- Aerodynamic Roof Deflector -->
+                  <path d="M122 18L137 12H145C148 12 150 14 150 18H122Z" fill="#E8EEF4" />
+                  <!-- Tinted Cab Windshield & Side Window -->
+                  <path d="M138 22H149C153 22 157 26 160 33H138V22Z" fill="#0B2C48" />
+                  <path d="M140 24H148C151 24 154 27 156 31H140V24Z" fill="#214E73" opacity="0.65" />
+                  <rect x="125" y="22" width="10" height="11" rx="1.5" fill="#0B2C48" />
+                  <!-- Orange Cab Accent Stripe & Headlight -->
+                  <rect x="122" y="38" width="44" height="3.5" fill="#F47B20" />
+                  <rect x="163" y="43" width="5" height="5" rx="1" fill="#FFB258" />
+                  <rect x="164" y="49" width="4" height="4" rx="1" fill="#1D2B3A" />
+                  <!-- Side Mirror -->
+                  <rect x="135" y="24" width="2.5" height="8" rx="1" fill="#071C32" />
+                  <!-- Rotating Rear Wheel -->
+                  <g class="ta-truck-wheel ta-truck-wheel--rear">
+                    <circle cx="44" cy="57" r="10.5" fill="#121C26" stroke="#2D3E50" stroke-width="1.5" />
+                    <circle cx="44" cy="57" r="5.5" fill="#CFD8E3" />
+                    <line x1="44" y1="51.5" x2="44" y2="62.5" stroke="#5A6C7E" stroke-width="1.4" />
+                    <line x1="38.5" y1="57" x2="49.5" y2="57" stroke="#5A6C7E" stroke-width="1.4" />
+                    <circle cx="44" cy="57" r="2" fill="#F47B20" />
+                  </g>
+                  <!-- Rotating Front Wheel -->
+                  <g class="ta-truck-wheel ta-truck-wheel--front">
+                    <circle cx="144" cy="57" r="10.5" fill="#121C26" stroke="#2D3E50" stroke-width="1.5" />
+                    <circle cx="144" cy="57" r="5.5" fill="#CFD8E3" />
+                    <line x1="144" y1="51.5" x2="144" y2="62.5" stroke="#5A6C7E" stroke-width="1.4" />
+                    <line x1="138.5" y1="57" x2="149.5" y2="57" stroke="#5A6C7E" stroke-width="1.4" />
+                    <circle cx="144" cy="57" r="2" fill="#F47B20" />
+                  </g>
+                </svg>
+              </div>
+            </div>
+          </div>
+
+          <!-- Mobile / Tablet Vertical Road & Truck Track -->
+          <div class="ta-vroad" id="taVRoad" aria-hidden="true">
+            <div class="ta-vroad-surface">
+              <div class="ta-vroad-lanes"></div>
+              <div class="ta-vroad-trail" id="taVRoadTrail"></div>
+            </div>
+            <div class="ta-vtruck" id="taMobileTruck">
+              <svg class="ta-vtruck-svg" viewBox="0 0 180 76" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="12" y="10" width="106" height="40" rx="4" fill="#FFFFFF" stroke="#DCE3EA" stroke-width="1.5" />
+                <rect x="12" y="42" width="106" height="8" rx="1" fill="#F47B20" />
+                <rect x="22" y="18" width="16" height="16" rx="4" fill="#F47B20" />
+                <text x="43" y="29.5" fill="#071C32" font-family="Sora, sans-serif" font-size="10.5"
+                  font-weight="800">TradeAxis</text>
+                <path d="M122 18H146C153 18 159 22 163 31L168 41V52C168 54 166.5 55 164.5 55H122V18Z" fill="#F7F9FB" />
+                <path d="M138 22H149C153 22 157 26 160 33H138V22Z" fill="#0B2C48" />
+                <rect x="122" y="38" width="44" height="3.5" fill="#F47B20" />
+                <circle cx="44" cy="57" r="10" fill="#121C26" />
+                <circle cx="44" cy="57" r="4.5" fill="#CFD8E3" />
+                <circle cx="144" cy="57" r="10" fill="#121C26" />
+                <circle cx="144" cy="57" r="4.5" fill="#CFD8E3" />
+              </svg>
+            </div>
+          </div>
+
+          <div class="row g-4">
+            <div class="col-12 col-lg-3">
+              <div class="ta-step-item is-active" data-process-step="0">
+                <div class="ta-step-circle">
+                  <span class="ta-step-num">01</span>
+                  <span class="ta-step-check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                </div>
+                <div class="ta-step-box">
+                  <span class="ta-step-icon" aria-hidden="true"><i class="bi bi-clipboard2-check"></i></span>
+                  <h3 class="ta-step-title">Tell Us What You Need</h3>
+                  <p class="ta-step-desc">Share your products, quantity and supply requirements.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12 col-lg-3">
+              <div class="ta-step-item" data-process-step="1">
+                <div class="ta-step-circle">
+                  <span class="ta-step-num">02</span>
+                  <span class="ta-step-check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                </div>
+                <div class="ta-step-box">
+                  <span class="ta-step-icon" aria-hidden="true"><i class="bi bi-chat-dots"></i></span>
+                  <h3 class="ta-step-title">Discuss Your Requirements</h3>
+                  <p class="ta-step-desc">Coordinate product information, availability and order details.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12 col-lg-3">
+              <div class="ta-step-item" data-process-step="2">
+                <div class="ta-step-circle">
+                  <span class="ta-step-num">03</span>
+                  <span class="ta-step-check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                </div>
+                <div class="ta-step-box">
+                  <span class="ta-step-icon" aria-hidden="true"><i class="bi bi-box2-heart"></i></span>
+                  <h3 class="ta-step-title">Confirm Your Order</h3>
+                  <p class="ta-step-desc">Finalize the bulk order and agreed supply arrangements.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12 col-lg-3">
+              <div class="ta-step-item" data-process-step="3">
+                <div class="ta-step-circle">
+                  <span class="ta-step-num">04</span>
+                  <span class="ta-step-check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                </div>
+                <div class="ta-step-box">
+                  <span class="ta-step-icon" aria-hidden="true"><i class="bi bi-arrow-repeat"></i></span>
+                  <h3 class="ta-step-title">Build a Supply Relationship</h3>
+                  <p class="ta-step-desc">Continue working together through ongoing business support.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Completion Pill -->
+          <div class="ta-journey-complete" id="taJourneyComplete" aria-live="polite">
+            <span class="ta-journey-badge-dot" aria-hidden="true"><i class="bi bi-check-circle-fill"></i></span>
+            <span>Your Supply Journey, Connected.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12. FEATURED BUSINESS PARTNERSHIP BANNER -->
+    <section class="ta-section ta-section--white" aria-labelledby="partner-banner-heading">
+      <div class="ta-container">
+        <div class="ta-partner-banner ta-reveal">
+          <div class="ta-banner-ring-1" aria-hidden="true"></div>
+          <div class="ta-banner-ring-2" aria-hidden="true"></div>
+          <div class="ta-fx-square ta-banner-square" aria-hidden="true"></div>
+          <svg class="ta-banner-wave" viewBox="0 0 1200 320" fill="none" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M-40 260C220 120 460 300 760 150C960 50 1120 120 1240 80" stroke="rgba(255,255,255,0.16)"
+              stroke-width="44" stroke-linecap="round" />
+          </svg>
+
+          <div class="row align-items-center g-5 position-relative">
+            <div class="col-12 col-lg-6">
+              <span class="ta-badge"
+                style="background: rgba(4, 19, 33, 0.22); border-color: rgba(255,255,255,0.35); color: #FFFFFF;">
+                BUSINESS PARTNERSHIPS
+              </span>
+              <h2 id="partner-banner-heading" class="ta-banner-title">
+                Grow Beyond Boundaries With TradeAxis.
+              </h2>
+              <p class="ta-banner-desc">
+                Join a growing business network and explore wholesale and distribution opportunities built around
+                long-term collaboration.
+              </p>
+              <a href="partners.html" class="ta-btn-navy">
+                <span>EXPLORE PARTNERSHIP</span>
+                <i class="bi bi-arrow-right ta-dir-arrow" aria-hidden="true"></i>
+              </a>
+            </div>
+
+            <div class="col-12 col-lg-6">
+              <div class="ta-banner-collage">
+                <div class="ta-banner-img-1">
+                  <img
+                    src="https://images.unsplash.com/photo-1721937127582-ed331de95a04?auto=format&fit=crop&w=1000&q=85"
+                    alt="Stacked bulk pallet inventory inside a wholesale depot" loading="lazy">
+                </div>
+                <div class="ta-banner-img-2">
+                  <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=800&q=85"
+                    alt="Business professionals discussing wholesale supply collaboration" loading="lazy">
+                </div>
+                <div class="ta-banner-img-3">
+                  <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=800&q=85"
+                    alt="Trade account team planning distribution packaging and procurement" loading="lazy">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 13. WHY CHOOSE TRADEAXIS (White Section) -->
+    <section class="ta-section ta-section--why" aria-labelledby="why-ahead-heading">
+      <div class="ta-fx-orb ta-fx-orb--peach ta-why-orb" aria-hidden="true"></div>
+      <div class="ta-fx-ring ta-why-ring" aria-hidden="true"></div>
+      <div class="ta-fx-square ta-why-square" aria-hidden="true"></div>
+
+      <div class="ta-container ta-layer-top">
+        <div class="row align-items-end g-4 mb-5 ta-reveal">
+          <div class="col-12 col-lg-8">
+            <span class="ta-badge">THE TRADEAXIS ADVANTAGE</span>
+            <h2 id="why-ahead-heading" class="ta-section-title">Built for Businesses That Think Ahead</h2>
+            <p class="ta-section-desc">
+              A clear, dependable foundation tailored to commercial buyers and growing trade networks.
+            </p>
+          </div>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-12 col-md-6 col-xl-3 ta-reveal">
+            <div class="ta-why-block">
+              <span class="ta-why-circle" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <circle cx="12" cy="5" r="3" />
+                  <circle cx="5" cy="19" r="3" />
+                  <circle cx="19" cy="19" r="3" />
+                  <path d="M10.5 7.5 6.5 16.5" />
+                  <path d="M13.5 7.5 17.5 16.5" />
+                  <path d="M8 19h8" />
+                </svg>
+              </span>
+              <h3 class="ta-why-title">Dependable Supply Coordination</h3>
+              <p class="ta-why-desc">Structured order scheduling and communication designed to prevent unexpected stock
+                disruptions.</p>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-xl-3 ta-reveal ta-delay-1">
+            <div class="ta-why-block">
+              <span class="ta-why-circle" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" />
+                  <path d="M3 6h18" />
+                  <path d="M16 10a4 4 0 0 1-8 0" />
+                </svg>
+              </span>
+              <h3 class="ta-why-title">Flexible Wholesale Requirements</h3>
+              <p class="ta-why-desc">Adaptable bulk purchasing structures that match both single-storefront and
+                multi-branch orders.</p>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-xl-3 ta-reveal ta-delay-2">
+            <div class="ta-why-block">
+              <span class="ta-why-circle" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z" />
+                  <path d="m9 12 2 2 4-4" />
+                </svg>
+              </span>
+              <h3 class="ta-why-title">Quality-Focused Sourcing</h3>
+              <p class="ta-why-desc">Careful attention to product integrity and commercial readiness across every
+                wholesale category.</p>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-xl-3 ta-reveal ta-delay-3">
+            <div class="ta-why-block">
+              <span class="ta-why-circle" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path
+                    d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3" />
+                </svg>
+              </span>
+              <h3 class="ta-why-title">Business-Oriented Support</h3>
+              <p class="ta-why-desc">Responsive B2B specialists ready to assist with quotations, category lists, and
+                partner onboarding.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 14. BUSINESS SEGMENTS -->
+    <section class="ta-section ta-section--segments" aria-labelledby="segments-heading">
+      <div class="ta-fx-dots ta-seg-dots" aria-hidden="true"></div>
+      <svg class="ta-fx-wave ta-seg-wave" viewBox="0 0 1440 220" fill="none" preserveAspectRatio="none"
+        aria-hidden="true">
+        <path d="M-20 120C280 20 580 190 920 90C1150 25 1330 85 1470 50" stroke="rgba(244, 123, 32, 0.14)"
+          stroke-width="2" stroke-dasharray="10 8" />
+      </svg>
+
+      <div class="ta-container ta-layer-top">
+        <div class="row align-items-end g-4 mb-5 ta-reveal">
+          <div class="col-12 col-lg-8">
+            <span class="ta-badge">WHO WE SERVE</span>
+            <h2 id="segments-heading" class="ta-section-title">Wholesale Solutions for Different Business Needs</h2>
+            <p class="ta-section-desc">
+              Dedicated supply and partnership tracks tailored to how each organization buys and distributes goods.
+            </p>
+          </div>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-12 col-lg-4 ta-reveal">
+            <article class="ta-segment-panel">
+              <img src="https://images.unsplash.com/photo-1576602976047-174e57a47881?auto=format&fit=crop&w=1000&q=85"
+                alt="Retail store interior stocked with merchandise" loading="lazy">
+              <div class="ta-segment-overlay" aria-hidden="true"></div>
+              <span class="ta-seg-float-arrow" aria-hidden="true"><i class="bi bi-arrow-up-right"></i></span>
+              <div class="ta-segment-content">
+                <span class="ta-segment-label">RETAILERS</span>
+                <p class="ta-segment-desc">
+                  Explore product sourcing and wholesale purchasing solutions for retail requirements.
+                </p>
+                <a href="partners.html#retailers" class="ta-link-arrow">
+                  <span>EXPLORE OPPORTUNITIES</span>
+                  <i class="bi bi-arrow-right ta-dir-arrow" aria-hidden="true"></i>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-lg-4 ta-reveal ta-delay-1">
+            <article class="ta-segment-panel">
+              <img src="https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?auto=format&fit=crop&w=1000&q=85"
+                alt="Regional distribution freight and commercial cargo operations" loading="lazy">
+              <div class="ta-segment-overlay" aria-hidden="true"></div>
+              <span class="ta-seg-float-arrow" aria-hidden="true"><i class="bi bi-arrow-up-right"></i></span>
+              <div class="ta-segment-content">
+                <span class="ta-segment-label">DEALERS</span>
+                <p class="ta-segment-desc">
+                  Build stronger supply relationships through dealer-oriented business opportunities.
+                </p>
+                <a href="partners.html#dealers" class="ta-link-arrow">
+                  <span>EXPLORE OPPORTUNITIES</span>
+                  <i class="bi bi-arrow-right ta-dir-arrow" aria-hidden="true"></i>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-lg-4 ta-reveal ta-delay-2">
+            <article class="ta-segment-panel">
+              <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1000&q=85"
+                alt="Commercial procurement team reviewing operational supply plans" loading="lazy">
+              <div class="ta-segment-overlay" aria-hidden="true"></div>
+              <span class="ta-seg-float-arrow" aria-hidden="true"><i class="bi bi-arrow-up-right"></i></span>
+              <div class="ta-segment-content">
+                <span class="ta-segment-label">COMMERCIAL BUSINESSES</span>
+                <p class="ta-segment-desc">
+                  Discover bulk supply solutions for commercial and operational requirements.
+                </p>
+                <a href="partners.html#business-partners" class="ta-link-arrow">
+                  <span>EXPLORE OPPORTUNITIES</span>
+                  <i class="bi bi-arrow-right ta-dir-arrow" aria-hidden="true"></i>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 15. BUSINESS INSIGHTS SECTION -->
+    <section class="ta-section ta-section--insights" aria-labelledby="insights-heading">
+      <div class="ta-fx-orb ta-fx-orb--peach ta-ins-orb" aria-hidden="true"></div>
+      <div class="ta-fx-ring ta-ins-ring" aria-hidden="true"></div>
+
+      <div class="ta-container ta-layer-top">
+        <div class="row align-items-end g-4 mb-5 ta-reveal">
+          <div class="col-12 col-lg-8">
+            <span class="ta-badge">BUSINESS INSIGHTS</span>
+            <h2 id="insights-heading" class="ta-section-title">Insights for Smarter Wholesale Decisions</h2>
+            <p class="ta-section-desc">
+              Editorial perspectives on wholesale purchasing, supply network stability, and B2B distribution
+              partnerships.
+            </p>
+          </div>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-12 col-lg-4 ta-reveal">
+            <article class="ta-insight-card">
+              <div class="ta-insight-media">
+                <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=1000&q=85"
+                  alt="Wholesale procurement handshake and commercial agreement" loading="lazy">
+                <span class="ta-insight-cat">Procurement</span>
+              </div>
+              <div class="ta-insight-body">
+                <h3 class="ta-insight-title">Understanding Wholesale Purchasing.</h3>
+                <p class="ta-insight-desc">
+                  How structured bulk ordering simplifies stock replenishment and improves purchasing consistency across
+                  busy cycles.
+                </p>
+                <button type="button" class="ta-link-arrow ta-insight-btn" data-insight-id="wholesale-purchasing">
+                  <span>Read More</span>
+                  <i class="bi bi-arrow-right ta-dir-arrow" aria-hidden="true"></i>
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-lg-4 ta-reveal ta-delay-1">
+            <article class="ta-insight-card">
+              <div class="ta-insight-media">
+                <img src="https://images.unsplash.com/photo-1779684998897-ce5de594a5ac?auto=format&fit=crop&w=1000&q=85"
+                  alt="Stocked retail supply shelves showcasing organized product lines" loading="lazy">
+                <span class="ta-insight-cat">Supply Network</span>
+              </div>
+              <div class="ta-insight-body">
+                <h3 class="ta-insight-title">Building a Reliable Supply Network.</h3>
+                <p class="ta-insight-desc">
+                  Key coordination practices that help growing retailers and dealers keep multi-category shelves
+                  reliably stocked.
+                </p>
+                <button type="button" class="ta-link-arrow ta-insight-btn" data-insight-id="supply-network">
+                  <span>Read More</span>
+                  <i class="bi bi-arrow-right ta-dir-arrow" aria-hidden="true"></i>
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-lg-4 ta-reveal ta-delay-2">
+            <article class="ta-insight-card">
+              <div class="ta-insight-media">
+                <img src="https://images.unsplash.com/photo-1776010366242-b093f395f796?auto=format&fit=crop&w=1000&q=85"
+                  alt="Organized commercial display shelves and wholesale distribution planning" loading="lazy">
+                <span class="ta-insight-cat">Partnerships</span>
+              </div>
+              <div class="ta-insight-body">
+                <h3 class="ta-insight-title">Choosing the Right Distribution Partner.</h3>
+                <p class="ta-insight-desc">
+                  Essential factors commercial buyers evaluate when selecting a long-term wholesale supply collaborator.
+                </p>
+                <button type="button" class="ta-link-arrow ta-insight-btn" data-insight-id="distribution-partner">
+                  <span>Read More</span>
+                  <i class="bi bi-arrow-right ta-dir-arrow" aria-hidden="true"></i>
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 16. FAQ SECTION -->
+
+
+    <!-- 17. FINAL CTA – FULL-WIDTH ORANGE & CORAL SHOWCASE -->
+    <section class="ta-final-cta" aria-labelledby="final-cta-heading">
+      <!-- Decorative Flowing Waves, Glows & Geometric Rings -->
+      <div class="ta-cta-texture" aria-hidden="true"></div>
+      <div class="ta-cta-orb ta-cta-orb--left ta-reveal" aria-hidden="true"></div>
+      <div class="ta-cta-orb ta-cta-orb--right ta-reveal" aria-hidden="true"></div>
+
+      <svg class="ta-cta-waves" viewBox="0 0 1440 560" fill="none" preserveAspectRatio="none" aria-hidden="true">
+        <path
+          d="M-60 440C160 440 240 170 430 170C620 170 590 430 790 430C980 430 960 95 1185 95C1320 95 1405 185 1510 215"
+          stroke="rgba(255, 255, 255, 0.14)" stroke-width="62" stroke-linecap="round" />
+        <path d="M-40 120C210 155 290 365 560 355C830 345 910 120 1200 135C1340 142 1425 220 1500 250"
+          stroke="rgba(255, 255, 255, 0.06)" stroke-width="2" />
+      </svg>
+
+      <!-- Subtle Bottom-Center Circular Line Accent -->
+      <div class="ta-cta-center-ring ta-reveal" aria-hidden="true"></div>
+
+      <!-- Left Transparent PNG: Forklift & Wholesale Container -->
+      <div class="ta-cta-obj ta-cta-obj--left ta-reveal-left">
+        <div class="ta-cta-parallax" data-cta-parallax="14">
+          <img src="assets/images/cta-container.png"
+            alt="Industrial forklift handling a TradeAxis wholesale shipping container"
+            class="ta-cta-obj-img ta-cta-obj-img--left" loading="lazy">
+        </div>
+      </div>
+
+      <!-- Right Transparent PNG: Cargo Vessel Bow -->
+      <div class="ta-cta-obj ta-cta-obj--right ta-reveal-right">
+        <div class="ta-cta-parallax" data-cta-parallax="-14">
+          <img src="assets/images/cta-ship.png"
+            alt="Modern commercial cargo ship supporting global wholesale distribution"
+            class="ta-cta-obj-img ta-cta-obj-img--right" loading="lazy">
+        </div>
+      </div>
+
+      <!-- Centered Upper-Middle Content -->
+      <div class="ta-container ta-cta-inner">
+        <div class="ta-final-box">
+          <span class="ta-cta-eyebrow ta-reveal">YOUR BUSINESS. OUR SUPPLY NETWORK.</span>
+
+          <h2 id="final-cta-heading" class="ta-final-title ta-reveal ta-delay-1">
+            More Than Just<br>A Wholesale Supplier
+          </h2>
+
+          <p class="ta-final-desc ta-reveal ta-delay-2">
+            Discover dependable wholesale sourcing, flexible bulk supply and distribution solutions designed to move
+            your business forward.
+          </p>
+
+          <div class="ta-cta-actions ta-reveal ta-delay-3">
+            <a href="contact.html" class="ta-cta-btn-white">
+              <span>Contact Our Team</span>
+              <i class="bi bi-arrow-right ta-dir-arrow" aria-hidden="true"></i>
+            </a>
+            <a href="catalogue.html" class="ta-cta-btn-navy">
+              <span>Explore Catalogue</span>
+              <i class="bi bi-arrow-right ta-dir-arrow" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 18. SHARED REUSABLE FOOTER -->
+  <div id="footer-placeholder"></div>
+
+  <!-- Account Modal (Profile Dropdown: Login & Signup) -->
+  <div class="modal fade" id="tradeAuthModal" tabindex="-1" aria-labelledby="tradeAuthModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content ta-modal-content">
+        <div class="modal-header border-bottom">
+          <h2 class="modal-title fs-5 fw-bold" id="tradeAuthModalLabel">TradeAxis Account Login</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-4">
+          <div class="ta-auth-tabs mb-3" role="tablist">
+            <button type="button" class="ta-auth-tab active" id="authTabLogin">Login</button>
+            <button type="button" class="ta-auth-tab" id="authTabSignup">Signup</button>
+          </div>
+          <form id="tradeAuthForm" novalidate>
+            <div class="mb-3 d-none" id="authCompanyGroup">
+              <label for="authCompany" class="form-label fw-medium">Business / Company Name</label>
+              <input type="text" class="form-control" id="authCompany" placeholder="e.g. Crestline Retail Supply">
+            </div>
+            <div class="mb-3">
+              <label for="authEmail" class="form-label fw-medium">Business Email</label>
+              <input type="email" class="form-control" id="authEmail" placeholder="buyer@company.com" required>
+            </div>
+            <div class="mb-3">
+              <label for="authPassword" class="form-label fw-medium">Password</label>
+              <input type="password" class="form-control" id="authPassword" placeholder="Minimum 6 characters" required>
+            </div>
+            <button type="submit" class="ta-btn-grad w-100" id="authSubmitBtn">Sign In</button>
+            <div id="authFormFeedback" class="small mt-2" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Business Insight Reader Modal -->
+  <div class="modal fade" id="tradeInsightModal" tabindex="-1" aria-labelledby="tradeInsightModalLabel"
+    aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content ta-modal-content">
+        <div class="modal-header border-bottom">
+          <div>
+            <span class="d-block small fw-bold text-uppercase" style="color: var(--ta-orange);"
+              id="tradeInsightTag"></span>
+            <h2 class="modal-title fs-5 fw-bold" id="tradeInsightModalLabel"></h2>
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-4" id="tradeInsightBody"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Legal Policy Modal -->
+  <div class="modal fade" id="tradeLegalModal" tabindex="-1" aria-labelledby="tradeLegalModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content ta-modal-content">
+        <div class="modal-header border-bottom">
+          <h2 class="modal-title fs-5 fw-bold" id="tradeLegalModalLabel">Privacy Policy</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-4" id="tradeLegalBody"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- TradeAxis Scripts -->
+  <script src="js/navbar.js"></script>
+  <script src="js/footer.js"></script>
+  <script src="js/main.js"></script>
+</body>
+
+</html>

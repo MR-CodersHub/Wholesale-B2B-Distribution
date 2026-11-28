@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg+xml" href="assets/logo/tradeaxis-logo.svg">
+  <title>Sign In – TradeAxis Wholesale &amp; B2B Distribution</title>
+  <meta name="description"
+    content="Sign in to your TradeAxis Wholesale &amp; B2B Distribution account to manage bulk sourcing, supply coordination, and partner operations.">
+
+  <!-- Apply saved theme & direction early -->
+  <script>
+    (function () {
+      var savedTheme = localStorage.getItem('ta_theme') || 'light';
+      var savedDir = localStorage.getItem('ta_dir') || 'ltr';
+      document.documentElement.setAttribute('data-theme', savedTheme);
+      document.documentElement.setAttribute('dir', savedDir);
+    })();
+  </script>
+
+  <!-- Google Fonts: Sora (Headings) & DM Sans (Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Sora:wght@600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- Bootstrap 5 CSS & Bootstrap Icons -->
+  <link id="bootstrapStylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- TradeAxis Core + Auth Stylesheets -->
+  <link href="css/style.css" rel="stylesheet">
+  <link href="assets/css/auth.css" rel="stylesheet">
+</head>
+
+<body class="ta-auth-body ta-auth-page--login">
+  <!-- Top Bar: Back to Home + Theme & Direction Controls -->
+  <header class="ta-auth-topbar" role="banner">
+    <a href="index.html" class="ta-auth-back-btn">
+      <i class="bi bi-arrow-left ta-dir-arrow" aria-hidden="true"></i>
+      <span>Back to Home</span>
+    </a>
+
+    <div class="ta-auth-utility-actions">
+      <button type="button" class="ta-icon-pill ta-rtl-toggle" id="rtlToggleBtn"
+        aria-label="Switch text direction between LTR and RTL" title="Toggle RTL / LTR">
+        <i class="bi bi-arrow-left-right" aria-hidden="true"></i>
+        <span class="ta-rtl-label">LTR</span>
+      </button>
+
+      <button type="button" class="ta-icon-btn ta-theme-toggle" id="themeToggleBtn"
+        aria-label="Toggle Light or Dark mode" title="Toggle Light / Dark Mode">
+        <i class="bi bi-moon ta-theme-icon-dark" aria-hidden="true"></i>
+        <i class="bi bi-sun ta-theme-icon-light d-none" aria-hidden="true"></i>
+      </button>
+    </div>
+  </header>
+
+  <main class="ta-auth-shell" id="main-content">
+    <!-- Left Side: Editorial Warehouse Storytelling Pane (~48%) -->
+    <aside class="ta-auth-visual" aria-label="TradeAxis Distribution Highlights">
+      <div class="ta-auth-stage">
+        <img src="assets/images/auth/login-warehouse.jpg"
+          alt="Modern wholesale distribution facility with organized high-bay storage aisles" class="ta-auth-photo"
+          loading="eager">
+        <div class="ta-auth-photo-overlay" aria-hidden="true"></div>
+        <div class="ta-auth-dots" aria-hidden="true"></div>
+        <div class="ta-auth-geom-ring" aria-hidden="true"></div>
+        <div class="ta-auth-geom-orb" aria-hidden="true"></div>
+
+        <!-- Animated Orange Distribution Route SVG -->
+        <svg class="ta-auth-route-svg" viewBox="0 0 640 160" fill="none" xmlns="http://www.w3.org/2000/svg"
+          aria-hidden="true">
+          <path class="ta-auth-route-dash" d="M-20 128 C 145 34, 345 142, 660 36" stroke="rgba(255, 172, 85, 0.56)"
+            stroke-width="2.2" />
+          <path d="M-10 140 C 165 56, 360 152, 650 58" stroke="rgba(244, 123, 32, 0.25)" stroke-width="1.4" />
+          <circle class="ta-auth-route-pulse" cx="176" cy="76" r="5" fill="#FFAC55" />
+          <circle cx="176" cy="76" r="11" stroke="rgba(255, 172, 85, 0.38)" stroke-width="1.5" />
+          <circle class="ta-auth-route-pulse" cx="468" cy="84" r="5" fill="#F47B20" />
+        </svg>
+
+        <!-- Top Stage Pills -->
+        <div class="ta-auth-stage-top">
+          <div class="ta-auth-glass-pill">
+            <span class="ta-auth-pill-dot" aria-hidden="true"></span>
+            <span>Verified B2B Trade Hub</span>
+          </div>
+
+          <div class="ta-auth-floating-chip" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M12 2L3 7v10l9 5 9-5V7l-9-5z" />
+              <path d="M12 22V12" />
+              <path d="M21 7l-9 5-9-5" />
+            </svg>
+            <span>Coordinated Dispatch Routes</span>
+          </div>
+        </div>
+
+        <!-- Brand Messaging Card -->
+        <div class="ta-auth-story-card">
+          <div class="ta-auth-story-accent" aria-hidden="true"></div>
+          <span class="ta-auth-story-brand">TradeAxis</span>
+          <h2 class="ta-auth-story-title">Connecting Businesses. Powering Distribution.</h2>
+          <p class="ta-auth-story-desc">
+            Discover a smarter way to connect with trusted suppliers, manage wholesale opportunities, and grow your
+            business through a reliable distribution network.
+          </p>
+
+          <ul class="ta-auth-trust-list">
+            <li class="ta-auth-trust-item">
+              <span class="ta-auth-trust-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+                  <circle cx="9" cy="7" r="4" />
+                  <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                </svg>
+              </span>
+              <span>Reliable Business Connections</span>
+            </li>
+            <li class="ta-auth-trust-item">
+              <span class="ta-auth-trust-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <rect x="2" y="7" width="20" height="14" rx="2" />
+                  <path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2" />
+                  <path d="M2 13h20" />
+                </svg>
+              </span>
+              <span>Smarter Wholesale Operations</span>
+            </li>
+            <li class="ta-auth-trust-item">
+              <span class="ta-auth-trust-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M3 17l6-6 4 4 8-8" />
+                  <path d="M17 7h4v4" />
+                </svg>
+              </span>
+              <span>Growing Distribution Networks</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Right Side: Authentication Form Workspace (~52%) -->
+    <section class="ta-auth-form-pane" aria-labelledby="loginHeading">
+      <div class="ta-auth-form-ambient" aria-hidden="true"></div>
+      <div class="ta-auth-form-dots" aria-hidden="true"></div>
+
+      <div class="ta-auth-card">
+        <!-- TradeAxis Brand Wordmark -->
+        <a href="index.html" class="ta-auth-wordmark" aria-label="TradeAxis Home">
+          <span class="ta-auth-wordmark-badge" aria-hidden="true">
+            <svg viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="taLogoGradAuthLogin" x1="0" y1="0" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#F47B20" />
+                  <stop offset="100%" stop-color="#FFAC55" />
+                </linearGradient>
+              </defs>
+              <rect width="44" height="44" rx="12" fill="url(#taLogoGradAuthLogin)" />
+              <path d="M22 9.5L32.5 15.5V28.5L22 34.5L11.5 28.5V15.5L22 9.5Z" stroke="#FFFFFF" stroke-width="2.2"
+                stroke-linejoin="round" />
+              <path d="M22 22L32.5 15.5M22 22L11.5 15.5M22 22V34.5" stroke="#FFFFFF" stroke-width="2.2"
+                stroke-linecap="round" stroke-linejoin="round" />
+              <path d="M16.75 12.5L27.25 18.5" stroke="#FFF1E0" stroke-width="1.8" stroke-linecap="round" />
+            </svg>
+          </span>
+          <span>
+            <span class="ta-auth-wordmark-name">TradeAxis</span>
+            <span class="ta-auth-wordmark-sub">Wholesale &amp; Distribution Portal</span>
+          </span>
+        </a>
+
+        <h1 id="loginHeading" class="ta-auth-heading">Welcome Back</h1>
+        <p class="ta-auth-subcopy">Sign in to continue your business journey with TradeAxis.</p>
+
+        <form id="taLoginForm" novalidate>
+          <!-- Email Address -->
+          <div class="ta-auth-field">
+            <label for="loginEmail" class="ta-auth-label">Email Address</label>
+            <div class="ta-input-wrap">
+              <span class="ta-input-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <rect x="2" y="4" width="20" height="16" rx="2" />
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                </svg>
+              </span>
+              <input type="email" id="loginEmail" name="email" class="ta-auth-input"
+                placeholder="Enter your email address" autocomplete="email" required>
+            </div>
+            <div class="ta-field-error" id="loginEmailError" role="alert"></div>
+          </div>
+
+          <!-- Password -->
+          <div class="ta-auth-field">
+            <label for="loginPassword" class="ta-auth-label">Password</label>
+            <div class="ta-input-wrap">
+              <span class="ta-input-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <rect x="3" y="11" width="18" height="11" rx="2" />
+                  <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                </svg>
+              </span>
+              <input type="password" id="loginPassword" name="password" class="ta-auth-input ta-auth-input--pw"
+                placeholder="Enter your password" autocomplete="current-password" required>
+              <button type="button" class="ta-pw-toggle" data-pw-toggle="loginPassword" aria-label="Show password"
+                aria-pressed="false">
+                <svg class="ta-eye-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z" />
+                  <circle cx="12" cy="12" r="3" />
+                </svg>
+                <svg class="ta-eye-closed d-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M9.88 9.88a3 3 0 1 0 4.24 4.24" />
+                  <path d="M10.73 5.08A10.43 10.43 0 0 1 12 5c7 0 10 7 10 7a13.16 13.16 0 0 1-1.67 2.68" />
+                  <path d="M6.61 6.61A13.526 13.526 0 0 0 2 12s3 7 10 7a9.74 9.74 0 0 0 5.39-1.61" />
+                  <line x1="2" y1="2" x2="22" y2="22" />
+                </svg>
+              </button>
+            </div>
+            <div class="ta-field-error" id="loginPasswordError" role="alert"></div>
+          </div>
+
+          <!-- Remember me & Forgot Password -->
+          <div class="ta-auth-meta-row">
+            <label class="ta-auth-check" for="loginRemember">
+              <input type="checkbox" id="loginRemember" name="remember">
+              <span>Remember me</span>
+            </label>
+            <button type="button" class="ta-auth-text-link" id="forgotPasswordBtn">Forgot Password?</button>
+          </div>
+
+          <!-- Primary Submit -->
+          <button type="submit" class="ta-auth-submit" id="loginSubmitBtn">
+            <span class="ta-submit-label">Sign In to TradeAxis</span>
+          </button>
+
+          <div class="ta-auth-status" id="authStatusBanner" role="status" aria-live="polite"></div>
+        </form>
+
+        <!-- Social Sign-In Options -->
+        <div class="ta-auth-divider"><span>Or continue with</span></div>
+
+        <div class="ta-auth-social-grid" role="group" aria-label="Social sign-in options">
+          <button type="button" class="ta-social-auth-btn" data-social-provider="google">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path fill="#EA4335"
+                d="M12 5.04c1.64 0 3.12.56 4.28 1.66l3.2-3.2C17.54 1.68 14.96.6 12 .6 7.52.6 3.66 3.18 1.8 6.94l3.74 2.9C6.42 7.16 8.98 5.04 12 5.04z" />
+              <path fill="#4285F4"
+                d="M23.4 12.27c0-.86-.08-1.69-.22-2.49H12v4.71h6.41a5.48 5.48 0 0 1-2.38 3.6l3.67 2.85c2.15-1.98 3.7-4.9 3.7-8.67z" />
+              <path fill="#FBBC05"
+                d="M5.54 14.16A6.89 6.89 0 0 1 5.18 12c0-.75.13-1.48.36-2.16l-3.74-2.9A11.37 11.37 0 0 0 .6 12c0 1.84.44 3.58 1.2 5.06l3.74-2.9z" />
+              <path fill="#34A853"
+                d="M12 23.4c3.24 0 5.96-1.07 7.95-2.9l-3.67-2.85c-1.07.72-2.45 1.15-4.28 1.15-3.02 0-5.58-2.12-6.46-4.8l-3.74 2.9C3.66 20.82 7.52 23.4 12 23.4z" />
+            </svg>
+            <span>Google</span>
+          </button>
+
+          <button type="button" class="ta-social-auth-btn" data-social-provider="linkedin">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path fill="#0A66C2"
+                d="M20.45 2H3.55A1.55 1.55 0 0 0 2 3.55v16.9A1.55 1.55 0 0 0 3.55 22h16.9A1.55 1.55 0 0 0 22 20.45V3.55A1.55 1.55 0 0 0 20.45 2zM8.1 19H5.13V9.66H8.1V19zM6.62 8.38a1.73 1.73 0 1 1 0-3.46 1.73 1.73 0 0 1 0 3.46zM19 19h-2.97v-4.66c0-1.11-.02-2.54-1.55-2.54-1.55 0-1.79 1.21-1.79 2.46V19H9.72V9.66h2.85v1.28h.04c.4-.75 1.37-1.55 2.82-1.55 3.01 0 3.57 1.98 3.57 4.56V19z" />
+            </svg>
+            <span>LinkedIn</span>
+          </button>
+
+          <button type="button" class="ta-social-auth-btn" data-social-provider="microsoft">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="2" y="2" width="9.2" height="9.2" fill="#F25022" />
+              <rect x="12.8" y="2" width="9.2" height="9.2" fill="#7FBA00" />
+              <rect x="2" y="12.8" width="9.2" height="9.2" fill="#00A4EF" />
+              <rect x="12.8" y="12.8" width="9.2" height="9.2" fill="#FFB900" />
+            </svg>
+            <span>Microsoft</span>
+          </button>
+        </div>
+
+        <p class="ta-auth-switch">
+          Don&apos;t have an account? <a href="signup.html">Create Account</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Forgot Password Modal -->
+  <div class="modal fade" id="taForgotModal" tabindex="-1" aria-labelledby="taForgotModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content ta-modal-content">
+        <div class="modal-header border-0 pb-0">
+          <h2 class="modal-title fs-5 fw-bold" id="taForgotModalLabel">Reset Account Password</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body pt-3">
+          <p class="small ta-auth-subcopy mb-3">
+            Enter the business email associated with your TradeAxis account to prepare a password recovery request.
+          </p>
+          <form id="taForgotForm" novalidate>
+            <div class="ta-auth-field mb-3">
+              <label for="forgotEmail" class="ta-auth-label">Business Email</label>
+              <div class="ta-input-wrap">
+                <span class="ta-input-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <rect x="2" y="4" width="20" height="16" rx="2" />
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                  </svg>
+                </span>
+                <input type="email" id="forgotEmail" class="ta-auth-input" placeholder="Enter your email address"
+                  autocomplete="email" required>
+              </div>
+              <div class="ta-field-error" id="forgotEmailError" role="alert"></div>
+            </div>
+            <button type="submit" class="ta-auth-submit" id="forgotSubmitBtn">
+              <span class="ta-submit-label">Prepare Reset Request</span>
+            </button>
+            <div class="ta-auth-status" id="forgotStatusBanner" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap Bundle & Shared Auth Script -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/auth.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg+xml" href="assets/logo/tradeaxis-logo.svg">
+  <title>Product Catalogue | TradeAxis – Wholesale &amp; B2B Distribution</title>
+  <meta name="description"
+    content="Explore TradeAxis wholesale product categories including Industrial Storage, Packaging & Supplies, Hardware & Tools, Commercial Essentials, and Warehouse Supplies for B2B bulk enquiries.">
+
+  <!-- Prevent theme/direction flicker before CSS loads -->
+  <script>
+    (function () {
+      var t = localStorage.getItem('ta_theme') || 'light';
+      var d = localStorage.getItem('ta_dir') || 'ltr';
+      document.documentElement.setAttribute('data-theme', t);
+      document.documentElement.setAttribute('dir', d);
+    })();
+  </script>
+
+  <!-- Google Fonts: Sora & DM Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=Sora:wght@500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- Bootstrap 5.3.3 & Bootstrap Icons -->
+  <link id="bootstrapStylesheet" rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <!-- TradeAxis Design System & Catalogue Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/catalogue.css">
+</head>
+
+<body>
+  <!-- 1. SHARED STATIC NAVBAR -->
+  <div id="navbar-placeholder"></div>
+
+  <main>
+    <!-- 2. CATALOGUE HERO SECTION -->
+    <section class="ta-cat-hero" aria-labelledby="cat-hero-heading">
+      <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1800&q=85"
+        alt="Wholesale warehouse racks holding commercial bulk supply categories" class="ta-cat-hero-bg">
+      <div class="ta-cat-hero-mesh" aria-hidden="true"></div>
+      <div class="ta-cat-hero-pattern" aria-hidden="true"></div>
+      <div class="ta-fx-orb ta-fx-orb--glow" style="width: 360px; height: 360px; top: -90px; inset-inline-end: 6%;"
+        aria-hidden="true"></div>
+      <div class="ta-fx-orb ta-fx-orb--peach"
+        style="width: 420px; height: 420px; bottom: -160px; inset-inline-start: -100px;" aria-hidden="true"></div>
+      <div class="ta-fx-dots" style="bottom: 34px; inset-inline-start: 2%; opacity: 0.42;" aria-hidden="true"></div>
+
+      <div class="ta-container position-relative" style="z-index: 2;">
+        <div class="row align-items-center g-5">
+          <!-- Left Content -->
+          <div class="col-lg-6">
+            <div class="ta-hero-pill ta-reveal">
+              <i class="bi bi-grid-3x3-gap-fill" style="color: var(--ta-orange-light);" aria-hidden="true"></i>
+              <span>TRADEAXIS PRODUCT COLLECTION</span>
+            </div>
+
+            <h1 id="cat-hero-heading" class="display-4 fw-bold text-white mb-4 ta-reveal ta-delay-1"
+              style="letter-spacing: -0.025em; line-height: 1.12;">
+              Discover Products.<br>
+              Explore <span class="ta-grad-text">Wholesale Possibilities.</span>
+            </h1>
+
+            <p class="lead mb-4 ta-reveal ta-delay-2" style="color: rgba(243, 245, 246, 0.84); max-width: 560px;">
+              Explore a diverse range of wholesale product categories designed for retailers, dealers and commercial
+              businesses. Discover suitable products and connect with our team for bulk supply requirements.
+            </p>
+
+            <div class="d-flex flex-wrap gap-3 mb-4 ta-reveal ta-delay-3">
+              <a href="#catalogue-browse" class="ta-btn-grad">
+                <span>Explore Catalogue</span>
+                <i class="bi bi-arrow-down" aria-hidden="true"></i>
+              </a>
+              <a href="contact.html" class="ta-btn-ghost">
+                <span>Request Bulk Enquiry</span>
+                <i class="bi bi-arrow-right ta-dir-arrow" aria-hidden="true"></i>
+              </a>
+            </div>
+
+            <div class="ta-hero-trust pt-2 ta-reveal ta-delay-4">
+              <div class="ta-hero-trust-item">
+                <span class="ta-hero-trust-dot" aria-hidden="true"><i class="bi bi-collection"></i></span>
+                <span>Multiple Product Categories</span>
+              </div>
+              <div class="ta-hero-trust-item">
+                <span class="ta-hero-trust-dot" aria-hidden="true"><i class="bi bi-boxes"></i></span>
+                <span>Bulk Supply Enquiries</span>
+              </div>
+              <div class="ta-hero-trust-item">
+                <span class="ta-hero-trust-dot" aria-hidden="true"><i class="bi bi-briefcase"></i></span>
+                <span>Business-Focused Solutions</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Visual 3D/Isometric Layered PNG Composition -->
+          <div class="col-lg-6">
+            <div class="ta-cat-hero-stage ta-reveal-right">
+              <div class="ta-cat-hero-halo" aria-hidden="true"></div>
+              <div class="ta-cat-hero-orbit" aria-hidden="true"></div>
+
+              <div class="ta-cat-hero-tag ta-cat-hero-tag--1">
+                <i class="bi bi-box-seam-fill" aria-hidden="true"></i>
+                <span>Packaging &amp; Cartons</span>
+              </div>
+              <div class="ta-cat-hero-tag ta-cat-hero-tag--2">
+                <i class="bi bi-archive-fill" aria-hidden="true"></i>
+                <span>Industrial Storage</span>
+              </div>
+              <div class="ta-cat-hero-tag ta-cat-hero-tag--3">
+                <i class="bi bi-tools" aria-hidden="true"></i>
+                <span>Hardware &amp; Supplies</span>
+              </div>
+
+              <div class="ta-cat-hero-main" data-cat-parallax="12">
+                <img src="assets/images/prod-packaging.png"
+                  alt="Isometric wholesale packaging cartons arranged on pallet">
+              </div>
+
+              <div class="ta-cat-hero-float ta-cat-hero-float--top" data-cat-parallax="-14">
+                <img src="assets/images/prod-storage.png" alt="Industrial storage containers for warehouse holding">
+              </div>
+
+              <div class="ta-cat-hero-float ta-cat-hero-float--bottom" data-cat-parallax="16">
+                <img src="assets/images/prod-hardware.png" alt="Commercial hardware and workshop tool containers">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. INTERACTIVE PRODUCT CATEGORY NAVIGATION -->
+    <section id="catalogue-categories" class="ta-section ta-cat-nav-sec" aria-labelledby="cat-nav-heading">
+      <div class="ta-fx-ring" style="width: 180px; height: 180px; top: -50px; inset-inline-end: 4%;" aria-hidden="true">
+      </div>
+      <div class="ta-container position-relative" style="z-index: 2;">
+        <div class="d-flex flex-column flex-lg-row align-items-lg-end justify-content-between gap-3 mb-4 ta-reveal">
+          <div>
+            <div class="ta-badge mb-3">
+              <i class="bi bi-layers" aria-hidden="true"></i>
+              <span>BROWSE BY CATEGORY</span>
+            </div>
+            <h2 id="cat-nav-heading" class="display-6 fw-bold mb-2">
+              Explore Our <span class="ta-grad-text">Product Categories</span>
+            </h2>
+            <p class="mb-0" style="color: var(--ta-muted-text); max-width: 600px;">
+              Find the right wholesale product categories for your business requirements. Select a group below to filter
+              the catalogue.
+            </p>
+          </div>
+          <span class="small fw-semibold" style="color: var(--ta-orange);">
+            Editable Wholesale Category Framework
+          </span>
+        </div>
+
+        <div class="ta-cat-strip ta-reveal ta-delay-1" id="taCatNavStrip" role="region"
+          aria-label="Wholesale Product Categories"></div>
+      </div>
+    </section>
+
+    <!-- 4. FEATURED WHOLESALE COLLECTIONS (ASYMMETRIC LAYOUT) -->
+    <section class="ta-section ta-cat-featured" aria-labelledby="cat-featured-heading">
+      <div class="ta-container position-relative" style="z-index: 2;">
+        <div class="text-center mx-auto mb-5 ta-reveal" style="max-width: 700px;">
+          <div class="ta-badge mb-3">
+            <i class="bi bi-stars" aria-hidden="true"></i>
+            <span>CURATED B2B HIGHLIGHTS</span>
+          </div>
+          <h2 id="cat-featured-heading" class="display-6 fw-bold mb-3">
+            Featured Wholesale <span class="ta-grad-text">Collections</span>
+          </h2>
+          <p class="mb-0" style="color: var(--ta-muted-text);">
+            Discover selected product groups suitable for different business and commercial requirements.
+          </p>
+        </div>
+
+        <div class="row g-4 align-items-stretch">
+          <!-- Large Left Collection: A -->
+          <div class="col-lg-6 ta-reveal-left">
+            <article class="ta-col-card ta-col-card--large">
+              <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1400&q=85"
+                alt="Industrial storage containers and warehouse shelving bays" class="ta-col-img" loading="lazy">
+              <div class="ta-col-overlay" aria-hidden="true"></div>
+              <div class="ta-col-diag" aria-hidden="true"></div>
+              <span class="ta-col-tag">COLLECTION 01 · STORAGE</span>
+              <div class="ta-col-content">
+                <h3 class="ta-col-title">Industrial Storage Solutions</h3>
+                <p class="ta-col-desc">
+                  Explore storage-related products and solutions for warehouses, commercial spaces and industrial
+                  operations.
+                </p>
+                <button type="button" class="ta-col-cta" data-collection-cat="industrial-storage">
+                  <span>Explore Collection</span>
+                  <i class="bi bi-arrow-right ta-dir-arrow" aria-hidden="true"></i>
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Stacked Right Collections: B & C -->
+          <div class="col-lg-6">
+            <div class="d-flex flex-column gap-4 h-100">
+              <article class="ta-col-card ta-col-card--small flex-fill ta-reveal-right">
+                <img src="https://images.unsplash.com/photo-1656543802898-41c8c46683a7?auto=format&fit=crop&w=1200&q=85"
+                  alt="Organized commercial packaging cartons and bulk wholesale supplies" class="ta-col-img"
+                  loading="lazy">
+                <div class="ta-col-overlay" aria-hidden="true"></div>
+                <div class="ta-col-diag" aria-hidden="true"></div>
+                <span class="ta-col-tag">COLLECTION 02 · PACKAGING</span>
+                <div class="ta-col-content">
+                  <h3 class="ta-col-title">Packaging &amp; Bulk Supplies</h3>
+                  <p class="ta-col-desc">
+                    Discover packaging products and bulk supply essentials for businesses with regular purchasing
+                    requirements.
+                  </p>
+                  <button type="button" class="ta-col-cta" data-collection-cat="packaging-supplies">
+                    <span>Explore Collection</span>
+                    <i class="bi bi-arrow-right ta-dir-arrow" aria-hidden="true"></i>
+                  </button>
+                </div>
+              </article>
+
+              <article class="ta-col-card ta-col-card--small flex-fill ta-reveal-right ta-delay-1">
+                <img src="https://images.unsplash.com/photo-1530124566582-a618bc2615dc?auto=format&fit=crop&w=1200&q=85"
+                  alt="Organized workshop hardware tools and commercial trade products" class="ta-col-img"
+                  loading="lazy">
+                <div class="ta-col-overlay" aria-hidden="true"></div>
+                <div class="ta-col-diag" aria-hidden="true"></div>
+                <span class="ta-col-tag">COLLECTION 03 · TRADE &amp; HARDWARE</span>
+                <div class="ta-col-content">
+                  <h3 class="ta-col-title">Hardware &amp; Commercial Products</h3>
+                  <p class="ta-col-desc">
+                    Browse essential products and supplies for retail, trade and commercial applications.
+                  </p>
+                  <button type="button" class="ta-col-cta" data-collection-cat="hardware-tools">
+                    <span>Explore Collection</span>
+                    <i class="bi bi-arrow-right ta-dir-arrow" aria-hidden="true"></i>
+                  </button>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. PRODUCT CATALOGUE LISTING + FILTERING & SEARCH -->
+    <section id="catalogue-browse" class="ta-section ta-cat-listing" aria-labelledby="cat-browse-heading">
+      <div class="ta-fx-dots" style="top: 26px; inset-inline-end: 2%; opacity: 0.32;" aria-hidden="true"></div>
+      <div class="ta-container position-relative" style="z-index: 2;">
+        <div class="text-center mx-auto mb-4 ta-reveal" style="max-width: 720px;">
+          <div class="ta-badge mb-3">
+            <i class="bi bi-box-seam" aria-hidden="true"></i>
+            <span>ILLUSTRATIVE B2B DIRECTORY</span>
+          </div>
+          <h2 id="cat-browse-heading" class="display-6 fw-bold mb-3">
+            Browse Our <span class="ta-grad-text">Wholesale Products</span>
+          </h2>
+          <p class="mb-0" style="color: var(--ta-muted-text);">
+            Explore available product categories and identify suitable options for your business requirements. Entries
+            represent illustrative product categories customizable as live inventory expands.
+          </p>
+        </div>
+
+        <!-- Functional Search, Category Filter & Sort Toolbar -->
+        <div class="ta-filter-bar ta-reveal" role="search" aria-label="Filter wholesale products">
+          <div class="row g-3 align-items-center">
+            <div class="col-lg-5">
+              <div class="ta-search-wrap">
+                <i class="bi bi-search ta-search-icon" aria-hidden="true"></i>
+                <label for="catSearchInput" class="visually-hidden">Search products or categories</label>
+                <input type="search" id="catSearchInput" class="form-control ta-filter-input"
+                  placeholder="Search products or categories..." autocomplete="off">
+              </div>
+            </div>
+
+            <div class="col-sm-6 col-lg-3">
+              <label for="catFilterSelect" class="visually-hidden">Filter by category</label>
+              <select id="catFilterSelect" class="form-select ta-filter-select">
+                <option value="all">All Categories</option>
+                <option value="industrial-storage">Industrial Storage</option>
+                <option value="packaging-supplies">Packaging &amp; Supplies</option>
+                <option value="hardware-tools">Hardware &amp; Tools</option>
+                <option value="commercial-essentials">Commercial Essentials</option>
+                <option value="warehouse-supplies">Warehouse Supplies</option>
+                <option value="general-wholesale">General Wholesale Products</option>
+              </select>
+            </div>
+
+            <div class="col-sm-6 col-lg-2">
+              <label for="catSortSelect" class="visually-hidden">Sort alphabetically</label>
+              <select id="catSortSelect" class="form-select ta-filter-select">
+                <option value="default">Sort: Featured</option>
+                <option value="az">Sort: A–Z</option>
+                <option value="za">Sort: Z–A</option>
+              </select>
+            </div>
+
+            <div class="col-lg-2 d-grid">
+              <button type="button" id="catClearBtn" class="ta-clear-btn">
+                <i class="bi bi-x-circle" aria-hidden="true"></i>
+                <span>Clear Filters</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="ta-results-meta">
+          <span id="catResultsCount">Showing 8 of 8 illustrative product categories</span>
+          <span class="ta-active-pill" id="catActiveFilterBadge">All Categories</span>
+        </div>
+
+        <!-- Dynamic Product Cards Grid -->
+        <div class="row g-4" id="catProductGrid"></div>
+
+        <!-- Empty State -->
+        <div class="ta-empty-box d-none mt-2" id="catEmptyState">
+          <i class="bi bi-search fs-1 mb-3 d-block" style="color: var(--ta-orange);" aria-hidden="true"></i>
+          <h3 class="h5 fw-bold mb-2">No Matching Product Categories Found</h3>
+          <p class="mb-4 mx-auto" style="color: var(--ta-muted-text); max-width: 460px;">
+            Try clearing your active search keyword or resetting the category filter to view all illustrative wholesale
+            product groups.
+          </p>
+          <button type="button" id="catEmptyClearBtn" class="ta-btn-grad">
+            <span>Clear All Filters</span>
+            <i class="bi bi-arrow-counterclockwise" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. ANIMATED WHOLESALE PRODUCT SHOWCASE (EXHIBITION CAROUSEL) -->
+    <section id="taExhibSection" class="ta-section ta-cat-showcase-sec" aria-labelledby="cat-showcase-heading">
+      <div class="ta-exhib-beam" aria-hidden="true"></div>
+      <div class="ta-fx-dots" style="top: 32px; inset-inline-start: 3%; opacity: 0.4;" aria-hidden="true"></div>
+      <div class="ta-fx-ring" style="width: 240px; height: 240px; bottom: -60px; inset-inline-end: 4%;"
+        aria-hidden="true"></div>
+
+      <div class="ta-container position-relative" style="z-index: 2;">
+        <div class="text-center mx-auto mb-4 ta-reveal" style="max-width: 720px;">
+          <div class="ta-badge ta-badge--dark mb-3">
+            <i class="bi bi-display" aria-hidden="true"></i>
+            <span>WHOLESALE PRODUCT EXHIBITION</span>
+          </div>
+          <h2 id="cat-showcase-heading" class="display-6 fw-bold text-white mb-3">
+            Wholesale Solutions for Every Business Need
+          </h2>
+          <p class="mb-0" style="color: rgba(243, 245, 246, 0.78);">
+            From storage and packaging to commercial supplies, explore product groups that support different business
+            requirements.
+          </p>
+        </div>
+
+        <div class="ta-exhib-stage" id="taExhibStage">
+          <button type="button" class="ta-exhib-arrow ta-exhib-arrow--prev" id="taExhibPrev"
+            aria-label="Previous product group">
+            <i class="bi bi-arrow-left ta-dir-arrow" aria-hidden="true"></i>
+          </button>
+          <button type="button" class="ta-exhib-arrow ta-exhib-arrow--next" id="taExhibNext"
+            aria-label="Next product group">
+            <i class="bi bi-arrow-right ta-dir-arrow" aria-hidden="true"></i>
+          </button>
+          <div class="ta-exhib-pedestal" aria-hidden="true"></div>
+        </div>
+
+        <div class="ta-exhib-card" id="taExhibCard">
+          <span class="ta-badge ta-badge--dark mb-2" id="taExhibTag">01 · INDUSTRIAL STORAGE</span>
+          <h3 class="h3 fw-bold text-white mb-2" id="taExhibTitle">Industrial Storage &amp; Containers</h3>
+          <p class="mb-3" id="taExhibDesc" style="color: rgba(243, 245, 246, 0.82);">
+            Structured bulk storage containers and commercial warehouse systems engineered for organized facility
+            holding and dispatch readiness.
+          </p>
+          <button type="button" class="ta-col-cta" id="taExhibCta" data-exhib-cat="industrial-storage">
+            <span>View Category Items</span>
+            <i class="bi bi-arrow-right ta-dir-arrow" aria-hidden="true"></i>
+          </button>
+        </div>
+
+        <div class="ta-exhib-dots" id="taExhibDots"></div>
+      </div>
+    </section>
+
+    <!-- 7. WHOLESALE BENEFITS SECTION (ALTERNATING CREAM & NAVY) -->
+    <section id="catalogue-benefits" class="ta-section ta-cat-benefits-sec" aria-labelledby="cat-benefits-heading">
+      <div class="ta-container position-relative" style="z-index: 2;">
+        <div class="text-center mx-auto mb-5 ta-reveal" style="max-width: 680px;">
+          <div class="ta-badge mb-3">
+            <i class="bi bi-patch-check" aria-hidden="true"></i>
+            <span>CATALOGUE ADVANTAGES</span>
+          </div>
+          <h2 id="cat-benefits-heading" class="display-6 fw-bold mb-3">
+            Why Explore <span class="ta-grad-text">TradeAxis Catalogue?</span>
+          </h2>
+          <p class="mb-0" style="color: var(--ta-muted-text);">
+            We aim to make product discovery and wholesale enquiries easier for different business requirements.
+          </p>
+        </div>
+
+        <div class="row g-4 align-items-stretch">
+          <div class="col-md-6 ta-reveal ta-delay-1">
+            <article class="ta-ben-card ta-ben-card--cream">
+              <div class="ta-ben-orb" aria-hidden="true"></div>
+              <div class="ta-ben-head">
+                <div class="ta-ben-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <rect x="3" y="3" width="7" height="7" rx="1.5" />
+                    <rect x="14" y="3" width="7" height="7" rx="1.5" />
+                    <rect x="3" y="14" width="7" height="7" rx="1.5" />
+                    <rect x="14" y="14" width="7" height="7" rx="1.5" />
+                  </svg>
+                </div>
+                <span class="ta-ben-num">01</span>
+              </div>
+              <h3 class="ta-ben-title">Diverse Product Categories</h3>
+              <p class="ta-ben-desc">
+                Explore multiple product groups in one business-focused catalogue.
+              </p>
+            </article>
+          </div>
+
+          <div class="col-md-6 ta-reveal ta-delay-2">
+            <article class="ta-ben-card ta-ben-card--navy">
+              <div class="ta-ben-orb" aria-hidden="true"></div>
+              <div class="ta-ben-head">
+                <div class="ta-ben-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path
+                      d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z" />
+                    <path d="m3.3 7 8.7 5 8.7-5" />
+                    <path d="M12 22V12" />
+                  </svg>
+                </div>
+                <span class="ta-ben-num">02</span>
+              </div>
+              <h3 class="ta-ben-title">Bulk Enquiry Support</h3>
+              <p class="ta-ben-desc">
+                Discuss larger purchasing requirements with our team.
+              </p>
+            </article>
+          </div>
+
+          <div class="col-md-6 ta-reveal ta-delay-3">
+            <article class="ta-ben-card ta-ben-card--navy">
+              <div class="ta-ben-orb" aria-hidden="true"></div>
+              <div class="ta-ben-head">
+                <div class="ta-ben-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path d="M3 21h18" />
+                    <path d="M5 21V7l8-4v18" />
+                    <path d="M19 21V11l-6-4" />
+                    <path d="M9 9v.01" />
+                    <path d="M9 12v.01" />
+                    <path d="M9 15v.01" />
+                  </svg>
+                </div>
+                <span class="ta-ben-num">03</span>
+              </div>
+              <h3 class="ta-ben-title">Business-Oriented Solutions</h3>
+              <p class="ta-ben-desc">
+                Discover product categories suitable for different commercial needs.
+              </p>
+            </article>
+          </div>
+
+          <div class="col-md-6 ta-reveal ta-delay-4">
+            <article class="ta-ben-card ta-ben-card--cream">
+              <div class="ta-ben-orb" aria-hidden="true"></div>
+              <div class="ta-ben-head">
+                <div class="ta-ben-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <circle cx="18" cy="5" r="3" />
+                    <circle cx="6" cy="12" r="3" />
+                    <circle cx="18" cy="19" r="3" />
+                    <path d="m8.59 13.51 6.83 3.98" />
+                    <path d="m15.41 6.51-6.82 3.98" />
+                  </svg>
+                </div>
+                <span class="ta-ben-num">04</span>
+              </div>
+              <h3 class="ta-ben-title">Distribution Opportunities</h3>
+              <p class="ta-ben-desc">
+                Explore potential dealer and distribution connections.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. BULK ORDER ENQUIRY BANNER -->
+    <section class="ta-cat-bulk-banner" aria-labelledby="cat-bulk-heading">
+      <svg class="ta-banner-wave" viewBox="0 0 1440 320" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M-40 240C240 120 480 280 780 180C1060 85 1280 220 1480 130" stroke="rgba(255,255,255,0.16)"
+          stroke-width="44" fill="none" stroke-linecap="round" />
+      </svg>
+      <div class="ta-fx-dots" style="top: 22px; inset-inline-start: 2%; opacity: 0.25;" aria-hidden="true"></div>
+
+      <div class="ta-container position-relative" style="z-index: 2;">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6 ta-reveal-left">
+            <div class="ta-badge ta-badge--dark mb-3"
+              style="background: rgba(255, 255, 255, 0.16); border-color: rgba(255, 255, 255, 0.34); color: #FFFFFF;">
+              <i class="bi bi-boxes" aria-hidden="true"></i>
+              <span>BULK WHOLESALE ENQUIRIES</span>
+            </div>
+            <h2 id="cat-bulk-heading" class="display-5 fw-bold text-white mb-3">
+              Looking for Products in Bulk?
+            </h2>
+            <p class="mb-4" style="color: rgba(255, 255, 255, 0.92); font-size: 1.05rem; line-height: 1.72;">
+              Tell us what your business needs. Our team is ready to discuss wholesale product requirements and
+              potential supply opportunities.
+            </p>
+            <div class="d-flex flex-wrap gap-3">
+              <a href="contact.html?enquiry=bulk-quote" class="ta-cta-btn-white">
+                <span>Request a Bulk Quote</span>
+                <i class="bi bi-arrow-right ta-dir-arrow" aria-hidden="true"></i>
+              </a>
+              <a href="contact.html" class="ta-btn-banner-ghost">
+                <span>Contact Our Team</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="col-lg-6 ta-reveal-right">
+            <div class="ta-bulk-stage">
+              <img src="assets/images/prod-storage.png" alt="Industrial wholesale storage containers"
+                class="ta-bulk-png-right" data-cat-parallax="-10" loading="lazy">
+              <img src="assets/images/prod-packaging.png" alt="Stacked bulk wholesale packaging cartons"
+                class="ta-bulk-png-main" data-cat-parallax="12" loading="lazy">
+              <img src="assets/images/prod-commercial.png" alt="Warehouse supply crates ready for wholesale shipment"
+                class="ta-bulk-png-left" data-cat-parallax="-14" loading="lazy">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+  </main>
+
+  <!-- INTERACTIVE SLIDE-IN PRODUCT DETAILS PANEL -->
+  <div class="ta-detail-backdrop" id="taDetailBackdrop" aria-hidden="true"></div>
+  <aside class="ta-detail-panel" id="taProductDetailPanel" role="dialog" aria-modal="true"
+    aria-labelledby="taDetailName" aria-hidden="true">
+    <div class="ta-detail-header">
+      <span class="ta-badge ta-badge--dark mb-0" id="taDetailCat">Product Category</span>
+      <button type="button" class="ta-detail-close" id="taDetailCloseBtn" aria-label="Close product details">
+        <i class="bi bi-x-lg" aria-hidden="true"></i>
+      </button>
+    </div>
+
+    <div class="ta-detail-body">
+      <div class="ta-detail-img-wrap">
+        <img id="taDetailImg" src="" alt="">
+      </div>
+
+      <div>
+        <h2 class="h3 fw-bold text-white mb-2" id="taDetailName">Product Name</h2>
+        <p class="mb-0" id="taDetailDesc" style="color: rgba(243, 245, 246, 0.84); line-height: 1.68;"></p>
+      </div>
+
+      <div class="ta-detail-box">
+        <h3 class="h6 fw-bold text-uppercase mb-3" style="color: var(--ta-orange-light); letter-spacing: 0.08em;">
+          Available Catalogue Information
+        </h3>
+        <ul class="ta-detail-list" id="taDetailInfoList"></ul>
+      </div>
+
+      <div class="ta-detail-box">
+        <h3 class="h6 fw-bold text-uppercase mb-3" style="color: var(--ta-orange-light); letter-spacing: 0.08em;">
+          Business Use Cases
+        </h3>
+        <ul class="ta-detail-list" id="taDetailUseList"></ul>
+      </div>
+
+      <div class="mt-auto pt-2 d-grid">
+        <a href="contact.html" id="taDetailQuoteBtn" class="ta-btn-grad">
+          <span>Request Bulk Quote</span>
+          <i class="bi bi-arrow-right ta-dir-arrow" aria-hidden="true"></i>
+        </a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- 10. SHARED FOOTER -->
+  <div id="footer-placeholder"></div>
+
+  <!-- Account Modal (Profile Dropdown: Login & Signup) -->
+  <div class="modal fade" id="tradeAuthModal" tabindex="-1" aria-labelledby="tradeAuthModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content ta-modal-content">
+        <div class="modal-header border-bottom">
+          <h2 class="modal-title fs-5 fw-bold" id="tradeAuthModalLabel">TradeAxis Account Login</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-4">
+          <div class="ta-auth-tabs mb-3" role="tablist">
+            <button type="button" class="ta-auth-tab active" id="authTabLogin">Login</button>
+            <button type="button" class="ta-auth-tab" id="authTabSignup">Signup</button>
+          </div>
+          <form id="tradeAuthForm" novalidate>
+            <div class="mb-3 d-none" id="authCompanyGroup">
+              <label for="authCompany" class="form-label fw-medium">Business / Company Name</label>
+              <input type="text" class="form-control" id="authCompany" placeholder="e.g. Crestline Retail Supply">
+            </div>
+            <div class="mb-3">
+              <label for="authEmail" class="form-label fw-medium">Business Email</label>
+              <input type="email" class="form-control" id="authEmail" placeholder="buyer@company.com" required>
+            </div>
+            <div class="mb-3">
+              <label for="authPassword" class="form-label fw-medium">Password</label>
+              <input type="password" class="form-control" id="authPassword" placeholder="Minimum 6 characters" required>
+            </div>
+            <button type="submit" class="ta-btn-grad w-100" id="authSubmitBtn">Sign In</button>
+            <div id="authFormFeedback" class="small mt-2" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Legal Policy Modal -->
+  <div class="modal fade" id="tradeLegalModal" tabindex="-1" aria-labelledby="tradeLegalModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content ta-modal-content">
+        <div class="modal-header border-bottom">
+          <h2 class="modal-title fs-5 fw-bold" id="tradeLegalModalLabel">Privacy Policy</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-4" id="tradeLegalBody"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- TradeAxis Shared & Catalogue Scripts -->
+  <script src="js/navbar.js"></script>
+  <script src="js/footer.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/catalogue.js"></script>
+</body>
+
+</html>

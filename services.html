@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg+xml" href="assets/logo/tradeaxis-logo.svg">
+  <title>Wholesale Services | TradeAxis – B2B Supply &amp; Distribution Solutions</title>
+  <meta
+    name="description"
+    content="Explore TradeAxis wholesale and B2B distribution services including Wholesale Product Sourcing, Bulk Order Management, Distribution Support, Dealer Partnerships, and Logistics Coordination."
+  >
+
+  <!-- Prevent theme/direction flicker before CSS loads -->
+  <script>
+    (function () {
+      var t = localStorage.getItem('ta_theme') || 'light';
+      var d = localStorage.getItem('ta_dir') || 'ltr';
+      document.documentElement.setAttribute('data-theme', t);
+      document.documentElement.setAttribute('dir', d);
+    })();
+  </script>
+
+  <!-- Google Fonts: Sora & DM Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3.3 & Bootstrap Icons -->
+  <link id="bootstrapStylesheet" rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <!-- TradeAxis Design System & Services Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/services.css">
+</head>
+<body>
+  <!-- 1. SHARED NAVBAR -->
+  <div id="navbar-placeholder"></div>
+
+  <main>
+    <!-- 2. SERVICES HERO SECTION -->
+    <section class="ta-srv-hero" aria-labelledby="srv-hero-heading">
+      <div class="ta-srv-hero-mesh" aria-hidden="true"></div>
+      <div class="ta-fx-orb ta-fx-orb--glow" style="width: 360px; height: 360px; top: -90px; inset-inline-end: 6%;" aria-hidden="true"></div>
+      <div class="ta-fx-orb ta-fx-orb--peach" style="width: 420px; height: 420px; bottom: -160px; inset-inline-start: -90px;" aria-hidden="true"></div>
+      <div class="ta-fx-dots" style="bottom: 34px; inset-inline-start: 2%; opacity: 0.42;" aria-hidden="true"></div>
+
+      <div class="ta-container position-relative" style="z-index: 2;">
+        <div class="row align-items-center g-5">
+          <!-- Left Content -->
+          <div class="col-lg-6">
+            <nav class="ta-srv-breadcrumb mb-3 ta-reveal" aria-label="Breadcrumb">
+              <a href="index.html">Home</a>
+              <span class="ta-srv-bc-sep" aria-hidden="true">/</span>
+              <span aria-current="page">Services</span>
+            </nav>
+
+            <div class="ta-hero-pill ta-reveal">
+              <i class="bi bi-briefcase-fill" style="color: var(--ta-orange-light);" aria-hidden="true"></i>
+              <span>TRADEAXIS BUSINESS SOLUTIONS</span>
+            </div>
+
+            <h1 id="srv-hero-heading" class="display-4 fw-bold text-white mb-4 ta-reveal ta-delay-1" style="letter-spacing: -0.025em; line-height: 1.12;">
+              Complete Wholesale Services.<br>
+              <span class="ta-grad-text">Built Around Your Business.</span>
+            </h1>
+
+            <p class="lead mb-4 ta-reveal ta-delay-2" style="color: rgba(243, 245, 246, 0.86); max-width: 560px;">
+              From wholesale product sourcing and bulk order enquiries to distribution support and business partnerships, TradeAxis brings together services designed to support different business requirements.
+            </p>
+
+            <div class="d-flex flex-wrap gap-3 mb-4 ta-reveal ta-delay-3">
+              <a href="#services-grid" class="ta-btn-grad">
+                <span>Explore Our Services</span>
+                <i class="bi bi-arrow-down" aria-hidden="true"></i>
+              </a>
+              <a href="contact.html" class="ta-btn-ghost">
+                <span>Discuss Your Requirements</span>
+                <i class="bi bi-arrow-right ta-dir-arrow" aria-hidden="true"></i>
+              </a>
+            </div>
+
+            <div class="ta-hero-trust pt-2 ta-reveal ta-delay-4">
+              <div class="ta-hero-trust-item">
+                <span class="ta-hero-trust-dot" aria-hidden="true"><i class="bi bi-boxes"></i></span>
+                <span>Wholesale Solutions</span>
+              </div>
+              <div class="ta-hero-trust-item">
+                <span class="ta-hero-trust-dot" aria-hidden="true"><i class="bi bi-headset"></i></span>
+                <span>Business Supply Support</span>
+              </div>
+              <div class="ta-hero-trust-item">
+                <span class="ta-hero-trust-dot" aria-hidden="true"><i class="bi bi-diagram-3"></i></span>
+                <span>Distribution Opportunities</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Visual: Single Wide Services Showcase Image -->
+          <div class="col-lg-6">
+            <div class="ta-srv-hero-stage ta-reveal-right">
+              <div class="ta-srv-hero-halo" aria-hidden="true"></div>
+              <div class="ta-srv-hero-main" data-srv-parallax="8">
+                <div class="ta-srv-hero-main-inner">
+                  <img
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2r88WFWrhmuz-mO8xXk1xQKZWPl4QauQO_qJfqWKnHAUWGPzX7sfhI0wI&s=10"
+                    alt="TradeAxis wholesale supply and distribution services visual"
+                    loading="eager"
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SERVICES CATEGORY NAVIGATION -->
+    <section class="ta-section ta-srv-cat-sec pb-4" aria-labelledby="srv-cat-heading">
+      <div class="ta-container position-relative" style="z-index: 2;">
+        <div class="d-flex flex-column flex-lg-row align-items-lg-end justify-content-between gap-3 mb-4 ta-reveal">
+          <div>
+            <div class="ta-badge mb-3">
+              <i class="bi bi-funnel" aria-hidden="true"></i>
+              <span>SERVICE CATEGORIES</span>
+            </div>
+            <h2 id="srv-cat-heading" class="display-6 fw-bold mb-2">
+              Explore Our <span class="ta-grad-text">Service Categories</span>
+            </h2>
+            <p class="mb-0" style="color: var(--ta-muted-text); max-width: 600px;">
+              Find the right business support for your wholesale and distribution requirements.
+            </p>
+          </div>
+          <span class="small fw-semibold" id="taSrvCountText" style="color: var(--ta-orange);">
+            Showing all 8 B2B services
+          </span>
+        </div>
+
+        <div class="ta-srv-tabs-wrap ta-reveal ta-delay-1" id="taSrvTabs" role="region" aria-label="Filter Services by Category"></div>
+      </div>
+    </section>
+
+    <!-- 4. OUR SERVICES – MAIN 8-CARD SERVICE GRID -->
+    <section id="services-grid" class="ta-section ta-srv-grid-sec" aria-labelledby="srv-grid-heading">
+      <div class="ta-fx-ring" style="width: 210px; height: 210px; top: -60px; inset-inline-end: 3%;" aria-hidden="true"></div>
+      <div class="ta-container position-relative" style="z-index: 2;">
+        <div class="text-center mx-auto mb-5 ta-reveal" style="max-width: 720px;">
+          <div class="ta-badge mb-3">
+            <i class="bi bi-grid" aria-hidden="true"></i>
+            <span>OUR SERVICES</span>
+          </div>
+          <h2 id="srv-grid-heading" class="display-6 fw-bold mb-3">
+            Services That Move Your <span class="ta-grad-text">Business Forward</span>
+          </h2>
+          <p class="mb-0" style="color: var(--ta-muted-text);">
+            Explore business-focused wholesale and distribution services designed around product sourcing, bulk requirements and supply opportunities.
+          </p>
+        </div>
+
+        <div class="row g-4" id="taSrvGrid"></div>
+      </div>
+    </section>
+
+    <!-- 5. FEATURED SERVICE SPOTLIGHT -->
+    <section class="ta-section ta-srv-spotlight" aria-labelledby="srv-spotlight-heading">
+      <div class="ta-fx-orb ta-fx-orb--glow" style="width: 340px; height: 340px; top: -60px; inset-inline-start: 4%;" aria-hidden="true"></div>
+      <div class="ta-fx-dots" style="bottom: 28px; inset-inline-end: 3%; opacity: 0.4;" aria-hidden="true"></div>
+
+      <div class="ta-container position-relative" style="z-index: 2;">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6 ta-reveal-left">
+            <div class="ta-badge ta-badge--dark mb-3">
+              <i class="bi bi-stars" aria-hidden="true"></i>
+              <span>INTEGRATED B2B SUPPORT</span>
+            </div>
+            <h2 id="srv-spotlight-heading" class="display-5 fw-bold text-white mb-3">
+              More Than Just <span class="ta-grad-text">Wholesale Supply</span>
+            </h2>
+            <p class="mb-4" style="color: rgba(243, 245, 246, 0.84); font-size: 1.05rem; line-height: 1.72;">
+              TradeAxis brings together different business support opportunities to help retailers, dealers and commercial buyers explore their requirements.
+            </p>
+            <div class="d-flex flex-wrap gap-3 mb-4">
+              <div class="ta-hero-trust-item">
+                <span class="ta-hero-trust-dot" aria-hidden="true"><i class="bi bi-box2-heart"></i></span>
+                <span>Tailored Category Discovery</span>
+              </div>
+              <div class="ta-hero-trust-item">
+                <span class="ta-hero-trust-dot" aria-hidden="true"><i class="bi bi-chat-dots"></i></span>
+                <span>Direct Consultation Flow</span>
+              </div>
+            </div>
+            <a href="service-details.html?service=wholesale-sourcing" class="ta-btn-grad">
+              <span>Explore Service Details</span>
+              <i class="bi bi-arrow-right ta-dir-arrow" aria-hidden="true"></i>
+            </a>
+          </div>
+
+          <div class="col-lg-6 ta-reveal-right">
+            <div class="ta-spot-collage">
+              <div class="ta-spot-chip ta-spot-chip--1">
+                <i class="bi bi-box-seam-fill" aria-hidden="true"></i>
+                <span>Product Sourcing</span>
+              </div>
+              <div class="ta-spot-chip ta-spot-chip--2">
+                <i class="bi bi-boxes" aria-hidden="true"></i>
+                <span>Bulk Supply Enquiries</span>
+              </div>
+              <div class="ta-spot-chip ta-spot-chip--3">
+                <i class="bi bi-diagram-3-fill" aria-hidden="true"></i>
+                <span>Distribution Opportunities</span>
+              </div>
+
+              <div class="ta-spot-main" data-srv-parallax="8">
+                <img
+                  src="https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&w=1200&q=85"
+                  alt="Organized wholesale warehouse inventory ready for B2B inspection"
+                  loading="lazy"
+                >
+              </div>
+              <div class="ta-spot-sub" data-srv-parallax="-12">
+                <img
+                  src="https://images.unsplash.com/photo-1513672494107-cd9d848a383e?auto=format&fit=crop&w=900&q=85"
+                  alt="Prepared bulk cartons coordinated by TradeAxis representatives"
+                  loading="lazy"
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. HOW OUR SERVICES WORK (ANIMATED WORKFLOW TIMELINE) -->
+    <section class="ta-section ta-srv-flow-sec" aria-labelledby="srv-flow-heading">
+      <div class="ta-container position-relative" style="z-index: 2;">
+        <div class="text-center mx-auto mb-5 ta-reveal" style="max-width: 700px;">
+          <div class="ta-badge mb-3">
+            <i class="bi bi-signpost-split" aria-hidden="true"></i>
+            <span>ENQUIRY PROCESS</span>
+          </div>
+          <h2 id="srv-flow-heading" class="display-6 fw-bold mb-3">
+            A Simpler Way to <span class="ta-grad-text">Get Started</span>
+          </h2>
+          <p class="mb-0" style="color: var(--ta-muted-text);">
+            From identifying your requirements to discussing suitable supply opportunities, explore how the TradeAxis enquiry process works.
+          </p>
+        </div>
+
+        <div class="ta-srv-flow-wrap" id="taSrvFlowWrap">
+          <div class="ta-srv-flow-track" aria-hidden="true">
+            <div class="ta-srv-flow-fill"></div>
+          </div>
+
+          <div class="row g-4 align-items-stretch">
+            <div class="col-lg-3 ta-reveal ta-delay-1">
+              <article class="ta-srv-step" data-srv-step="0">
+                <div class="ta-srv-step-node">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8"/><path d="M8 11h8"/><path d="M8 15h5"/></svg>
+                  <span>STEP 01</span>
+                </div>
+                <div class="ta-srv-step-card">
+                  <h3 class="ta-srv-step-title">Share Your Requirements</h3>
+                  <p class="ta-srv-step-desc">
+                    Tell us about the products, quantities or business support you are looking for.
+                  </p>
+                </div>
+              </article>
+            </div>
+
+            <div class="col-lg-3 ta-reveal ta-delay-2">
+              <article class="ta-srv-step" data-srv-step="1">
+                <div class="ta-srv-step-node">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                  <span>STEP 02</span>
+                </div>
+                <div class="ta-srv-step-card">
+                  <h3 class="ta-srv-step-title">Discuss Your Needs</h3>
+                  <p class="ta-srv-step-desc">
+                    Our team reviews your enquiry and discusses the relevant requirements.
+                  </p>
+                </div>
+              </article>
+            </div>
+
+            <div class="col-lg-3 ta-reveal ta-delay-3">
+              <article class="ta-srv-step" data-srv-step="2">
+                <div class="ta-srv-step-node">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+                  <span>STEP 03</span>
+                </div>
+                <div class="ta-srv-step-card">
+                  <h3 class="ta-srv-step-title">Explore Suitable Options</h3>
+                  <p class="ta-srv-step-desc">
+                    Review the available product categories and potential supply arrangements.
+                  </p>
+                </div>
+              </article>
+            </div>
+
+            <div class="col-lg-3 ta-reveal ta-delay-4">
+              <article class="ta-srv-step" data-srv-step="3">
+                <div class="ta-srv-step-node">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                  <span>STEP 04</span>
+                </div>
+                <div class="ta-srv-step-card">
+                  <h3 class="ta-srv-step-title">Connect &amp; Proceed</h3>
+                  <p class="ta-srv-step-desc">
+                    Continue the discussion and coordinate the next steps for your business requirement.
+                  </p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. WHY CHOOSE TRADEAXIS SERVICES -->
+    <section class="ta-section ta-srv-why-sec" aria-labelledby="srv-why-heading">
+      <div class="ta-container position-relative" style="z-index: 2;">
+        <div class="text-center mx-auto mb-5 ta-reveal" style="max-width: 700px;">
+          <div class="ta-badge mb-3">
+            <i class="bi bi-patch-check" aria-hidden="true"></i>
+            <span>WHY TRADEAXIS</span>
+          </div>
+          <h2 id="srv-why-heading" class="display-6 fw-bold mb-3">
+            Business Support That Starts With <span class="ta-grad-text">Understanding</span>
+          </h2>
+        </div>
+
+        <div class="row g-4 align-items-stretch">
+          <div class="col-md-6 ta-reveal ta-delay-1">
+            <article class="ta-why-panel ta-why-panel--cream">
+              <div class="ta-why-panel-head">
+                <div class="ta-why-panel-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+                </div>
+                <span class="ta-why-panel-num">01</span>
+              </div>
+              <h3 class="h4 fw-bold mb-2">Business-Focused Approach</h3>
+              <p class="mb-0">Understand different wholesale, dealer and commercial purchasing needs.</p>
+            </article>
+          </div>
+
+          <div class="col-md-6 ta-reveal ta-delay-2">
+            <article class="ta-why-panel ta-why-panel--navy">
+              <div class="ta-why-panel-head">
+                <div class="ta-why-panel-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+                </div>
+                <span class="ta-why-panel-num">02</span>
+              </div>
+              <h3 class="h4 fw-bold text-white mb-2">Multiple Service Categories</h3>
+              <p class="mb-0">Explore sourcing, bulk orders, distribution and business support.</p>
+            </article>
+          </div>
+
+          <div class="col-md-6 ta-reveal ta-delay-3">
+            <article class="ta-why-panel ta-why-panel--navy">
+              <div class="ta-why-panel-head">
+                <div class="ta-why-panel-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+                </div>
+                <span class="ta-why-panel-num">03</span>
+              </div>
+              <h3 class="h4 fw-bold text-white mb-2">Enquiry-Based Coordination</h3>
+              <p class="mb-0">Communicate your requirements and discuss suitable next steps.</p>
+            </article>
+          </div>
+
+          <div class="col-md-6 ta-reveal ta-delay-4">
+            <article class="ta-why-panel ta-why-panel--cream">
+              <div class="ta-why-panel-head">
+                <div class="ta-why-panel-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.59 13.51 6.83 3.98"/><path d="m15.41 6.51-6.82 3.98"/></svg>
+                </div>
+                <span class="ta-why-panel-num">04</span>
+              </div>
+              <h3 class="h4 fw-bold mb-2">Partnership Opportunities</h3>
+              <p class="mb-0">Explore potential long-term wholesale and distribution relationships.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. SERVICE ENQUIRY CTA BANNER (VIBRANT ORANGE GRADIENT + PNG TRIO) -->
+    <section class="ta-srv-cta-banner" aria-labelledby="srv-banner-heading">
+      <svg class="ta-banner-wave" viewBox="0 0 1440 320" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M-40 240C240 120 480 280 780 180C1060 85 1280 220 1480 130" stroke="rgba(255,255,255,0.16)" stroke-width="44" fill="none" stroke-linecap="round"/>
+      </svg>
+      <div class="ta-fx-dots" style="top: 22px; inset-inline-start: 2%; opacity: 0.25;" aria-hidden="true"></div>
+
+      <div class="ta-container position-relative" style="z-index: 2;">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6 ta-reveal-left">
+            <div class="ta-badge ta-badge--dark mb-3" style="background: rgba(255, 255, 255, 0.16); border-color: rgba(255, 255, 255, 0.34); color: #FFFFFF;">
+              <i class="bi bi-send-check" aria-hidden="true"></i>
+              <span>WHOLESALE SERVICE DESK</span>
+            </div>
+            <h2 id="srv-banner-heading" class="display-5 fw-bold text-white mb-3">
+              Need Support With Your Wholesale Requirements?
+            </h2>
+            <p class="mb-4" style="color: rgba(255, 255, 255, 0.92); font-size: 1.05rem; line-height: 1.72;">
+              Tell us what your business is looking for. Connect with TradeAxis to discuss relevant services and potential supply opportunities.
+            </p>
+            <div class="d-flex flex-wrap gap-3">
+              <a href="contact.html" class="ta-cta-btn-white">
+                <span>Send an Enquiry</span>
+                <i class="bi bi-arrow-right ta-dir-arrow" aria-hidden="true"></i>
+              </a>
+              <a href="contact.html" class="ta-btn-banner-ghost">
+                <span>Contact Our Team</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="col-lg-6 ta-reveal-right">
+            <div class="ta-srv-banner-stage">
+              <img
+                src="assets/images/prod-storage.png"
+                alt="Industrial storage crates prepared for wholesale operations"
+                class="ta-srv-banner-right"
+                data-srv-parallax="-10"
+                loading="lazy"
+              >
+              <img
+                src="assets/images/prod-packaging.png"
+                alt="Commercial packaging cartons stacked on distribution pallet"
+                class="ta-srv-banner-main"
+                data-srv-parallax="12"
+                loading="lazy"
+              >
+              <img
+                src="assets/images/prod-commercial.png"
+                alt="Commercial supply goods staged for regional shipping"
+                class="ta-srv-banner-left"
+                data-srv-parallax="-14"
+                loading="lazy"
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. FINAL DEEP NAVY CTA -->
+    <section class="ta-srv-final" aria-labelledby="srv-final-heading">
+      <img
+        src="https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=1600&q=85"
+        alt=""
+        class="ta-srv-final-bg"
+        aria-hidden="true"
+        loading="lazy"
+      >
+      <div class="ta-srv-final-overlay" aria-hidden="true"></div>
+      <div class="ta-fx-dots" style="bottom: 24px; inset-inline-end: 3%; opacity: 0.4;" aria-hidden="true"></div>
+
+      <div class="ta-container position-relative" style="z-index: 2; max-width: 780px;">
+        <div class="ta-badge ta-badge--dark mb-3 ta-reveal">
+          <i class="bi bi-handshake" aria-hidden="true"></i>
+          <span>START YOUR CONVERSATION</span>
+        </div>
+        <h2 id="srv-final-heading" class="display-5 fw-bold text-white mb-3 ta-reveal ta-delay-1">
+          Let’s Find the Right Solution for <span class="ta-grad-text">Your Business.</span>
+        </h2>
+        <p class="mb-4 mx-auto ta-reveal ta-delay-2" style="color: rgba(243, 245, 246, 0.84); font-size: 1.06rem; max-width: 600px;">
+          Explore our services and connect with us to discuss your wholesale and distribution requirements.
+        </p>
+        <div class="d-flex justify-content-center ta-reveal ta-delay-3">
+          <a href="contact.html" class="ta-btn-grad">
+            <span>Get in Touch</span>
+            <i class="bi bi-arrow-right ta-dir-arrow" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 10. SHARED FOOTER -->
+  <div id="footer-placeholder"></div>
+
+  <!-- Account Modal -->
+  <div class="modal fade" id="tradeAuthModal" tabindex="-1" aria-labelledby="tradeAuthModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content ta-modal-content">
+        <div class="modal-header border-bottom">
+          <h2 class="modal-title fs-5 fw-bold" id="tradeAuthModalLabel">TradeAxis Account Login</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-4">
+          <div class="ta-auth-tabs mb-3" role="tablist">
+            <button type="button" class="ta-auth-tab active" id="authTabLogin">Login</button>
+            <button type="button" class="ta-auth-tab" id="authTabSignup">Signup</button>
+          </div>
+          <form id="tradeAuthForm" novalidate>
+            <div class="mb-3 d-none" id="authCompanyGroup">
+              <label for="authCompany" class="form-label fw-medium">Business / Company Name</label>
+              <input type="text" class="form-control" id="authCompany" placeholder="e.g. Crestline Retail Supply">
+            </div>
+            <div class="mb-3">
+              <label for="authEmail" class="form-label fw-medium">Business Email</label>
+              <input type="email" class="form-control" id="authEmail" placeholder="buyer@company.com" required>
+            </div>
+            <div class="mb-3">
+              <label for="authPassword" class="form-label fw-medium">Password</label>
+              <input type="password" class="form-control" id="authPassword" placeholder="Minimum 6 characters" required>
+            </div>
+            <button type="submit" class="ta-btn-grad w-100" id="authSubmitBtn">Sign In</button>
+            <div id="authFormFeedback" class="small mt-2" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Legal Modal -->
+  <div class="modal fade" id="tradeLegalModal" tabindex="-1" aria-labelledby="tradeLegalModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content ta-modal-content">
+        <div class="modal-header border-bottom">
+          <h2 class="modal-title fs-5 fw-bold" id="tradeLegalModalLabel">Privacy Policy</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-4" id="tradeLegalBody"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- TradeAxis Shared & Services Scripts -->
+  <script src="js/navbar.js"></script>
+  <script src="js/footer.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/service-data.js"></script>
+  <script src="js/services.js"></script>
+</body>
+</html>

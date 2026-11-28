@@ -1,0 +1,1607 @@
+/* ==========================================================================
+   TradeAxis - About Us Page Stylesheet (css/about.css)
+   Layers cleanly onto css/style.css & css/responsive.css tokens
+   ========================================================================== */
+
+.ta-delay-4 {
+  transition-delay: 0.32s;
+}
+
+/* 1. About Hero */
+.ta-ab-hero {
+  position: relative;
+  width: 100%;
+  min-height: clamp(620px, 84vh, 860px);
+  display: flex;
+  align-items: center;
+  background: var(--ta-grad-hero);
+  color: #FFFFFF;
+  padding-inline: var(--ta-gutter);
+  padding-block: clamp(48px, 5.5vw, 84px);
+  overflow: hidden;
+}
+
+.ta-ab-hero-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.2;
+  z-index: 0;
+}
+
+.ta-ab-hero-mesh {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 76% 26%, rgba(244, 123, 32, 0.24) 0%, transparent 45%),
+    radial-gradient(circle at 14% 82%, rgba(16, 59, 86, 0.55) 0%, transparent 50%),
+    linear-gradient(108deg, rgba(4, 19, 33, 0.96) 0%, rgba(7, 28, 50, 0.88) 55%, rgba(11, 44, 72, 0.72) 100%);
+  z-index: 1;
+}
+
+.ta-ab-hero-stage {
+  position: relative;
+  min-height: 470px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px 12px 30px 26px;
+}
+
+.ta-ab-hero-main {
+  position: relative;
+  width: 88%;
+  margin-inline-start: auto;
+  border-radius: 28px 120px 28px 28px;
+  padding: 5px;
+  background: linear-gradient(135deg, rgba(244, 123, 32, 0.9), rgba(255, 172, 85, 0.25));
+  box-shadow: var(--ta-shadow-lg);
+  z-index: 1;
+}
+
+[dir="rtl"] .ta-ab-hero-main {
+  border-radius: 120px 28px 28px 28px;
+}
+
+.ta-ab-hero-main-inner {
+  border-radius: 24px 115px 24px 24px;
+  overflow: hidden;
+  aspect-ratio: 16 / 11;
+  background: var(--ta-navy);
+}
+
+[dir="rtl"] .ta-ab-hero-main-inner {
+  border-radius: 115px 24px 24px 24px;
+}
+
+.ta-ab-hero-main-inner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s var(--ta-ease);
+}
+
+.ta-ab-hero-main:hover .ta-ab-hero-main-inner img {
+  transform: scale(1.04);
+}
+
+.ta-ab-hero-sub {
+  position: absolute;
+  bottom: 0;
+  inset-inline-start: 0;
+  width: 46%;
+  border-radius: 20px;
+  overflow: hidden;
+  border: 3px solid var(--ta-orange);
+  box-shadow: 0 22px 48px rgba(4, 19, 33, 0.56);
+  z-index: 3;
+}
+
+.ta-ab-hero-sub img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+
+.ta-ab-hero-pill {
+  position: absolute;
+  top: 12px;
+  inset-inline-start: 10px;
+  z-index: 4;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 16px;
+  border-radius: 14px;
+  background: rgba(7, 28, 50, 0.9);
+  border: 1px solid rgba(255, 172, 85, 0.36);
+  backdrop-filter: blur(10px);
+  color: #FFFFFF;
+  font-size: 0.82rem;
+  font-weight: 600;
+  box-shadow: 0 14px 32px rgba(4, 19, 33, 0.45);
+  animation: taFloatSlow 6s ease-in-out infinite;
+}
+
+/* 2. Company Story – Who We Are */
+.ta-ab-story {
+  color: var(--ta-body-text);
+  background:
+    radial-gradient(circle at 86% 24%, rgba(244, 123, 32, 0.12), transparent 36%),
+    radial-gradient(circle at 10% 84%, rgba(11, 44, 72, 0.08), transparent 38%),
+    var(--ta-surface);
+}
+
+.ta-story-copy {
+  position: relative;
+  padding-inline-start: 22px;
+}
+
+.ta-story-line {
+  position: absolute;
+  top: 6px;
+  bottom: 6px;
+  inset-inline-start: 0;
+  width: 4px;
+  border-radius: 999px;
+  background: var(--ta-grad-orange);
+}
+
+.ta-story-copy p {
+  font-size: 1.02rem;
+  line-height: 1.78;
+  color: var(--ta-muted-text);
+  margin-bottom: 16px;
+}
+
+.ta-story-copy p:last-child {
+  margin-bottom: 0;
+}
+
+.ta-story-highlight {
+  color: var(--ta-body-text);
+  font-weight: 700;
+  background: linear-gradient(180deg, transparent 62%, rgba(244, 123, 32, 0.22) 62%);
+}
+
+.ta-story-collage {
+  position: relative;
+  min-height: 490px;
+  padding: 20px 18px 32px;
+}
+
+.ta-story-peach-orb {
+  position: absolute;
+  inset: 8% 6%;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(244, 123, 32, 0.22) 0%, rgba(255, 172, 85, 0.06) 55%, transparent 72%);
+  filter: blur(10px);
+  z-index: 0;
+}
+
+.ta-story-img-main {
+  position: relative;
+  width: 82%;
+  border-radius: 26px;
+  overflow: hidden;
+  border: 5px solid var(--ta-surface);
+  box-shadow: var(--ta-shadow-md);
+  z-index: 1;
+}
+
+.ta-story-img-main img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  transition: transform 0.6s var(--ta-ease);
+}
+
+.ta-story-img-main:hover img {
+  transform: scale(1.04);
+}
+
+.ta-story-img-sub {
+  position: absolute;
+  bottom: 14px;
+  inset-inline-end: 0;
+  width: 54%;
+  border-radius: 20px;
+  overflow: hidden;
+  border: 5px solid var(--ta-surface);
+  box-shadow: var(--ta-shadow-lg);
+  z-index: 2;
+}
+
+.ta-story-img-sub img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+
+.ta-story-float-tag {
+  position: absolute;
+  z-index: 3;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 15px;
+  border-radius: 999px;
+  background: var(--ta-surface);
+  border: 1px solid rgba(244, 123, 32, 0.35);
+  box-shadow: var(--ta-shadow-md);
+  color: var(--ta-body-text);
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.ta-story-float-tag i {
+  color: var(--ta-orange);
+}
+
+.ta-story-float-tag--1 {
+  top: 8px;
+  inset-inline-end: 12px;
+  animation: taFloatSlow 6s ease-in-out infinite;
+}
+
+.ta-story-float-tag--2 {
+  top: 48%;
+  inset-inline-start: 0;
+  animation: taFloatSlow 6.8s ease-in-out infinite 0.7s;
+}
+
+.ta-story-float-tag--3 {
+  bottom: 0;
+  inset-inline-start: 14%;
+  background: var(--ta-navy-deep);
+  border-color: rgba(255, 172, 85, 0.35);
+  color: #FFFFFF;
+  animation: taFloatSlow 7.2s ease-in-out infinite 1.2s;
+}
+
+/* 3. Mission & Vision – Balanced Dark Navy Glass Panels */
+.ta-ab-mv {
+  background: linear-gradient(115deg, #041321 0%, #071C32 50%, #0D3559 100%);
+  color: #FFFFFF;
+}
+
+.ta-mv-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: clamp(30px, 3.6vw, 44px);
+  border-radius: 26px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(10px);
+  overflow: hidden;
+  transition: transform 0.28s var(--ta-ease), box-shadow 0.28s ease;
+}
+
+.ta-mv-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 26px;
+  padding: 1.5px;
+  background: var(--ta-grad-orange);
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  opacity: 0.45;
+  transition: opacity 0.28s ease;
+  pointer-events: none;
+}
+
+.ta-mv-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 24px 54px rgba(2, 10, 18, 0.5);
+}
+
+.ta-mv-card:hover::before {
+  opacity: 1;
+}
+
+.ta-mv-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  margin-bottom: 24px;
+}
+
+.ta-mv-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: rgba(244, 123, 32, 0.14);
+  border: 1px solid rgba(255, 172, 85, 0.32);
+  color: #FFB46B;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.ta-mv-icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 18px;
+  background: var(--ta-grad-orange);
+  color: #FFFFFF;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-shadow: 0 12px 26px rgba(244, 123, 32, 0.36);
+}
+
+.ta-mv-icon i {
+  font-size: 1.7rem;
+  line-height: 1;
+}
+
+.ta-mv-icon svg {
+  width: 30px;
+  height: 30px;
+}
+
+.ta-mv-title {
+  color: #FFFFFF;
+  font-size: clamp(1.45rem, 2.1vw, 1.9rem);
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.ta-mv-desc {
+  color: rgba(243, 245, 246, 0.84);
+  font-size: 1rem;
+  line-height: 1.74;
+  margin-bottom: 0;
+  flex-grow: 1;
+}
+
+/* 4. Core Principles – Top Shipping Tapes, Suspended Container & Staggered Flow */
+.ta-ab-values {
+  position: relative;
+  color: var(--ta-body-text);
+  background:
+    radial-gradient(circle at 76% 36%, rgba(244, 123, 32, 0.14), transparent 40%),
+    radial-gradient(circle at 14% 78%, rgba(11, 44, 72, 0.08), transparent 42%),
+    var(--ta-surface-soft);
+  padding-top: clamp(135px, 13vw, 185px);
+  padding-bottom: clamp(56px, 6vw, 88px);
+  overflow: hidden;
+}
+
+/* Top Crisscrossing Branded Shipping Tapes */
+.ta-cp-tapes {
+  position: absolute;
+  top: 24px;
+  left: -6%;
+  right: -6%;
+  height: 175px;
+  z-index: 4;
+  pointer-events: none;
+}
+
+.ta-cp-tape {
+  position: absolute;
+  left: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  height: 40px;
+  overflow: hidden;
+  font-family: var(--ta-font-heading);
+  font-size: 0.84rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  box-shadow: 0 12px 26px rgba(4, 19, 33, 0.28);
+}
+
+.ta-cp-tape--back {
+  top: 58px;
+  background: linear-gradient(90deg, #0E3F6B 0%, #1964A4 50%, #0E3F6B 100%);
+  border-block: 1.5px solid rgba(154, 212, 255, 0.52);
+  color: #FFFFFF;
+  transform: rotate(-3.4deg);
+  z-index: 1;
+}
+
+.ta-cp-tape--front {
+  top: 58px;
+  background: linear-gradient(90deg, #E25C0D 0%, #F47B20 48%, #FFAC55 100%);
+  border-block: 1.5px solid rgba(255, 255, 255, 0.42);
+  color: #FFFFFF;
+  transform: rotate(3.8deg);
+  z-index: 2;
+  animation: taTapeWave 8s ease-in-out infinite;
+}
+
+.ta-cp-tape-track {
+  display: flex;
+  width: max-content;
+  animation: taTapeScroll 28s linear infinite;
+}
+
+.ta-cp-tape-track--slow {
+  animation-duration: 36s;
+  animation-direction: reverse;
+}
+
+.ta-cp-stage {
+  position: relative;
+  z-index: 3;
+}
+
+.ta-cp-header {
+  padding-top: clamp(24px, 3.5vw, 52px);
+}
+
+/* Right Suspended Cargo Container Stage */
+.ta-cp-rig-col {
+  position: relative;
+  margin-top: -92px;
+}
+
+.ta-cp-rig {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  z-index: 3;
+}
+
+.ta-cp-rig-sway {
+  width: min(590px, 100%);
+  transform-origin: top center;
+  animation: taCraneSway 7.5s ease-in-out infinite;
+}
+
+.ta-cp-container-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  filter: drop-shadow(0 30px 38px rgba(4, 19, 33, 0.34));
+  animation: taFloatSlow 6.8s ease-in-out infinite;
+}
+
+/* Staggered Open Editorial Principles Flow */
+.ta-cp-flow-wrap {
+  position: relative;
+  margin-top: clamp(-36px, -3vw, -12px);
+  padding-bottom: clamp(120px, 12vw, 170px);
+}
+
+.ta-cp-connectors {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 240px;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.ta-cp-arc {
+  stroke-dashoffset: 0;
+  animation: taArcFlow 18s linear infinite;
+}
+
+.ta-cp-item-col--1 { margin-top: 0; }
+.ta-cp-item-col--2 { margin-top: 68px; }
+.ta-cp-item-col--3 { margin-top: 122px; }
+.ta-cp-item-col--4 { margin-top: 74px; }
+
+.ta-cp-item {
+  position: relative;
+  padding: 18px 20px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.56);
+  border: 1px solid rgba(244, 123, 32, 0.16);
+  backdrop-filter: blur(8px);
+  transition: transform 0.28s var(--ta-ease), border-color 0.28s ease, background-color 0.28s ease, box-shadow 0.28s ease;
+}
+
+[data-theme="dark"] .ta-cp-item {
+  background: rgba(7, 28, 50, 0.68);
+  border-color: rgba(255, 172, 85, 0.2);
+}
+
+.ta-cp-item:hover,
+.ta-cp-item.is-step-active {
+  transform: translateY(-5px);
+  border-color: var(--ta-orange);
+  background: var(--ta-surface);
+  box-shadow: var(--ta-shadow-md);
+}
+
+[data-theme="dark"] .ta-cp-item:hover,
+[data-theme="dark"] .ta-cp-item.is-step-active {
+  background: rgba(11, 44, 72, 0.88);
+}
+
+.ta-cp-item-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.ta-cp-num {
+  font-family: var(--ta-font-heading);
+  font-size: 2.2rem;
+  font-weight: 800;
+  line-height: 1;
+  color: rgba(7, 28, 50, 0.16);
+  transition: color 0.28s ease;
+}
+
+[data-theme="dark"] .ta-cp-num {
+  color: rgba(255, 255, 255, 0.18);
+}
+
+.ta-cp-item:hover .ta-cp-num,
+.ta-cp-item.is-step-active .ta-cp-num {
+  background: var(--ta-grad-orange);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.ta-cp-dot-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 13px;
+  background: rgba(244, 123, 32, 0.12);
+  color: var(--ta-orange);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.28s ease, color 0.28s ease, transform 0.28s var(--ta-ease);
+}
+
+.ta-cp-item:hover .ta-cp-dot-icon,
+.ta-cp-item.is-step-active .ta-cp-dot-icon {
+  background: var(--ta-grad-orange);
+  color: #FFFFFF;
+  transform: scale(1.08);
+}
+
+.ta-cp-dot-icon svg {
+  width: 22px;
+  height: 22px;
+}
+
+.ta-val-title {
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.ta-val-desc {
+  font-size: 0.92rem;
+  line-height: 1.62;
+  color: var(--ta-muted-text);
+  margin-bottom: 0;
+}
+
+/* Bottom-Left Cardboard Shipping Boxes Stack */
+.ta-cp-boxes-wrap {
+  position: absolute;
+  bottom: -24px;
+  inset-inline-start: 0;
+  width: clamp(190px, 21vw, 290px);
+  z-index: 3;
+  pointer-events: none;
+}
+
+.ta-cp-boxes-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  filter: drop-shadow(0 22px 28px rgba(4, 19, 33, 0.28));
+  animation: taFloatSlow 7.2s ease-in-out infinite 0.8s;
+}
+
+@keyframes taTapeScroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+@keyframes taTapeWave {
+  0%, 100% { transform: rotate(3.8deg) translateY(0); }
+  50% { transform: rotate(3.2deg) translateY(-2px); }
+}
+
+@keyframes taCraneSway {
+  0%, 100% { transform: rotate(-1.1deg); }
+  50% { transform: rotate(1.1deg); }
+}
+
+@keyframes taArcFlow {
+  0% { stroke-dashoffset: 0; }
+  100% { stroke-dashoffset: -130; }
+}
+
+/* 5. Company Journey – Interactive Supply-Chain Route & Shipment Marker */
+.ta-ab-timeline-sec {
+  position: relative;
+  background: linear-gradient(125deg, #041321 0%, #08213A 52%, #0F395E 100%);
+  color: #FFFFFF;
+}
+
+.ta-route-shell {
+  position: relative;
+  margin-top: 32px;
+  padding: clamp(20px, 3vw, 34px);
+  border-radius: 28px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 172, 85, 0.22);
+  box-shadow: var(--ta-shadow-lg);
+}
+
+.ta-route-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px 20px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.ta-route-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--ta-font-heading);
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: #FFFFFF;
+}
+
+.ta-route-pulse-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--ta-orange);
+  box-shadow: 0 0 0 6px rgba(244, 123, 32, 0.24);
+  animation: taPulseGlow 2.4s ease-in-out infinite;
+}
+
+.ta-route-progress-track {
+  flex: 1 1 180px;
+  max-width: 340px;
+  height: 6px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.12);
+  overflow: hidden;
+}
+
+.ta-route-progress-fill {
+  width: 0%;
+  height: 100%;
+  border-radius: 999px;
+  background: var(--ta-grad-orange);
+  transition: width 0.35s ease;
+}
+
+.ta-route-controls {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.ta-route-btn {
+  height: 38px;
+  min-width: 38px;
+  padding: 0 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(7, 28, 50, 0.72);
+  color: #FFFFFF;
+  font-size: 0.82rem;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  cursor: pointer;
+  transition: background 0.22s ease, border-color 0.22s ease, transform 0.2s ease;
+}
+
+.ta-route-btn svg {
+  width: 16px;
+  height: 16px;
+}
+
+.ta-route-btn:hover,
+.ta-route-btn:focus-visible {
+  background: var(--ta-grad-orange);
+  border-color: transparent;
+}
+
+[dir="rtl"] #taMsPrevBtn svg,
+[dir="rtl"] #taMsNextBtn svg {
+  transform: scaleX(-1);
+}
+
+.ta-route-canvas {
+  position: relative;
+  direction: ltr;
+  width: 100%;
+  height: 290px;
+  margin-block: 14px 16px;
+}
+
+.ta-route-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+.ta-route-marker {
+  position: absolute;
+  left: 10%;
+  top: 57.1%;
+  width: 96px;
+  height: 38px;
+  transform: translate(-50%, -94%);
+  z-index: 4;
+  pointer-events: none;
+  filter: drop-shadow(0 8px 16px rgba(2, 10, 18, 0.55));
+}
+
+.ta-route-marker-halo {
+  position: absolute;
+  inset: -12px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(244, 123, 32, 0.48) 0%, transparent 72%);
+  animation: taGlowPulse 2.4s ease-in-out infinite;
+}
+
+.ta-route-station {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  padding: 0;
+  border: none;
+  background: transparent;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  z-index: 3;
+  cursor: pointer;
+}
+
+.ta-station-ring {
+  position: absolute;
+  top: -8px;
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  border: 2px solid rgba(255, 172, 85, 0.7);
+  opacity: 0;
+  transform: scale(0.8);
+  transition: opacity 0.35s ease, transform 0.35s ease;
+}
+
+.ta-route-station.is-active .ta-station-ring {
+  opacity: 1;
+  transform: scale(1.06);
+  animation: taStationPulse 2s ease-out infinite;
+}
+
+.ta-station-core {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--ta-navy);
+  border: 2px solid rgba(255, 255, 255, 0.25);
+  color: rgba(255, 255, 255, 0.65);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.35s ease, border-color 0.35s ease, color 0.35s ease, transform 0.35s var(--ta-ease), box-shadow 0.35s ease;
+}
+
+.ta-station-core svg {
+  width: 24px;
+  height: 24px;
+}
+
+.ta-route-station.is-completed .ta-station-core,
+.ta-route-station.is-active .ta-station-core {
+  background: var(--ta-grad-orange);
+  border-color: #FFFFFF;
+  color: #FFFFFF;
+  box-shadow: 0 10px 26px rgba(244, 123, 32, 0.48);
+}
+
+.ta-route-station.is-active .ta-station-core {
+  transform: scale(1.1);
+}
+
+.ta-station-label {
+  margin-top: 8px;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: rgba(4, 19, 33, 0.88);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  font-family: var(--ta-font-heading);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: rgba(255, 255, 255, 0.72);
+  white-space: nowrap;
+}
+
+.ta-route-station.is-completed .ta-station-label,
+.ta-route-station.is-active .ta-station-label {
+  border-color: rgba(255, 172, 85, 0.55);
+  color: var(--ta-orange-light);
+}
+
+.ta-route-spotlight {
+  padding: 22px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(244, 123, 32, 0.36);
+  margin-bottom: 20px;
+  transition: opacity 0.28s ease, transform 0.28s ease;
+}
+
+.ta-route-spotlight.is-updating {
+  opacity: 0.55;
+  transform: translateY(4px);
+}
+
+.ta-route-spot-img {
+  border-radius: 16px;
+  overflow: hidden;
+  aspect-ratio: 16 / 10;
+  border: 2px solid rgba(255, 172, 85, 0.32);
+  background: var(--ta-navy-deep);
+}
+
+.ta-route-spot-img img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.ta-route-complete-badge {
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: var(--ta-grad-orange);
+  color: #FFFFFF;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.ta-route-mobile-wrap {
+  position: relative;
+}
+
+.ta-ab-ms-card {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 18px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: #FFFFFF;
+  cursor: pointer;
+  transition: border-color 0.3s ease, background-color 0.3s ease, transform 0.25s var(--ta-ease), box-shadow 0.3s ease;
+}
+
+.ta-ab-ms-card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(255, 172, 85, 0.45);
+}
+
+.ta-ab-ms-card.is-completed {
+  border-color: rgba(244, 123, 32, 0.36);
+  background: rgba(244, 123, 32, 0.07);
+}
+
+.ta-ab-ms-card.is-active {
+  border-color: var(--ta-orange);
+  background: rgba(244, 123, 32, 0.14);
+  box-shadow: 0 14px 32px rgba(2, 10, 18, 0.35);
+}
+
+.ta-ab-ms-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+.ta-ms-state-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.24);
+  flex-shrink: 0;
+  transition: background 0.3s ease, box-shadow 0.3s ease;
+}
+
+.ta-ab-ms-card.is-completed .ta-ms-state-dot,
+.ta-ab-ms-card.is-active .ta-ms-state-dot {
+  background: var(--ta-orange);
+  box-shadow: 0 0 0 4px rgba(244, 123, 32, 0.28);
+}
+
+.ta-ab-ms-tag {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ta-orange-light);
+  margin-bottom: 6px;
+}
+
+.ta-ab-ms-title {
+  color: #FFFFFF;
+  font-size: 1.06rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.ta-ab-ms-desc {
+  color: rgba(243, 245, 246, 0.78);
+  font-size: 0.89rem;
+  line-height: 1.58;
+  margin-bottom: 0;
+}
+
+@keyframes taStationPulse {
+  0% { transform: scale(0.92); opacity: 0.9; }
+  70% { transform: scale(1.25); opacity: 0; }
+  100% { transform: scale(1.25); opacity: 0; }
+}
+
+/* 6. Meet Our Team */
+.ta-ab-team {
+  color: var(--ta-body-text);
+  background:
+    radial-gradient(circle at 86% 18%, rgba(244, 123, 32, 0.09), transparent 36%),
+    var(--ta-surface);
+}
+
+.ta-team-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 18px;
+  border-radius: 24px;
+  background: var(--ta-surface);
+  border: 1px solid var(--ta-card-border);
+  box-shadow: var(--ta-shadow-sm);
+  transition: transform 0.28s var(--ta-ease), box-shadow 0.28s ease, border-color 0.28s ease;
+}
+
+.ta-team-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--ta-shadow-md);
+  border-color: rgba(244, 123, 32, 0.45);
+}
+
+.ta-team-media {
+  position: relative;
+  border-radius: 18px;
+  overflow: hidden;
+  aspect-ratio: 4 / 4.4;
+  margin-bottom: 18px;
+  background: var(--ta-surface-alt);
+}
+
+.ta-team-media::before {
+  content: '';
+  position: absolute;
+  bottom: -24px;
+  inset-inline-end: -24px;
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  background: var(--ta-grad-orange);
+  opacity: 0.25;
+  z-index: 2;
+  pointer-events: none;
+  transition: transform 0.35s var(--ta-ease);
+}
+
+.ta-team-card:hover .ta-team-media::before {
+  transform: scale(1.18);
+}
+
+.ta-team-media img {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: top center;
+  z-index: 1;
+  transition: transform 0.55s var(--ta-ease);
+}
+
+.ta-team-card:hover .ta-team-media img {
+  transform: scale(1.06);
+}
+
+.ta-team-media::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 55%, rgba(4, 19, 33, 0.55) 100%);
+}
+
+.ta-team-role {
+  display: inline-block;
+  align-self: flex-start;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: rgba(244, 123, 32, 0.12);
+  color: var(--ta-orange);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+  transition: background 0.25s ease, color 0.25s ease;
+}
+
+.ta-team-card:hover .ta-team-role {
+  background: var(--ta-grad-orange);
+  color: #FFFFFF;
+}
+
+.ta-team-name {
+  font-size: 1.12rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.ta-team-bio {
+  font-size: 0.9rem;
+  color: var(--ta-muted-text);
+  margin-bottom: 16px;
+  flex-grow: 1;
+}
+
+.ta-team-social {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--ta-body-text);
+}
+
+.ta-team-social:hover {
+  color: var(--ta-orange);
+}
+
+/* 7. Why Businesses Connect With Us (Dark Glass) */
+.ta-ab-connect {
+  background: linear-gradient(110deg, #041321 0%, #071C32 50%, #0B2C48 100%);
+  color: #FFFFFF;
+}
+
+.ta-ab-connect .ta-cap-icon-box i {
+  font-size: 1.45rem;
+}
+
+/* 8. Client Feedback / Testimonials (Asymmetric Cream Cards) */
+.ta-ab-reviews {
+  color: var(--ta-body-text);
+  background:
+    radial-gradient(circle at 18% 22%, rgba(244, 123, 32, 0.12), transparent 34%),
+    radial-gradient(circle at 84% 78%, rgba(255, 172, 85, 0.12), transparent 38%),
+    var(--ta-surface-alt);
+}
+
+.ta-ab-testi-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 32px 28px;
+  border-radius: 24px;
+  background: linear-gradient(155deg, var(--ta-surface) 0%, var(--ta-surface-alt) 100%);
+  border: 1px solid var(--ta-card-border);
+  box-shadow: var(--ta-shadow-sm);
+  transition: transform 0.28s var(--ta-ease), border-color 0.28s ease, box-shadow 0.28s ease;
+}
+
+.ta-ab-testi-card--offset {
+  transform: translateY(-10px);
+}
+
+.ta-ab-testi-card.is-highlighted,
+.ta-ab-testi-card:hover {
+  transform: translateY(-12px);
+  border-color: var(--ta-orange);
+  box-shadow: var(--ta-shadow-md);
+}
+
+.ta-ab-testi-head {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding-top: 16px;
+  border-top: 1px solid var(--ta-card-border);
+}
+
+.ta-ab-testi-avatar {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: rgba(244, 123, 32, 0.14);
+  color: var(--ta-orange);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  flex-shrink: 0;
+}
+
+.ta-review-quote-svg {
+  width: 42px;
+  height: 42px;
+  color: var(--ta-orange);
+  opacity: 0.85;
+  margin-bottom: 18px;
+}
+
+.ta-review-topic {
+  display: inline-block;
+  align-self: flex-start;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: rgba(244, 123, 32, 0.12);
+  color: var(--ta-orange);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+}
+
+.ta-review-text {
+  font-size: 0.98rem;
+  line-height: 1.68;
+  color: var(--ta-body-text);
+  margin-bottom: 22px;
+  flex-grow: 1;
+}
+
+.ta-review-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 32px;
+}
+
+.ta-review-nav-btn {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 1px solid var(--ta-card-border);
+  background: var(--ta-surface);
+  color: var(--ta-body-text);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.22s ease;
+}
+
+.ta-review-nav-btn:hover {
+  background: var(--ta-grad-orange);
+  border-color: transparent;
+  color: #FFFFFF;
+}
+
+.ta-review-dots {
+  display: inline-flex;
+  gap: 8px;
+}
+
+.ta-review-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  border: none;
+  background: var(--ta-card-border);
+  padding: 0;
+  cursor: pointer;
+  transition: width 0.25s ease, background 0.25s ease;
+}
+
+.ta-review-dot.active {
+  width: 28px;
+  background: var(--ta-orange);
+}
+
+/* 9. Business Partnership Banner (Transparent PNG + Photo) */
+.ta-ab-banner-png {
+  position: absolute;
+  bottom: -16px;
+  inset-inline-end: 0;
+  width: 50%;
+  z-index: 3;
+  filter: drop-shadow(0 18px 30px rgba(80, 18, 2, 0.32));
+  animation: taFloatSlow 6.5s ease-in-out infinite 0.5s;
+}
+
+/* 10. Final Contact CTA (Deep Navy & Orange Radial Composition) */
+.ta-ab-final {
+  position: relative;
+  width: 100%;
+  background: var(--ta-grad-hero);
+  color: #FFFFFF;
+  padding-inline: var(--ta-gutter);
+  padding-block: clamp(72px, 7vw, 112px);
+  overflow: hidden;
+}
+
+.ta-ab-final-frame {
+  position: relative;
+  border-radius: 26px;
+  overflow: hidden;
+  padding: 5px;
+  background: linear-gradient(135deg, rgba(244, 123, 32, 0.88), rgba(255, 172, 85, 0.25));
+  box-shadow: var(--ta-shadow-lg);
+}
+
+.ta-ab-final-frame img {
+  width: 100%;
+  display: block;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border-radius: 22px;
+}
+
+/* ==========================================================================
+   About Page Responsive Adjustments
+   ========================================================================== */
+@media (max-width: 991.98px) {
+  .ta-ab-hero {
+    min-height: auto;
+    padding-block: 44px 56px;
+  }
+
+  .ta-ab-hero-stage {
+    min-height: 380px;
+    padding: 14px 8px 24px;
+  }
+
+  .ta-cp-rig-col {
+    margin-top: 0;
+  }
+
+  .ta-cp-rig-sway {
+    max-width: 440px;
+  }
+
+  .ta-cp-flow-wrap {
+    margin-top: 18px;
+    padding-bottom: 16px;
+  }
+
+  .ta-cp-item-col--1,
+  .ta-cp-item-col--2,
+  .ta-cp-item-col--3,
+  .ta-cp-item-col--4 {
+    margin-top: 0;
+  }
+
+  .ta-cp-boxes-wrap {
+    position: relative;
+    bottom: 0;
+    margin-top: 26px;
+    margin-inline-end: auto;
+    width: 210px;
+  }
+
+  .ta-route-mobile-wrap {
+    padding-inline-start: 44px;
+  }
+
+  .ta-route-mobile-rail {
+    position: absolute;
+    top: 18px;
+    bottom: 18px;
+    inset-inline-start: 10px;
+    width: 6px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.14);
+  }
+
+  .ta-route-mobile-fill {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 0%;
+    border-radius: 999px;
+    background: var(--ta-grad-orange);
+    transition: height 0.6s ease;
+  }
+
+  .ta-route-mobile-marker {
+    position: absolute;
+    top: 0%;
+    left: 50%;
+    width: 52px;
+    height: 24px;
+    transform: translate(-50%, -50%);
+    filter: drop-shadow(0 6px 12px rgba(2, 10, 18, 0.5));
+    transition: top 0.6s ease;
+  }
+
+  .ta-ab-testi-card--offset {
+    transform: none;
+  }
+
+  .ta-ab-banner-png {
+    width: 44%;
+    bottom: 0;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .ta-ab-hero-stage {
+    min-height: 300px;
+    padding: 8px 0 22px;
+  }
+
+  .ta-ab-hero-main {
+    width: 100%;
+    border-radius: 20px 56px 20px 20px;
+  }
+
+  .ta-ab-hero-main-inner {
+    border-radius: 16px 52px 16px 16px;
+  }
+
+  .ta-ab-hero-sub {
+    width: 56%;
+  }
+
+  .ta-ab-hero-pill {
+    display: none;
+  }
+
+  .ta-story-collage {
+    min-height: 310px;
+    padding: 12px 6px 24px;
+  }
+
+  .ta-story-float-tag--1,
+  .ta-story-float-tag--2 {
+    display: none;
+  }
+
+  .ta-story-float-tag--3 {
+    bottom: 2px;
+    inset-inline-start: 6px;
+    font-size: 0.72rem;
+  }
+
+  .ta-ab-values {
+    padding-top: 118px;
+  }
+
+  .ta-cp-tapes {
+    top: 16px;
+    height: 110px;
+  }
+
+  .ta-cp-tape {
+    height: 32px;
+    font-size: 0.72rem;
+  }
+
+  .ta-cp-tape--back,
+  .ta-cp-tape--front {
+    top: 34px;
+  }
+}
+
+html[data-theme="dark"] .ta-ab-connect {
+  background:
+    radial-gradient(circle at 84% 50%, rgba(255, 138, 50, 0.18) 0%, transparent 48%),
+    linear-gradient(155deg, #0A1B2C 0%, #0D2236 100%);
+}
+
+/* =====================================================================
+   DARK MODE — ILLUMINATED NAVY & AMBER SYSTEM (ABOUT PAGE)
+   ===================================================================== */
+html[data-theme="dark"] .ta-ab-hero {
+  background: linear-gradient(155deg, #041321 0%, #071C32 52%, #0D2236 100%);
+}
+
+html[data-theme="dark"] .ta-ab-hero-bg {
+  opacity: 0.3;
+  filter: contrast(1.06) saturate(1.1);
+}
+
+html[data-theme="dark"] .ta-ab-hero-mesh {
+  background:
+    radial-gradient(ellipse 66% 52% at 50% 34%, rgba(255, 138, 50, 0.24) 0%, transparent 72%),
+    radial-gradient(circle at 82% 76%, rgba(255, 173, 98, 0.14) 0%, transparent 56%),
+    linear-gradient(180deg, rgba(6, 19, 33, 0.4) 0%, rgba(6, 19, 33, 0.66) 60%, rgba(6, 19, 33, 0.92) 100%);
+}
+
+html[data-theme="dark"] .ta-ab-hero-pill {
+  background: rgba(19, 47, 71, 0.92);
+  border: 1px solid rgba(255, 173, 98, 0.36);
+  color: #F5F7FA;
+  box-shadow: 0 12px 28px rgba(4, 19, 33, 0.5), 0 0 18px rgba(255, 138, 50, 0.16);
+}
+
+html[data-theme="dark"] .ta-ab-story {
+  background:
+    radial-gradient(circle at 84% 28%, rgba(255, 138, 50, 0.14) 0%, transparent 50%),
+    linear-gradient(180deg, #061321 0%, #0A1B2C 100%);
+}
+
+html[data-theme="dark"] .ta-story-peach-orb {
+  background: radial-gradient(circle, rgba(255, 138, 50, 0.32) 0%, rgba(255, 173, 98, 0.12) 48%, transparent 72%);
+  opacity: 0.9;
+}
+
+html[data-theme="dark"] .ta-story-highlight {
+  background: linear-gradient(148deg, rgba(19, 47, 71, 0.95) 0%, rgba(17, 43, 66, 0.98) 100%);
+  border: 1px solid rgba(255, 173, 98, 0.34);
+  color: #F5F7FA;
+  box-shadow: 0 18px 40px rgba(4, 19, 33, 0.48);
+}
+
+html[data-theme="dark"] .ta-story-float-tag {
+  background: rgba(19, 47, 71, 0.95);
+  border: 1px solid rgba(255, 173, 98, 0.4);
+  color: #F5F7FA;
+  box-shadow: 0 14px 30px rgba(4, 19, 33, 0.5);
+}
+
+html[data-theme="dark"] .ta-ab-mv {
+  background:
+    radial-gradient(circle at 18% 22%, rgba(255, 138, 50, 0.12) 0%, transparent 48%),
+    linear-gradient(180deg, #0A1B2C 0%, #0D2236 100%);
+}
+
+html[data-theme="dark"] .ta-mv-card {
+  background: linear-gradient(160deg, #132F47 0%, #0D2236 100%);
+  border: 1px solid rgba(255, 173, 98, 0.24);
+  box-shadow: 0 20px 44px rgba(4, 19, 33, 0.48);
+}
+
+html[data-theme="dark"] .ta-ab-values {
+  background:
+    radial-gradient(circle at 50% 50%, rgba(255, 138, 50, 0.16) 0%, transparent 66%),
+    linear-gradient(180deg, #061321 0%, #0A1B2C 100%);
+}
+
+html[data-theme="dark"] .ta-cp-tape {
+  opacity: 0.92;
+  filter: drop-shadow(0 0 14px rgba(255, 138, 50, 0.28));
+}
+
+html[data-theme="dark"] .ta-cp-container-img,
+html[data-theme="dark"] .ta-cp-boxes-img,
+html[data-theme="dark"] .ta-ab-banner-png {
+  opacity: 0.92;
+  filter: drop-shadow(0 20px 38px rgba(4, 19, 33, 0.72)) drop-shadow(0 0 22px rgba(255, 138, 50, 0.18));
+}
+
+html[data-theme="dark"] .ta-cp-item {
+  background: linear-gradient(155deg, rgba(19, 47, 71, 0.94) 0%, rgba(13, 34, 54, 0.98) 100%);
+  border: 1px solid rgba(255, 173, 98, 0.26);
+  box-shadow: 0 18px 36px rgba(4, 19, 33, 0.48);
+}
+
+html[data-theme="dark"] .ta-cp-num {
+  background: linear-gradient(135deg, #FFAD62 0%, #FF8A32 55%, #FFD09A 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+html[data-theme="dark"] .ta-cp-dot-icon {
+  background: rgba(255, 138, 50, 0.22);
+  border: 1px solid rgba(255, 173, 98, 0.42);
+  color: #FFAD62;
+  box-shadow: 0 0 18px rgba(255, 138, 50, 0.24);
+}
+
+html[data-theme="dark"] .ta-ab-timeline-sec {
+  background:
+    radial-gradient(ellipse 68% 48% at 50% 42%, rgba(255, 138, 50, 0.14) 0%, transparent 72%),
+    linear-gradient(180deg, #0D2236 0%, #0A1B2C 100%);
+}
+
+html[data-theme="dark"] .ta-route-shell {
+  background: linear-gradient(160deg, rgba(19, 47, 71, 0.88) 0%, rgba(13, 34, 54, 0.96) 100%);
+  border: 1px solid rgba(255, 173, 98, 0.24);
+}
+
+html[data-theme="dark"] .ta-route-progress-track {
+  background: rgba(255, 255, 255, 0.14);
+}
+
+html[data-theme="dark"] .ta-route-station {
+  background: #132F47;
+  border-color: rgba(255, 173, 98, 0.42);
+  color: #F5F7FA;
+}
+
+html[data-theme="dark"] .ta-route-spotlight,
+html[data-theme="dark"] .ta-ab-ms-card {
+  background: linear-gradient(160deg, #132F47 0%, #112B42 100%);
+  border: 1px solid rgba(255, 173, 98, 0.28);
+  box-shadow: 0 18px 40px rgba(4, 19, 33, 0.48);
+}
+
+html[data-theme="dark"] .ta-ab-team {
+  background: linear-gradient(180deg, #061321 0%, #0A1B2C 100%);
+}
+
+html[data-theme="dark"] .ta-team-card {
+  background: linear-gradient(160deg, #132F47 0%, #0D2236 100%);
+  border: 1px solid rgba(255, 173, 98, 0.22);
+  box-shadow: 0 18px 36px rgba(4, 19, 33, 0.45);
+}
+
+html[data-theme="dark"] .ta-ab-reviews {
+  background:
+    radial-gradient(circle at 80% 70%, rgba(255, 138, 50, 0.14) 0%, transparent 50%),
+    linear-gradient(180deg, #0A1B2C 0%, #0D2236 100%);
+}
+
+html[data-theme="dark"] .ta-ab-testi-card {
+  background: linear-gradient(160deg, #132F47 0%, #112B42 100%);
+  border: 1px solid rgba(255, 173, 98, 0.24);
+  box-shadow: 0 18px 36px rgba(4, 19, 33, 0.45);
+}
+
+html[data-theme="dark"] .ta-ab-final {
+  background:
+    radial-gradient(ellipse 68% 54% at 50% 42%, rgba(255, 138, 50, 0.22) 0%, transparent 72%),
+    linear-gradient(180deg, #061321 0%, #041321 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ta-route-pulse-dot,
+  .ta-route-marker-halo,
+  .ta-route-station.is-active .ta-station-ring,
+  .ta-cp-tape--front,
+  .ta-cp-tape-track,
+  .ta-cp-rig-sway,
+  .ta-cp-container-img,
+  .ta-cp-boxes-img,
+  .ta-cp-arc {
+    animation: none !important;
+  }
+}

@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Article Details | TradeAxis - Wholesale &amp; B2B Insights</title>
+  <meta name="description" content="Read TradeAxis wholesale and B2B supply chain editorial insights, industry strategies, and operational guides.">
+
+  <!-- Apply saved theme & direction early to prevent flash -->
+  <script>
+    (function () {
+      try {
+        var savedTheme = localStorage.getItem('ta_theme') || 'light';
+        var savedDir = localStorage.getItem('ta_dir') || 'ltr';
+        document.documentElement.setAttribute('data-theme', savedTheme);
+        document.documentElement.setAttribute('dir', savedDir);
+        document.documentElement.setAttribute('lang', savedDir === 'rtl' ? 'ar' : 'en');
+      } catch (e) {}
+    })();
+  </script>
+
+  <!-- Google Fonts: Sora + DM Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..600&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3.3 & Bootstrap Icons -->
+  <link id="bootstrapStylesheet" rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <!-- Shared & Blog Details Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/blog-details.css">
+</head>
+<body>
+
+  <!-- Reading Progress Bar -->
+  <div class="ta-bd-progress" aria-hidden="true">
+    <div class="ta-bd-progress-fill" id="taBdProgressBar"></div>
+  </div>
+
+  <!-- Shared Dynamic Navbar -->
+  <div id="navbar-placeholder"></div>
+
+  <!-- GRACEFUL INVALID / MISSING SLUG FALLBACK -->
+  <section class="ta-bd-notfound d-none" id="taBdNotFound" aria-labelledby="bd-nf-title">
+    <div class="ta-container">
+      <div class="ta-bd-nf-card mx-auto">
+        <span class="ta-badge ta-badge--dark mb-3">
+          <i class="bi bi-journal-x me-2" aria-hidden="true"></i>ARTICLE NOT FOUND
+        </span>
+        <h1 id="bd-nf-title" class="display-5 fw-bold text-white mb-3">Requested Article Not Found</h1>
+        <p class="text-white-50 mb-4" style="max-width: 56ch; margin-inline: auto;">
+          The requested article slug is missing or does not match an available TradeAxis editorial insight. Browse all articles or jump straight into a featured brief below.
+        </p>
+        <a href="blog.html" class="ta-btn-grad mb-4">
+          <span>Back to All Insights</span>
+          <i class="bi bi-arrow-right ta-dir-arrow" aria-hidden="true"></i>
+        </a>
+        <div class="ta-bd-nf-suggestions row g-3 text-start mt-2" id="taBdNotFoundSuggestions"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REUSABLE DYNAMIC BLOG ARTICLE CONTAINER -->
+  <main id="taBdMain">
+
+    <!-- 1. ARTICLE HERO & COVER IMAGE -->
+    <section class="ta-bd-hero" aria-labelledby="taBdTitle">
+      <div class="ta-bd-hero-mesh" aria-hidden="true"></div>
+      <div class="ta-fx-orb ta-fx-orb--glow" style="width: 400px; height: 400px; top: -110px; inset-inline-end: 6%;" aria-hidden="true"></div>
+      <div class="ta-fx-dots" style="top: 40px; inset-inline-start: 2%; opacity: 0.34;" aria-hidden="true"></div>
+      <svg class="ta-bd-hero-lines" viewBox="0 0 1440 480" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M-40,340 C360,190 780,420 1480,140" fill="none" stroke="rgba(255,172,85,0.22)" stroke-width="1.6" stroke-dasharray="8 8"></path>
+      </svg>
+
+      <div class="ta-container position-relative" style="z-index: 2;">
+        <nav class="ta-bd-breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <a href="blog.html">Blog</a>
+          <span aria-hidden="true">/</span>
+          <span id="taBdBreadcrumbTitle" class="ta-bd-bc-current">Article Title</span>
+        </nav>
+
+        <div class="ta-bd-header-copy">
+          <a href="blog.html" class="ta-bd-cat-link mb-3" id="taBdCategoryBadge">Category</a>
+          <h1 id="taBdTitle" class="display-4 fw-bold text-white mb-3" style="letter-spacing: -0.025em; line-height: 1.12;">
+            Loading Article...
+          </h1>
+          <p id="taBdExcerpt" class="lead text-white-50 mb-4" style="max-width: 68ch;"></p>
+
+          <div class="ta-bd-meta-bar">
+            <div class="ta-bd-author-inline">
+              <img id="taBdAuthorPhoto" src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=800&q=85" alt="">
+              <div>
+                <span class="d-block fw-semibold text-white" id="taBdAuthorName">TradeAxis Editorial Team</span>
+                <small class="text-white-50" id="taBdAuthorRole">Wholesale &amp; B2B Desk</small>
+              </div>
+            </div>
+            <div class="ta-bd-meta-stats">
+              <span><i class="bi bi-calendar3 me-1 text-warning" aria-hidden="true"></i><span id="taBdDate">Nov 20, 2026</span></span>
+              <span><i class="bi bi-clock me-1 text-warning" aria-hidden="true"></i><span id="taBdReadingTime">6 min read</span></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="ta-bd-cover-frame mt-4 mt-lg-5">
+          <div class="ta-bd-cover-inner">
+            <img id="taBdCoverImg" src="https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&w=1400&q=85" alt="">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. TWO-COLUMN EDITORIAL BODY + STICKY SIDEBAR -->
+    <section class="ta-bd-content-sec ta-section">
+      <div class="ta-container">
+        <div class="row g-5 align-items-start">
+          <!-- Left: Main Editorial Content -->
+          <div class="col-lg-8">
+            <article class="ta-bd-article" id="taBdArticleBody"></article>
+
+            <!-- Article Share & Navigation Toolbar -->
+            <div class="ta-bd-toolbar mt-5">
+              <a href="blog.html" class="ta-btn-navy">
+                <i class="bi bi-arrow-left ta-dir-arrow" aria-hidden="true"></i>
+                <span>Back to Blog</span>
+              </a>
+
+              <div class="ta-bd-share-group">
+                <span class="small fw-semibold text-muted me-1">Share:</span>
+                <button type="button" class="ta-bd-share-btn" id="taBdCopyLinkBtn" aria-label="Copy article link">
+                  <i class="bi bi-link-45deg" aria-hidden="true"></i>
+                  <span>Copy Link</span>
+                </button>
+                <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" class="ta-bd-share-icon" id="taBdShareLinkedIn" aria-label="Share on LinkedIn">
+                  <i class="bi bi-linkedin" aria-hidden="true"></i>
+                </a>
+                <a href="https://x.com" target="_blank" rel="noopener noreferrer" class="ta-bd-share-icon" id="taBdShareX" aria-label="Share on X">
+                  <i class="bi bi-twitter-x" aria-hidden="true"></i>
+                </a>
+                <span class="ta-bd-copy-status small fw-semibold" id="taBdCopyStatus" role="status" aria-live="polite"></span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Sticky Editorial Sidebar -->
+          <div class="col-lg-4">
+            <aside class="ta-bd-sidebar" aria-label="Article Sidebar">
+              <!-- A. Author Profile -->
+              <div class="ta-bd-side-card ta-bd-side-card--navy">
+                <span class="ta-badge ta-badge--dark mb-3" style="font-size: 0.68rem;">AUTHOR PROFILE</span>
+                <div class="d-flex align-items-center gap-3 mb-3">
+                  <img id="taBdSideAuthorPhoto" class="ta-bd-side-avatar" src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=800&q=85" alt="">
+                  <div>
+                    <h2 class="h5 fw-bold text-white mb-0" id="taBdSideAuthorName">TradeAxis Editorial Team</h2>
+                    <small class="text-warning" id="taBdSideAuthorRole">Wholesale &amp; B2B Desk</small>
+                  </div>
+                </div>
+                <p class="mb-0 text-white-50 small" style="line-height: 1.65;" id="taBdSideAuthorBio"></p>
+              </div>
+
+              <!-- B. Categories -->
+              <div class="ta-bd-side-card">
+                <h2 class="h5 fw-bold mb-3">Article Categories</h2>
+                <ul class="ta-bd-cat-list" id="taBdSideCategories"></ul>
+              </div>
+
+              <!-- C. Recent Posts -->
+              <div class="ta-bd-side-card">
+                <h2 class="h5 fw-bold mb-3">Recent Posts</h2>
+                <div class="ta-bd-mini-list" id="taBdRecentPosts"></div>
+              </div>
+
+              <!-- D. Related Articles -->
+              <div class="ta-bd-side-card">
+                <h2 class="h5 fw-bold mb-3">Related Articles</h2>
+                <div class="ta-bd-mini-list" id="taBdRelatedPosts"></div>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. ARTICLE BOTTOM CTA -->
+    <section class="ta-bd-cta ta-section" aria-label="Explore TradeAxis CTA">
+      <div class="ta-bd-cta-glow" aria-hidden="true"></div>
+      <div class="ta-container position-relative" style="z-index: 2;">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-8">
+            <span class="ta-badge ta-badge--dark mb-3">WHOLESALE &amp; DISTRIBUTION</span>
+            <h2 class="display-6 fw-bold text-white mb-2">
+              Need Wholesale Supply <span class="ta-grad-text">Coordination?</span>
+            </h2>
+            <p class="text-white-50 mb-0" style="max-width: 58ch;">
+              Explore our wholesale catalogue categories or reach out to discuss practical bulk supply and partnership opportunities.
+            </p>
+          </div>
+          <div class="col-lg-4 d-flex flex-wrap gap-3 justify-content-lg-end">
+            <a href="catalogue.html" class="ta-btn-grad">
+              <span>Explore Catalogue</span>
+              <i class="bi bi-arrow-right ta-dir-arrow" aria-hidden="true"></i>
+            </a>
+            <a href="contact.html" class="ta-btn-ghost">
+              <span>Contact Us</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Shared Dynamic Footer -->
+  <div id="footer-placeholder"></div>
+
+  <!-- Shared Trade Portal Login / Sign Up Modal -->
+  <div class="modal fade" id="tradeAuthModal" tabindex="-1" aria-labelledby="tradeAuthModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content rounded-4 overflow-hidden">
+        <div class="modal-header px-4 pt-4 pb-3 border-0">
+          <div>
+            <span class="ta-badge mb-2" style="font-size: 0.7rem;">Trade Portal Access</span>
+            <h5 class="modal-title fw-bold mb-0" id="tradeAuthModalLabel">Wholesale &amp; Partner Account</h5>
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body px-4 pb-4 pt-2">
+          <div class="ta-auth-tabs" role="tablist">
+            <button type="button" class="ta-auth-tab active" id="authTabLogin" role="tab" aria-selected="true">Log In</button>
+            <button type="button" class="ta-auth-tab" id="authTabSignup" role="tab" aria-selected="false">Sign Up</button>
+          </div>
+          <form id="tradeAuthForm" novalidate>
+            <div class="mb-3 d-none" id="authCompanyGroup">
+              <label for="authCompany" class="form-label small fw-semibold">Company / Business Name</label>
+              <input type="text" class="form-control" id="authCompany" placeholder="Apex Supply Co.">
+            </div>
+            <div class="mb-3">
+              <label for="authEmail" class="form-label small fw-semibold">Business Email</label>
+              <input type="email" class="form-control" id="authEmail" placeholder="buyer@company-example.com" required>
+            </div>
+            <div class="mb-3">
+              <label for="authPassword" class="form-label small fw-semibold">Password</label>
+              <input type="password" class="form-control" id="authPassword" placeholder="Enter your password" required>
+            </div>
+            <div id="authFormFeedback" class="small mb-3 d-none" role="status"></div>
+            <button type="submit" class="ta-btn-grad w-100 justify-content-center" id="authSubmitBtn">Log In to TradeAxis</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Shared Legal Info Modal -->
+  <div class="modal fade" id="tradeLegalModal" tabindex="-1" aria-labelledby="tradeLegalModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+      <div class="modal-content rounded-4">
+        <div class="modal-header px-4 pt-4 pb-3">
+          <h5 class="modal-title fw-bold" id="tradeLegalModalLabel">Trade Information</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body px-4 py-3" id="tradeLegalBody"></div>
+        <div class="modal-footer border-0 px-4 pb-4">
+          <button type="button" class="ta-btn-navy" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/navbar.js"></script>
+  <script src="js/footer.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/blog-data.js"></script>
+  <script src="js/blog-details.js"></script>
+</body>
+</html>

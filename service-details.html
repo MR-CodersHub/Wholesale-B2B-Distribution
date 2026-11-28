@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg+xml" href="assets/logo/tradeaxis-logo.svg">
+  <title>Service Details | TradeAxis – Wholesale &amp; B2B Distribution</title>
+  <meta
+    name="description"
+    content="Detailed overview of TradeAxis wholesale and B2B distribution services."
+  >
+
+  <!-- Prevent theme/direction flicker before CSS loads -->
+  <script>
+    (function () {
+      var t = localStorage.getItem('ta_theme') || 'light';
+      var d = localStorage.getItem('ta_dir') || 'ltr';
+      document.documentElement.setAttribute('data-theme', t);
+      document.documentElement.setAttribute('dir', d);
+    })();
+  </script>
+
+  <!-- Google Fonts: Sora & DM Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3.3 & Bootstrap Icons -->
+  <link id="bootstrapStylesheet" rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <!-- TradeAxis Design System & Service Details Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/service-details.css">
+</head>
+<body>
+  <!-- 1. SHARED NAVBAR -->
+  <div id="navbar-placeholder"></div>
+
+  <!-- FALLBACK FOR MISSING / INVALID SERVICE ID -->
+  <section class="ta-sd-notfound d-none" id="taSdNotFound" aria-labelledby="sd-nf-title">
+    <div class="ta-sd-nf-card">
+      <div class="ta-badge ta-badge--dark mb-3">
+        <i class="bi bi-exclamation-circle" aria-hidden="true"></i>
+        <span>SERVICE NOT FOUND</span>
+      </div>
+      <h1 id="sd-nf-title" class="display-6 fw-bold text-white mb-3">Service Not Found</h1>
+      <p class="mb-4" style="color: rgba(243, 245, 246, 0.82); line-height: 1.7;">
+        The requested wholesale service identifier could not be matched or is missing. Return to our Services catalogue to select an available B2B service.
+      </p>
+      <a href="services.html" class="ta-btn-grad">
+        <span>Back to Services</span>
+        <i class="bi bi-arrow-right ta-dir-arrow" aria-hidden="true"></i>
+      </a>
+    </div>
+  </section>
+
+  <!-- DYNAMIC SERVICE DETAILS CONTAINER -->
+  <main id="taSdContent">
+    <!-- 2. HERO SECTION -->
+    <section class="ta-sd-hero" aria-labelledby="taSdHeroTitle">
+      <div class="ta-sd-hero-mesh" aria-hidden="true"></div>
+      <div class="ta-fx-orb ta-fx-orb--glow" style="width: 340px; height: 340px; top: -80px; inset-inline-end: 6%;" aria-hidden="true"></div>
+      <div class="ta-fx-dots" style="bottom: 24px; inset-inline-start: 2%; opacity: 0.38;" aria-hidden="true"></div>
+
+      <div class="ta-container position-relative" style="z-index: 2;">
+        <div class="row align-items-center g-5">
+          <!-- Left Dynamic Content -->
+          <div class="col-lg-6">
+            <nav class="ta-sd-breadcrumb" aria-label="Breadcrumb">
+              <a href="index.html">Home</a>
+              <span aria-hidden="true">/</span>
+              <a href="services.html">Services</a>
+              <span aria-hidden="true">/</span>
+              <span id="taSdBreadcrumbCurrent" style="color: var(--ta-orange-light);">Selected Service</span>
+            </nav>
+
+            <div class="ta-badge ta-badge--dark mb-3" id="taSdCategoryBadge">Wholesale Service</div>
+
+            <h1 id="taSdHeroTitle" class="display-4 fw-bold text-white mb-4" style="letter-spacing: -0.025em; line-height: 1.12;">
+              Service Title
+            </h1>
+
+            <p id="taSdHeroDesc" class="lead mb-4" style="color: rgba(243, 245, 246, 0.84); max-width: 560px;"></p>
+
+            <div class="d-flex flex-wrap gap-3">
+              <a href="contact.html" id="taSdHeroCta" class="ta-btn-grad">
+                <span>Enquire About This Service</span>
+                <i class="bi bi-arrow-right ta-dir-arrow" aria-hidden="true"></i>
+              </a>
+              <a href="services.html" class="ta-btn-ghost">
+                <span>Explore Other Services</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Dynamic Image Frame -->
+          <div class="col-lg-6">
+            <div class="position-relative">
+              <div class="ta-sd-float-pill">
+                <i class="bi bi-briefcase-fill" style="color: var(--ta-orange-light);" aria-hidden="true"></i>
+                <span id="taSdHeroNumPill">TradeAxis Service</span>
+              </div>
+              <div class="ta-sd-hero-frame" data-sd-parallax>
+                <div class="ta-sd-hero-frame-inner">
+                  <img id="taSdHeroImg" src="" alt="">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. FULL SERVICE DESCRIPTION (EDITORIAL) -->
+    <section class="ta-section ta-sd-editorial" aria-labelledby="sd-understanding-heading">
+      <div class="ta-container position-relative" style="z-index: 2;">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-7">
+            <div class="ta-badge mb-3">
+              <i class="bi bi-journal-text" aria-hidden="true"></i>
+              <span>SERVICE OVERVIEW</span>
+            </div>
+            <h2 id="sd-understanding-heading" class="display-6 fw-bold mb-4">
+              Understanding <span class="ta-grad-text">Our Service</span>
+            </h2>
+            <div class="ta-sd-prose">
+              <span class="ta-sd-prose-bar" aria-hidden="true"></span>
+              <div id="taSdFullDesc"></div>
+            </div>
+          </div>
+
+          <div class="col-lg-5">
+            <div class="ta-sd-ed-img">
+              <img id="taSdEditorialImg" src="" alt="" loading="lazy">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. WHAT THIS SERVICE INCLUDES (FEATURES GRID) -->
+    <section class="ta-section ta-sd-features" aria-labelledby="sd-features-heading">
+      <div class="ta-fx-dots" style="top: 28px; inset-inline-end: 2%; opacity: 0.35;" aria-hidden="true"></div>
+      <div class="ta-container position-relative" style="z-index: 2;">
+        <div class="text-center mx-auto mb-5" style="max-width: 680px;">
+          <div class="ta-badge ta-badge--dark mb-3">
+            <i class="bi bi-grid-check" aria-hidden="true"></i>
+            <span>KEY CAPABILITIES</span>
+          </div>
+          <h2 id="sd-features-heading" class="display-6 fw-bold text-white mb-3">
+            What This Service <span class="ta-grad-text">Includes</span>
+          </h2>
+        </div>
+
+        <div class="row g-4" id="taSdFeaturesGrid"></div>
+      </div>
+    </section>
+
+    <!-- 5. HOW THIS SERVICE WORKS (DYNAMIC ANIMATED TIMELINE) -->
+    <section class="ta-section ta-sd-workflow-sec" aria-labelledby="sd-workflow-heading">
+      <div class="ta-container position-relative" style="z-index: 2;">
+        <div class="text-center mx-auto mb-5" style="max-width: 680px;">
+          <div class="ta-badge mb-3">
+            <i class="bi bi-signpost-split" aria-hidden="true"></i>
+            <span>PROCESS FLOW</span>
+          </div>
+          <h2 id="sd-workflow-heading" class="display-6 fw-bold mb-3">
+            How This <span class="ta-grad-text">Service Works</span>
+          </h2>
+        </div>
+
+        <div class="ta-sd-wf-wrap" id="taSdWorkflowWrap">
+          <div class="ta-sd-wf-track" aria-hidden="true">
+            <div class="ta-sd-wf-fill"></div>
+          </div>
+          <div class="row g-4 align-items-stretch" id="taSdWorkflowGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. FLEXIBLE SERVICE OPTIONS / PLANS -->
+    <section class="ta-section ta-sd-plans-sec" aria-labelledby="sd-plans-heading">
+      <div class="ta-container position-relative" style="z-index: 2;">
+        <div class="text-center mx-auto mb-5" style="max-width: 680px;">
+          <div class="ta-badge mb-3">
+            <i class="bi bi-sliders" aria-hidden="true"></i>
+            <span>SERVICE ARRANGEMENTS</span>
+          </div>
+          <h2 id="sd-plans-heading" class="display-6 fw-bold mb-3">
+            Flexible Options for <span class="ta-grad-text">Your Business</span>
+          </h2>
+          <p class="mb-0" style="color: var(--ta-muted-text);">
+            Discuss a suitable service arrangement based on your business requirements.
+          </p>
+        </div>
+
+        <div class="row g-4 align-items-stretch" id="taSdPlansGrid"></div>
+      </div>
+    </section>
+
+    <!-- 7. SERVICE FAQ SECTION (DYNAMIC ACCORDION) -->
+    <section class="ta-section ta-sd-faq-sec" aria-labelledby="sd-faq-heading">
+      <div class="ta-container position-relative" style="z-index: 2; max-width: 920px;">
+        <div class="text-center mx-auto mb-5" style="max-width: 680px;">
+          <div class="ta-badge mb-3">
+            <i class="bi bi-question-circle" aria-hidden="true"></i>
+            <span>COMMON ENQUIRIES</span>
+          </div>
+          <h2 id="sd-faq-heading" class="display-6 fw-bold mb-3">
+            Frequently Asked <span class="ta-grad-text">Questions</span>
+          </h2>
+        </div>
+
+        <div id="taSdFaqAccordion"></div>
+      </div>
+    </section>
+
+    <!-- 8. SERVICE USE CASES (WHO CAN BENEFIT) -->
+    <section class="ta-section ta-sd-use-sec" aria-labelledby="sd-usecases-heading">
+      <div class="ta-container position-relative" style="z-index: 2;">
+        <div class="text-center mx-auto mb-5" style="max-width: 680px;">
+          <div class="ta-badge mb-3">
+            <i class="bi bi-building-check" aria-hidden="true"></i>
+            <span>IDEAL FOR</span>
+          </div>
+          <h2 id="sd-usecases-heading" class="display-6 fw-bold mb-3">
+            Who Can Benefit From <span class="ta-grad-text">This Service?</span>
+          </h2>
+        </div>
+
+        <div class="row g-4" id="taSdUseCasesGrid"></div>
+      </div>
+    </section>
+
+    <!-- 9. DYNAMIC FINAL SERVICE ENQUIRY CTA -->
+    <section class="ta-sd-final-cta" aria-labelledby="taSdFinalTitle">
+      <svg class="ta-banner-wave" viewBox="0 0 1440 320" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M-40 240C240 120 480 280 780 180C1060 85 1280 220 1480 130" stroke="rgba(255,255,255,0.16)" stroke-width="44" fill="none" stroke-linecap="round"/>
+      </svg>
+
+      <div class="ta-container position-relative" style="z-index: 2; max-width: 780px;">
+        <h2 id="taSdFinalTitle" class="display-5 fw-bold text-white mb-3">
+          Ready to Discuss This Service?
+        </h2>
+        <p id="taSdFinalDesc" class="mb-4 mx-auto" style="color: rgba(255, 255, 255, 0.92); font-size: 1.06rem; max-width: 600px;">
+          Tell us about your business requirements and connect with TradeAxis to explore suitable options.
+        </p>
+        <div class="d-flex flex-wrap justify-content-center gap-3">
+          <a href="contact.html" id="taSdFinalBtn" class="ta-cta-btn-white">
+            <span>Enquire About This Service</span>
+            <i class="bi bi-arrow-right ta-dir-arrow" aria-hidden="true"></i>
+          </a>
+          <a href="contact.html" class="ta-btn-ghost">
+            <span>Contact Our Team</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. EXPLORE RELATED SERVICES -->
+    <section class="ta-section ta-sd-related-sec" aria-labelledby="sd-related-heading">
+      <div class="ta-container position-relative" style="z-index: 2;">
+        <div class="d-flex flex-column flex-md-row align-items-md-end justify-content-between gap-3 mb-4">
+          <div>
+            <div class="ta-badge mb-3">
+              <i class="bi bi-diagram-3" aria-hidden="true"></i>
+              <span>MORE WHOLESALE SOLUTIONS</span>
+            </div>
+            <h2 id="sd-related-heading" class="display-6 fw-bold mb-0">
+              Explore <span class="ta-grad-text">Related Services</span>
+            </h2>
+          </div>
+          <a href="services.html" class="ta-btn-navy">
+            <span>All 8 Services</span>
+            <i class="bi bi-arrow-right ta-dir-arrow" aria-hidden="true"></i>
+          </a>
+        </div>
+
+        <div class="row g-4" id="taSdRelatedGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 11. SHARED FOOTER -->
+  <div id="footer-placeholder"></div>
+
+  <!-- Account Modal -->
+  <div class="modal fade" id="tradeAuthModal" tabindex="-1" aria-labelledby="tradeAuthModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content ta-modal-content">
+        <div class="modal-header border-bottom">
+          <h2 class="modal-title fs-5 fw-bold" id="tradeAuthModalLabel">TradeAxis Account Login</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-4">
+          <div class="ta-auth-tabs mb-3" role="tablist">
+            <button type="button" class="ta-auth-tab active" id="authTabLogin">Login</button>
+            <button type="button" class="ta-auth-tab" id="authTabSignup">Signup</button>
+          </div>
+          <form id="tradeAuthForm" novalidate>
+            <div class="mb-3 d-none" id="authCompanyGroup">
+              <label for="authCompany" class="form-label fw-medium">Business / Company Name</label>
+              <input type="text" class="form-control" id="authCompany" placeholder="e.g. Crestline Retail Supply">
+            </div>
+            <div class="mb-3">
+              <label for="authEmail" class="form-label fw-medium">Business Email</label>
+              <input type="email" class="form-control" id="authEmail" placeholder="buyer@company.com" required>
+            </div>
+            <div class="mb-3">
+              <label for="authPassword" class="form-label fw-medium">Password</label>
+              <input type="password" class="form-control" id="authPassword" placeholder="Minimum 6 characters" required>
+            </div>
+            <button type="submit" class="ta-btn-grad w-100" id="authSubmitBtn">Sign In</button>
+            <div id="authFormFeedback" class="small mt-2" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Legal Modal -->
+  <div class="modal fade" id="tradeLegalModal" tabindex="-1" aria-labelledby="tradeLegalModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content ta-modal-content">
+        <div class="modal-header border-bottom">
+          <h2 class="modal-title fs-5 fw-bold" id="tradeLegalModalLabel">Privacy Policy</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-4" id="tradeLegalBody"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- TradeAxis Shared & Service Details Scripts -->
+  <script src="js/navbar.js"></script>
+  <script src="js/footer.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/service-data.js"></script>
+  <script src="js/service-details.js"></script>
+</body>
+</html>

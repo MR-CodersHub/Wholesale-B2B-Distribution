@@ -1,0 +1,557 @@
+/* ==========================================================================
+   TradeAxis - Reusable Blog Details Page Stylesheet (css/blog-details.css)
+   Editorial layout, reading progress bar, sticky sidebar & cover frame
+   ========================================================================== */
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Reading Progress Bar */
+.ta-bd-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  z-index: 1050;
+  background: transparent;
+  pointer-events: none;
+}
+
+.ta-bd-progress-fill {
+  width: 0%;
+  height: 100%;
+  background: var(--ta-grad-orange);
+  box-shadow: 0 0 12px rgba(244, 123, 32, 0.75);
+  transition: width 0.08s linear;
+}
+
+/* Graceful Not Found Panel */
+.ta-bd-notfound {
+  min-height: 75vh;
+  display: flex;
+  align-items: center;
+  background: var(--ta-grad-hero);
+  color: #FFFFFF;
+  padding-inline: var(--ta-gutter);
+  padding-block: 5rem;
+}
+
+.ta-bd-nf-card {
+  max-width: 780px;
+  text-align: center;
+  padding: clamp(2rem, 4vw, 3rem);
+  border-radius: 26px;
+  background: rgba(11, 44, 72, 0.65);
+  border: 1px solid rgba(255, 172, 85, 0.3);
+  backdrop-filter: blur(12px);
+}
+
+.ta-bd-nf-suggestions {
+  padding-top: 1.25rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+/* ==========================================================================
+   1. ARTICLE EDITORIAL HERO & COVER
+   ========================================================================== */
+.ta-bd-hero {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(180deg, #041321 0%, #071C32 68%, var(--ta-surface) 68.1%);
+  color: #FFFFFF;
+  padding-inline: var(--ta-gutter);
+  padding-top: clamp(44px, 5vw, 68px);
+  padding-bottom: 1.5rem;
+}
+
+.ta-bd-hero-mesh {
+  position: absolute;
+  inset: 0 0 32% 0;
+  background:
+    radial-gradient(circle at 20% 35%, rgba(244, 123, 32, 0.22) 0%, transparent 45%),
+    radial-gradient(circle at 82% 20%, rgba(11, 44, 72, 0.7) 0%, transparent 48%);
+  pointer-events: none;
+}
+
+.ta-bd-hero-lines {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 480px;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.ta-bd-breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.55rem;
+  font-size: 0.84rem;
+  color: rgba(255, 255, 255, 0.7);
+  margin-bottom: 1.25rem;
+}
+
+.ta-bd-breadcrumb a {
+  color: rgba(255, 255, 255, 0.85);
+  text-decoration: none;
+}
+
+.ta-bd-breadcrumb a:hover {
+  color: #FFAC55;
+}
+
+.ta-bd-bc-current {
+  color: #FFAC55;
+  font-weight: 600;
+}
+
+.ta-bd-header-copy {
+  max-width: 840px;
+}
+
+.ta-bd-cat-link {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.38rem 0.95rem;
+  border-radius: 999px;
+  background: var(--ta-grad-orange);
+  color: #FFFFFF;
+  font-family: 'Sora', sans-serif;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  text-decoration: none;
+  box-shadow: 0 8px 20px rgba(244, 123, 32, 0.32);
+}
+
+.ta-bd-cat-link:hover {
+  color: #FFFFFF;
+}
+
+.ta-bd-meta-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  max-width: 780px;
+}
+
+.ta-bd-author-inline {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.ta-bd-author-inline img {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #FFAC55;
+}
+
+.ta-bd-meta-stats {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 1rem 1.4rem;
+  font-size: 0.88rem;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.ta-bd-cover-frame {
+  padding: 4px;
+  border-radius: 26px;
+  background: linear-gradient(135deg, rgba(244, 123, 32, 0.85), rgba(255, 172, 85, 0.28));
+  box-shadow: 0 28px 66px rgba(4, 19, 33, 0.28);
+}
+
+.ta-bd-cover-inner {
+  position: relative;
+  border-radius: 22px;
+  overflow: hidden;
+  aspect-ratio: 16 / 7.5;
+  background: #071C32;
+}
+
+.ta-bd-cover-inner img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ==========================================================================
+   2. MAIN ARTICLE NARRATIVE & TOOLBAR
+   ========================================================================== */
+.ta-bd-content-sec {
+  background: var(--ta-surface);
+  color: var(--ta-body-text);
+  padding-top: 2rem;
+}
+
+.ta-bd-article {
+  font-size: 1.05rem;
+  line-height: 1.82;
+  color: var(--ta-body-text);
+}
+
+.ta-bd-article h2 {
+  font-family: 'Sora', sans-serif;
+  font-size: clamp(1.38rem, 2.2vw, 1.75rem);
+  font-weight: 700;
+  margin-top: 2.25rem;
+  margin-bottom: 0.9rem;
+  padding-inline-start: 0.9rem;
+  border-inline-start: 4px solid #F47B20;
+  color: var(--ta-body-text);
+}
+
+.ta-bd-article p {
+  margin-bottom: 1.25rem;
+  color: var(--ta-muted-text);
+}
+
+.ta-bd-article ul,
+.ta-bd-article ol {
+  margin: 1rem 0 1.5rem;
+  padding-inline-start: 1.35rem;
+  display: grid;
+  gap: 0.55rem;
+  color: var(--ta-muted-text);
+}
+
+.ta-bd-article li::marker {
+  color: #F47B20;
+  font-weight: 700;
+}
+
+.ta-bd-quote {
+  margin: 2rem 0;
+  padding: 1.65rem 1.8rem;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #071C32 0%, #0B2C48 100%);
+  color: #FFFFFF;
+  border: 1px solid rgba(255, 172, 85, 0.34);
+  box-shadow: 0 20px 44px rgba(4, 19, 33, 0.14);
+}
+
+.ta-bd-quote-icon {
+  color: #FFAC55;
+  font-size: 1.5rem;
+  margin-bottom: 0.45rem;
+}
+
+.ta-bd-quote p {
+  margin: 0;
+  font-family: 'Sora', sans-serif;
+  font-size: 1.1rem;
+  font-weight: 600;
+  line-height: 1.6;
+  color: #FFFFFF;
+}
+
+.ta-bd-highlight-box {
+  margin: 1.8rem 0;
+  padding: 1.35rem 1.5rem;
+  border-radius: 18px;
+  background: var(--ta-surface-soft);
+  border: 1px solid rgba(244, 123, 32, 0.34);
+  border-inline-start: 4px solid #F47B20;
+}
+
+.ta-bd-highlight-box strong {
+  display: block;
+  font-family: 'Sora', sans-serif;
+  font-size: 0.95rem;
+  color: #F47B20;
+  margin-bottom: 0.35rem;
+}
+
+.ta-bd-highlight-box p {
+  margin: 0;
+  color: var(--ta-body-text);
+}
+
+.ta-bd-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.25rem 1.4rem;
+  border-radius: 20px;
+  background: var(--ta-surface-soft);
+  border: 1px solid var(--ta-card-border);
+}
+
+.ta-bd-share-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.ta-bd-share-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.52rem 0.95rem;
+  border-radius: 999px;
+  border: 1px solid var(--ta-card-border);
+  background: var(--ta-surface);
+  color: var(--ta-body-text);
+  font-family: 'Sora', sans-serif;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.ta-bd-share-btn:hover {
+  border-color: #F47B20;
+  color: #F47B20;
+}
+
+.ta-bd-share-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid var(--ta-card-border);
+  background: var(--ta-surface);
+  color: var(--ta-body-text);
+  display: grid;
+  place-items: center;
+  text-decoration: none;
+  transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.ta-bd-share-icon:hover {
+  border-color: #F47B20;
+  color: #F47B20;
+}
+
+.ta-bd-copy-status {
+  color: #F47B20;
+}
+
+/* ==========================================================================
+   3. STICKY SIDEBAR
+   ========================================================================== */
+.ta-bd-sidebar {
+  position: sticky;
+  top: 96px;
+  display: grid;
+  gap: 1.5rem;
+}
+
+.ta-bd-side-card {
+  padding: 1.45rem;
+  border-radius: 22px;
+  background: var(--ta-surface-soft);
+  border: 1px solid var(--ta-card-border);
+  box-shadow: 0 14px 34px rgba(7, 28, 50, 0.05);
+}
+
+.ta-bd-side-card--navy {
+  background: linear-gradient(145deg, #071C32 0%, #0B2C48 100%);
+  border-color: rgba(255, 172, 85, 0.3);
+  color: #FFFFFF;
+}
+
+.ta-bd-side-avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #FFAC55;
+  flex-shrink: 0;
+}
+
+.ta-bd-cat-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 0.45rem;
+}
+
+.ta-bd-cat-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.55rem 0.8rem;
+  border-radius: 12px;
+  background: var(--ta-surface);
+  border: 1px solid var(--ta-card-border);
+  text-decoration: none;
+  color: var(--ta-body-text);
+  font-size: 0.88rem;
+  font-weight: 600;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.ta-bd-cat-item:hover {
+  border-color: #F47B20;
+  color: #F47B20;
+  transform: translateX(3px);
+}
+
+[dir="rtl"] .ta-bd-cat-item:hover {
+  transform: translateX(-3px);
+}
+
+.ta-bd-cat-count {
+  font-size: 0.75rem;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: rgba(244, 123, 32, 0.14);
+  color: #F47B20;
+}
+
+.ta-bd-mini-list {
+  display: grid;
+  gap: 0.85rem;
+}
+
+.ta-bd-mini-link {
+  display: grid;
+  grid-template-columns: 76px 1fr;
+  gap: 0.85rem;
+  align-items: center;
+  text-decoration: none;
+  color: var(--ta-body-text);
+  padding: 0.45rem;
+  border-radius: 14px;
+  transition: background-color 0.2s ease;
+}
+
+.ta-bd-mini-link:hover {
+  background: var(--ta-surface);
+}
+
+.ta-bd-mini-thumb {
+  position: relative;
+  height: 62px;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #071C32;
+}
+
+.ta-bd-mini-thumb img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.ta-bd-mini-title {
+  font-family: 'Sora', sans-serif;
+  font-size: 0.86rem;
+  font-weight: 700;
+  line-height: 1.32;
+  margin-bottom: 0.2rem;
+}
+
+.ta-bd-mini-meta {
+  font-size: 0.75rem;
+  color: var(--ta-muted-text);
+}
+
+/* ==========================================================================
+   4. BOTTOM CTA
+   ========================================================================== */
+.ta-bd-cta {
+  position: relative;
+  overflow: hidden;
+  background: var(--ta-grad-hero);
+  color: #FFFFFF;
+}
+
+.ta-bd-cta-glow {
+  position: absolute;
+  top: -30%;
+  inset-inline-end: 8%;
+  width: 440px;
+  height: 440px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(244, 123, 32, 0.26) 0%, transparent 68%);
+  pointer-events: none;
+}
+
+@media (max-width: 991.98px) {
+  .ta-bd-sidebar {
+    position: static;
+  }
+
+  .ta-bd-cover-inner {
+    aspect-ratio: 16 / 10;
+  }
+}
+
+/* =====================================================================
+   DARK MODE — ILLUMINATED NAVY & AMBER SYSTEM (BLOG DETAILS)
+   ===================================================================== */
+[data-theme="dark"] .ta-bd-content-sec {
+  background:
+    radial-gradient(circle at 12% 18%, rgba(255, 138, 50, 0.16) 0%, transparent 46%),
+    linear-gradient(180deg, #061321 0%, #0A1B2C 100%);
+}
+html[data-theme="dark"] .ta-bd-side-card {
+  background: linear-gradient(160deg, #132F47 0%, #0D2236 100%);
+  border: 1px solid rgba(255, 173, 98, 0.24);
+  box-shadow: 0 18px 38px rgba(4, 19, 33, 0.46);
+}
+
+html[data-theme="dark"] .ta-bd-side-card--navy {
+  background: linear-gradient(150deg, #1A3A57 0%, #132F47 68%, rgba(255, 138, 50, 0.16) 100%);
+  border: 1px solid rgba(255, 138, 50, 0.44);
+  box-shadow: 0 20px 42px rgba(4, 19, 33, 0.52), 0 0 24px rgba(255, 138, 50, 0.14);
+}
+
+html[data-theme="dark"] .ta-bd-cat-item {
+  background: rgba(17, 43, 66, 0.86);
+  border: 1px solid rgba(255, 173, 98, 0.24);
+  color: #F5F7FA;
+}
+
+html[data-theme="dark"] .ta-bd-cat-item:hover {
+  border-color: rgba(255, 138, 50, 0.52);
+  background: rgba(255, 138, 50, 0.16);
+}
+
+html[data-theme="dark"] .ta-bd-mini-link:hover {
+  color: #FFAD62;
+}
+
+html[data-theme="dark"] .ta-bd-highlight-box {
+  background: linear-gradient(155deg, rgba(19, 47, 71, 0.94) 0%, rgba(17, 43, 66, 0.98) 100%);
+  border: 1px solid rgba(255, 173, 98, 0.36);
+  box-shadow: 0 16px 34px rgba(4, 19, 33, 0.44);
+}
+
+html[data-theme="dark"] .ta-bd-toolbar {
+  background: rgba(19, 47, 71, 0.92);
+  border: 1px solid rgba(255, 173, 98, 0.28);
+  box-shadow: 0 12px 28px rgba(4, 19, 33, 0.45);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .ta-bd-progress-fill,
+  .ta-bd-cat-item {
+    transition: none !important;
+  }
+}
